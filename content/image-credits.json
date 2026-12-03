@@ -1,0 +1,171 @@
+{
+ "about": "سجلُّ الصور الفوتوغرافية في المتن: مصدرُ كلٍّ منها وترخيصُه وما غُيِّر فيه. ملفُّ بياناتٍ لا صفحة، ويقابله البناءُ بالمتن وبالملفّات في assets/images/ (tools/check-structure.py).",
+ "images": [
+  {
+   "file": "assets/images/finjan-arabic-coffee.webp",
+   "page": "saudi-coffee/ritual",
+   "section": "practice",
+   "batch": 1,
+   "commons_title": "File:Finjan Arabic coffee.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Finjan_Arabic_coffee.jpg",
+   "author": "أدوّن وأوثق أيامي بالصور",
+   "credit": "https://www.flickr.com/photos/rainsong/7421691598/in/photostream/",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "description": "A cup Arabic coffee",
+   "categories": [
+    "Category:Arabic coffee",
+    "Category:CC-BY-2.0",
+    "Category:Flickr images missing SDC published in",
+    "Category:Flickr images reviewed by FlickreviewR"
+   ],
+   "what_page_states": "الوصف: «A cup Arabic coffee». التصنيف: Arabic coffee. لا تذكر الصفحةُ بلدًا ولا مكانًا.",
+   "identity_check": "",
+   "visual_check": "فنجانُ قهوةٍ عربيةٍ خزفيٌّ أبيض مزخرفٌ بنقوشٍ حمراءَ وأغصانٍ خضراء، في جوفه قهوةٌ ذهبيةُ اللون، والخلفيةُ جدارٌ مخطّطٌ بخطوطٍ خضراءَ عمودية؛ اللقطةُ قريبةٌ والإضاءةُ خافتةٌ دافئة.",
+   "original": {
+    "width": 2048,
+    "height": 1360,
+    "sha1": "3d343468a6dd7f3cc41422bb1c295343ccc3f626"
+   },
+   "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Finjan_Arabic_coffee.jpg/1280px-Finjan_Arabic_coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "changes": "نُزِّلت نسخةُ ويكيميديا المصغَّرة بعرض 1280، وصُغِّرت إلى عرض 1200 بكسل وحُوِّلت إلى WebP بجودة 78",
+   "retrieved": "2026-12-03",
+   "width": 1200,
+   "height": 797,
+   "bytes": 115504
+  },
+  {
+   "file": "assets/images/dallah-arabic-coffee.webp",
+   "page": "saudi-coffee/ritual",
+   "section": "practice",
+   "batch": 1,
+   "commons_title": "File:A dallah of Arabic coffee.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:A_dallah_of_Arabic_coffee.jpg",
+   "author": "Abdulla Al Muhairi",
+   "credit": "https://www.flickr.com/photos/serdal/14708039419/",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "description": "A dallah of Arabic coffee",
+   "categories": [
+    "Category:CC-BY-2.0",
+    "Category:Dallah",
+    "Category:Flickr images reviewed by FlickreviewR"
+   ],
+   "what_page_states": "الوصف: «A dallah of Arabic coffee». التصنيف: Dallah. لا تذكر الصفحةُ بلدًا ولا مكانًا.",
+   "identity_check": "",
+   "visual_check": "مجموعةُ دِلالٍ نحاسيةٍ وفضيةٍ مزخرفةٍ بالنقش، مختلفةِ الأحجام، معروضةٌ على أرضيةٍ مبلّطةٍ أمام جدارٍ خشبي، ومعها إبريقان طويلان؛ وعلى بعضها بطاقاتُ أسعارٍ بيضاءُ صغيرة بلا شعار.",
+   "original": {
+    "width": 5472,
+    "height": 3648,
+    "sha1": "d77084ce31973c448e81c0aee40d2c53599f71ac"
+   },
+   "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/A_dallah_of_Arabic_coffee.jpg/1280px-A_dallah_of_Arabic_coffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "changes": "نُزِّلت نسخةُ ويكيميديا المصغَّرة بعرض 1280، وصُغِّرت إلى عرض 1200 بكسل وحُوِّلت إلى WebP بجودة 78",
+   "retrieved": "2026-12-03",
+   "width": 1200,
+   "height": 800,
+   "bytes": 133224
+  },
+  {
+   "file": "assets/images/mihmas-coffee-roaster-jordan.webp",
+   "page": "saudi-coffee",
+   "section": "culture",
+   "batch": 1,
+   "commons_title": "File:Mehmas iron jordan 2025 (2).jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Mehmas_iron_jordan_2025_(2).jpg",
+   "author": "Justwiki",
+   "credit": "Own work",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "description": "Metal Arabic Coffee Roaster in Jordan 2025",
+   "categories": [
+    "Category:Arab culture",
+    "Category:CC-Zero",
+    "Category:Culture of Jordan",
+    "Category:Images from Wiki Loves Folklore 2025",
+    "Category:Images from Wiki Loves Folklore 2025 in Jordan",
+    "Category:Self-published work"
+   ],
+   "what_page_states": "الوصف: «Metal Arabic Coffee Roaster in Jordan 2025». التصنيفات: Arab culture؛ Culture of Jordan؛ Images from Wiki Loves Folklore 2025 in Jordan. البلدُ بنصّ الصفحة: الأردن — لا السعودية.",
+   "identity_check": "",
+   "visual_check": "مِحماسٌ حديديٌّ لتحميص البن: مقلاةٌ مستديرةٌ ضحلةٌ بمقبضٍ طويل، ومعها مِحراكٌ حديديٌّ طويلٌ طرفُه كالملعقة وسلسلةٌ معلّقةٌ بالمقبض، موضوعٌ على سجّادةٍ رمادية.",
+   "original": {
+    "width": 8160,
+    "height": 6120,
+    "sha1": "54e4e0026b68ff27d6ab119ec8c4e02e3fa26b67"
+   },
+   "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Mehmas_iron_jordan_2025_%282%29.jpg/1280px-Mehmas_iron_jordan_2025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "changes": "نُزِّلت نسخةُ ويكيميديا المصغَّرة بعرض 1280، وصُغِّرت إلى عرض 800 بكسل وحُوِّلت إلى WebP بجودة 58",
+   "retrieved": "2026-12-03",
+   "width": 800,
+   "height": 600,
+   "bytes": 149712
+  },
+  {
+   "file": "assets/images/fayfa-terraces-jazan.webp",
+   "page": "saudi-coffee/agriculture",
+   "section": "where",
+   "batch": 1,
+   "commons_title": "File:صورة فوتوغرافية للمدرجات الزراعية الخضراء والقرى الجبلية المتناثرة في جبال فيفاء.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%D8%B5%D9%88%D8%B1%D8%A9_%D9%81%D9%88%D8%AA%D9%88%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9_%D9%84%D9%84%D9%85%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA_%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9_%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D9%82%D8%B1%D9%89_%D8%A7%D9%84%D8%AC%D8%A8%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A7%D8%AB%D8%B1%D8%A9_%D9%81%D9%8A_%D8%AC%D8%A8%D8%A7%D9%84_%D9%81%D9%8A%D9%81%D8%A7%D8%A1.jpg",
+   "author": "Ahmadalfaifi771",
+   "credit": "Own work",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "description": "A photograph of the lush green terraced hillsides and scattered mountain villages in Fayfa Mountains",
+   "categories": [
+    "Category:CC-Zero",
+    "Category:Faifa', Jizan",
+    "Category:Jazan Province",
+    "Category:Self-published work"
+   ],
+   "what_page_states": "الوصف: «A photograph of the lush green terraced hillsides and scattered mountain villages in Fayfa Mountains». التصنيفات: Faifa', Jizan؛ Jazan Province. لا تذكر الصفحةُ البنَّ ولا أيَّ محصول.",
+   "identity_check": "",
+   "visual_check": "سفحُ جبلٍ أخضرُ كثيفُ الشجر تقطعه مدرّجاتٌ زراعية، تتناثر عليه بيوتٌ ومبانٍ حديثةٌ وأبراجٌ حجريةٌ أسطوانيةٌ قديمة ومئذنةٌ في الأعلى، والضبابُ يغطّي الأفق؛ وفي المقدّمة مبنًى أصفرُ وأغصانُ شجرة.",
+   "original": {
+    "width": 1125,
+    "height": 1406,
+    "sha1": "a22a55f3c8d89542f685a743951976d0477ef6f1"
+   },
+   "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%D8%B5%D9%88%D8%B1%D8%A9_%D9%81%D9%88%D8%AA%D9%88%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9_%D9%84%D9%84%D9%85%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA_%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9_%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D9%82%D8%B1%D9%89_%D8%A7%D9%84%D8%AC%D8%A8%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A7%D8%AB%D8%B1%D8%A9_%D9%81%D9%8A_%D8%AC%D8%A8%D8%A7%D9%84_%D9%81%D9%8A%D9%81%D8%A7%D8%A1.jpg/960px-%D8%B5%D9%88%D8%B1%D8%A9_%D9%81%D9%88%D8%AA%D9%88%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9_%D9%84%D9%84%D9%85%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA_%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9_%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1_%D9%88%D8%A7%D9%84%D9%82%D8%B1%D9%89_%D8%A7%D9%84%D8%AC%D8%A8%D9%84%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A7%D8%AB%D8%B1%D8%A9_%D9%81%D9%8A_%D8%AC%D8%A8%D8%A7%D9%84_%D9%81%D9%8A%D9%81%D8%A7%D8%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "changes": "نُزِّلت نسخةُ ويكيميديا المصغَّرة بعرض 960، ولم تُصغَّر (عرضها 960 بكسل) وحُوِّلت إلى WebP بجودة 74",
+   "retrieved": "2026-12-03",
+   "width": 960,
+   "height": 1200,
+   "bytes": 148226
+  },
+  {
+   "file": "assets/images/fayfa-mountains-jazan.webp",
+   "page": "saudi-coffee/khawlani",
+   "section": "land",
+   "batch": 1,
+   "commons_title": "File:Jazan's Fayfa Mountains (2025).jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Jazan%27s_Fayfa_Mountains_(2025).jpg",
+   "author": "Saudi Press Agency (SPA)",
+   "credit": "Saudi Photo Hub",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "description": "الطبيعة الخلَّابة بمحافظة فيفا بمنطقة جازان جنوب غربي السعودية (2025)",
+   "categories": [
+    "Category:CC-BY-SA-4.0",
+    "Category:Faifa', Jizan",
+    "Category:Jazan Province",
+    "Category:Photos from Saudi Photos platform"
+   ],
+   "what_page_states": "الوصف: «الطبيعة الخلَّابة بمحافظة فيفا بمنطقة جازان جنوب غربي السعودية (2025)». التصنيفات: Faifa', Jizan؛ Jazan Province؛ Photos from Saudi Photos platform. لا تذكر الصفحةُ البنَّ ولا المدرّجات ولا الخولاني.",
+   "identity_check": "",
+   "visual_check": "لقطةٌ جويةٌ لسفوحٍ جبليةٍ خضراءَ مدرّجةٍ تتناثر عليها بيوتٌ بيضاءُ وفاتحةُ اللون وطرقٌ متعرّجة، وفي الخلفية سلاسلُ جبالٍ جرداءُ وسهلٌ ممتدٌّ تحت سماءٍ زرقاء.",
+   "original": {
+    "width": 3840,
+    "height": 2160,
+    "sha1": "08c1bc672e7e336bc5ced9c75ba07a4195efd6cb"
+   },
+   "downloaded_from": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Jazan%27s_Fayfa_Mountains_%282025%29.jpg/960px-Jazan%27s_Fayfa_Mountains_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "changes": "نُزِّلت نسخةُ ويكيميديا المصغَّرة بعرض 960، ولم تُصغَّر (عرضها 960 بكسل) وحُوِّلت إلى WebP بجودة 74",
+   "retrieved": "2026-12-03",
+   "width": 960,
+   "height": 540,
+   "bytes": 146992
+  }
+ ]
+}

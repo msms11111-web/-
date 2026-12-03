@@ -373,6 +373,133 @@ if _ok:
 if dict(_bad) != _want:
     note("فحصُ الصور معطَّل", "tools/fixtures/img-bad.json", f"المتوقَّع {_want}، والحاصل {dict(_bad)}")
 
+# ٧) سجلُّ الصور: كلُّ صورةٍ في assets/images/ لها سطرٌ في content/image-credits.json.
+#
+# تعليقُ العزو يقول مَن وبأيّ ترخيص؛ والسجلُّ يقول من أين: صفحةُ الملفّ في مصدره،
+# والترخيصُ ورابطُه، وما غُيِّر فيه، وأبعادُه وحجمُه. والفحصُ يُقابل الثلاثة:
+#   الوسمُ في المتن ↔ السجلّ ↔ الملفُّ على القرص. فلا تُنشر صورةٌ بلا سطر، ولا يبقى
+#   سطرٌ بلا صورة، ولا ملفٌّ في المجلّد بلا سطر؛ والأبعادُ في الوسم هي أبعادُ الملفّ؛
+#   والترخيصُ من المقبول (CC0، ملكٌ عامّ، CC BY، CC BY-SA — لا NC ولا ND)؛
+#   والتسميةُ الظاهرةُ تحت الصورة فيها رابطُ المصدر واسمُ الترخيص.
+LIMIT_BYTES, LIMIT_WIDTH = 150_000, 1200
+LICENSE_OK = re.compile(r"^(CC0|Public domain|CC BY(-SA)? \d\.\d)\b", re.I)
+LICENSE_NO = re.compile(r"\b(NC|ND)\b", re.I)
+
+
+def webp_size(b: bytes):
+    """أبعادُ WebP من ترويسته، بلا مكتبة."""
+    if len(b) < 30 or b[:4] != b"RIFF" or b[8:12] != b"WEBP":
+        return None
+    kind = b[12:16]
+    if kind == b"VP8 ":
+        return int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF
+    if kind == b"VP8L":
+        v = int.from_bytes(b[21:25], "little")
+        return (v & 0x3FFF) + 1, ((v >> 14) & 0x3FFF) + 1
+    if kind == b"VP8X":
+        return int.from_bytes(b[24:27], "little") + 1, int.from_bytes(b[27:30], "little") + 1
+    return None
+
+
+def credit_rules(used, entries, on_disk) -> list[tuple[str, str, str]]:
+    """used: [(ملف, صفحة, عرض, ارتفاع, نصُّ التسمية بوسومه)] · entries: أسطرُ السجلّ · on_disk: {ملف: (عرض, ارتفاع, بايت) أو None}"""
+    out, by_file = [], {}
+    for e in entries:
+        f = e.get("file", "")
+        if f in by_file:
+            out.append(("سجلُّ الصور: سطرٌ مكرَّر", "image-credits.json", f))
+        by_file[f] = e
+        lic = e.get("license", "")
+        if not LICENSE_OK.search(lic) or LICENSE_NO.search(lic):
+            out.append(("سجلُّ الصور: ترخيصٌ غيرُ مقبول", "image-credits.json", f"{f}: «{lic}»"))
+        for key in ("author", "source", "license_url", "changes", "page", "retrieved"):
+            if not str(e.get(key, "")).strip() and not (key == "license_url" and lic.lower().startswith("public domain")):
+                out.append(("سجلُّ الصور: خانةٌ فارغة", "image-credits.json", f"{f}: {key}"))
+        disk = on_disk.get(f)
+        if disk is None:
+            out.append(("سجلُّ الصور: ملفٌّ غائب أو ليس WebP", "image-credits.json", f))
+        else:
+            if disk[:2] != (e.get("width"), e.get("height")) or disk[2] != e.get("bytes"):
+                out.append(("سجلُّ الصور: أبعادٌ أو حجمٌ يخالف الملفّ", "image-credits.json", f"{f}: الملفّ {disk}"))
+            if disk[2] >= LIMIT_BYTES or disk[0] > LIMIT_WIDTH:
+                out.append(("سجلُّ الصور: ملفٌّ فوق الحدّ", "image-credits.json", f"{f}: {disk[0]}px، {disk[2]} بايت"))
+    seen = set()
+    for f, page, w, h, cap in used:
+        seen.add(f)
+        e = by_file.get(f)
+        if e is None:
+            out.append(("صورةٌ بلا سطرٍ في السجلّ", page, f))
+            continue
+        if e.get("page") != page:
+            out.append(("سجلُّ الصور: الصفحةُ تخالف المتن", page, f"{f}: السجلّ «{e.get('page')}»"))
+        if (w, h) != (e.get("width"), e.get("height")):
+            out.append(("سجلُّ الصور: أبعادُ الوسم تخالف السجلّ", page, f"{f}: الوسم {w}×{h}"))
+        if f'href="{e.get("source")}"' not in cap or e.get("license", "~") not in bare(cap):
+            out.append(("صورةٌ بلا رابطِ مصدرٍ أو ترخيصٍ ظاهر", page, f))
+        if bare(e.get("author", "~")) not in bare(cap):
+            out.append(("سجلُّ الصور: المصوِّرُ يخالف الظاهر", page, f"{f}: «{e.get('author')}»"))
+    for f in sorted(set(by_file) - seen):
+        out.append(("سجلُّ الصور: سطرٌ بلا صورةٍ في المتن", "image-credits.json", f))
+    for f in sorted(set(on_disk) - set(by_file)):
+        out.append(("ملفُّ صورةٍ بلا سطرٍ في السجلّ", "assets/images/", f))
+    return out
+
+
+def _images_in_use():
+    import json
+
+    used = []
+    for f in sorted((ROOT / "content").glob("*.json")):
+        doc = json.loads(f.read_text(encoding="utf-8"))
+        for s in doc.get("sections", []):
+            body = s.get("body", "")
+            for m in IMG.finditer(body):
+                src = re.search(r'\bsrc="(?:\.\./)*(assets/images/[^"]+)"', m.group(0))
+                if not src:
+                    continue
+                w, h = re.search(r'\bwidth="(\d+)"', m.group(0)), re.search(r'\bheight="(\d+)"', m.group(0))
+                close = body.find("</figure>", m.end())
+                cap = re.search(r"<figcaption\b[^>]*>(.*?)</figcaption>", body[m.end() : close if close >= 0 else m.end()], re.S)
+                used.append((src.group(1), doc.get("path", f.name), int(w.group(1)) if w else 0, int(h.group(1)) if h else 0,
+                             cap.group(1) if cap else ""))
+    return used
+
+
+def _images_on_disk():
+    out = {}
+    folder = ROOT / "assets" / "images"
+    for p in sorted(folder.glob("*")) if folder.is_dir() else []:
+        if p.is_file():
+            data = p.read_bytes()
+            size = webp_size(data)
+            out[f"assets/images/{p.name}"] = (size[0], size[1], len(data)) if size else None
+    return out
+
+
+def _credit_entries():
+    import json
+
+    p = ROOT / "content" / "image-credits.json"
+    return json.loads(p.read_text(encoding="utf-8")).get("images", []) if p.exists() else []
+
+
+for kind, where, msg in credit_rules(_images_in_use(), _credit_entries(), _images_on_disk()):
+    note(kind, where, msg)
+
+# مثالٌ في الذاكرة: سطرٌ سليمٌ يمرّ، وأربعةُ عيوبٍ تُرفض بأسمائها — كي لا يتعطّل الفحصُ صامتًا
+_e = {"file": "assets/images/x.webp", "page": "p/a", "author": "Jane Doe", "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "source": "https://commons.wikimedia.org/wiki/File:X.jpg",
+      "changes": "صُغِّرت", "retrieved": "2026-01-01", "width": 1200, "height": 800, "bytes": 90_000}
+_cap = 'تصوير: Jane Doe، <a href="https://commons.wikimedia.org/wiki/File:X.jpg">Wikimedia Commons</a>، CC BY-SA 4.0.'
+_good = credit_rules([("assets/images/x.webp", "p/a", 1200, 800, _cap)], [_e], {"assets/images/x.webp": (1200, 800, 90_000)})
+_poor = Counter(k for k, _, _ in credit_rules(
+    [("assets/images/x.webp", "p/a", 1200, 800, "تصوير: Jane Doe."), ("assets/images/y.webp", "p/b", 10, 10, "")],
+    [dict(_e, license="CC BY-NC 4.0")], {"assets/images/x.webp": (1200, 800, 190_000), "assets/images/z.webp": (5, 5, 5)}))
+_need = {"سجلُّ الصور: ترخيصٌ غيرُ مقبول": 1, "سجلُّ الصور: أبعادٌ أو حجمٌ يخالف الملفّ": 1, "سجلُّ الصور: ملفٌّ فوق الحدّ": 1,
+         "صورةٌ بلا رابطِ مصدرٍ أو ترخيصٍ ظاهر": 1, "صورةٌ بلا سطرٍ في السجلّ": 1, "ملفُّ صورةٍ بلا سطرٍ في السجلّ": 1}
+if _good or dict(_poor) != _need:
+    note("فحصُ سجلّ الصور معطَّل", "tools/check-structure.py", f"السليم: {_good} · المعيب: {dict(_poor)}")
+
 print(f"فُحصت {len(list(ROOT.rglob('*.html')))} صفحة.\n")
 for line in detail:
     print(line)

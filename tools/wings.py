@@ -55,7 +55,9 @@ WINGS = [
 def pages() -> list[str]:
     out = []
     for file in CONTENT.glob("*.json"):
-        out.append(json.loads(file.read_text(encoding="utf-8"))["path"].strip("/") + "/")
+        doc = json.loads(file.read_text(encoding="utf-8"))
+        if "path" in doc:  # ملفُّ بياناتٍ بلا path ليس صفحة
+            out.append(doc["path"].strip("/") + "/")
     return out
 
 

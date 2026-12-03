@@ -105,10 +105,9 @@ def orphans() -> list[str]:
     content = ROOT / "content"
     if not (index.exists() and content.is_dir()):
         return []
-    paths = {
-        json.loads(f.read_text(encoding="utf-8"))["path"].strip("/") + "/"
-        for f in content.glob("*.json")
-    }
+    docs = (json.loads(f.read_text(encoding="utf-8")) for f in content.glob("*.json"))
+    # ملفُّ بياناتٍ بلا path (مثل image-credits.json) ليس صفحةً ولا بطاقةَ له
+    paths = {d["path"].strip("/") + "/" for d in docs if "path" in d}
     carded = set(re.findall(r'class="entity"[^>]*href="\.\./([^"]*)"', index.read_text(encoding="utf-8")))
     out = [f"{p} بلا بطاقة في الفهرس" for p in sorted(paths - carded)]
     out += [f"{c} بطاقةٌ بلا صفحة محتوى" for c in sorted(carded - paths)]

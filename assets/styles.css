@@ -221,6 +221,7 @@ html:not([data-theme="light"]) {
 /* صورةٌ داخل المقال: بإطار الفيديو نفسِه واستدارته. وأبعادُها في الوسم (width/height) تحفظ مكانها
    قبل التحميل فلا تقفز الصفحة — والبناءُ يرفض صورةً بلا أبعاد. */
 .fig img{display:block;width:100%;height:auto;border-radius:calc(var(--r) * .5);border:1px solid var(--line)}
+.fig.portrait img{max-width:440px;margin-inline:auto}
 /* جدول عريض لا يدفع الصفحة: يمرّر داخل حاويته.
    وعنصر الشبكة أصله min-width:auto، فيأبى النزول تحت أعرض محتوياته ويجرّ
    الصفحة معه. الصفر هنا هو ما يجعل التمرير يعمل بدل أن يفيض. */

@@ -141,6 +141,8 @@ def main() -> int:
     count = 0
     for file in sorted(CONTENT.glob("*.json")):
         data = json.loads(file.read_text(encoding="utf-8"))
+        if "path" not in data:  # ملفُّ بياناتٍ لا صفحة — مثل image-credits.json
+            continue
         page = ROOT / data["path"] / "index.html"
         if not page.exists():
             print(f"تخطٍّ: {data['path']} غير موجودة", file=sys.stderr)
