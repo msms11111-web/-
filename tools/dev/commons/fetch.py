@@ -2,7 +2,7 @@
 """جلبُ صورٍ موثّقة من Wikimedia Commons وتحويلُها إلى WebP، مع سجلٍّ كامل.
 
 المصدر: API الرسمي https://commons.wikimedia.org/w/api.php للبحث والبيانات،
-و upload.wikimedia.org لتنزيل المصغَّرة التي يُرجعها API في thumburl (iiurlwidth=1280، ثم 960
+و thumb.wikimedia.org أو upload.wikimedia.org لتنزيل المصغَّرة التي يُرجعها API في thumburl (iiurlwidth=1280، ثم 960
 إن تكرّر 429) — لا الأصل، ولا رابطٌ مصوغٌ باليد، ولا مضيفٌ غيرهما.
 
 التشغيل (بالخيار -I لأن الملفّات المنزَّلة بياناتٌ غير موثوقة):
@@ -24,11 +24,11 @@ import datetime, hashlib, html, io, json, os, re, sys, time, urllib.parse, urlli
 API = "https://commons.wikimedia.org/w/api.php"
 UA = "static-encyclopedia-image-fetch/1.0"
 MIN_GAP = 1.2            # ثانيةٌ وزيادة بين كل طلبين من API
-UPLOAD_GAP = 6.0         # وستُّ ثوانٍ بين كل تنزيلين من upload.wikimedia.org
+UPLOAD_GAP = 6.0         # وستُّ ثوانٍ على الأقل قبل كل تنزيلٍ من مضيفَي المصغّرات
 MAX_W, MAX_BYTES = 1200, 150000
 _last = [0.0]
 THUMB_WIDTHS = (1280, 960)   # مقاسان قياسيّان من https://w.wiki/GHai — الثاني بعد تكرّر 429 على الأول
-THUMB_HOST = "upload.wikimedia.org"
+THUMB_HOSTS = ("thumb.wikimedia.org", "upload.wikimedia.org")   # مضيفا التنزيل وحدَهما
 
 class Upload429(Exception):
     def __init__(self, retry_after, url):
@@ -37,10 +37,10 @@ class Upload429(Exception):
 
 def _get(url, binary=False):
     host = urllib.parse.urlsplit(url).hostname
-    if host not in ("commons.wikimedia.org", "upload.wikimedia.org"):
+    if host != "commons.wikimedia.org" and host not in THUMB_HOSTS:
         raise SystemExit("مضيفٌ غير مسموح: %s" % host)
     for attempt in range(4):
-        wait = (UPLOAD_GAP if host.startswith("upload.") else MIN_GAP) - (time.time() - _last[0])
+        wait = (UPLOAD_GAP if host in THUMB_HOSTS else MIN_GAP) - (time.time() - _last[0])
         if wait > 0:
             time.sleep(wait)
         _last[0] = time.time()
@@ -49,7 +49,7 @@ def _get(url, binary=False):
             with urllib.request.urlopen(req, timeout=90) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code == 429 and host.startswith("upload."):
+            if e.code == 429 and host in THUMB_HOSTS:
                 # لا يُكرَّر هنا: يقرّر المستدعي (build) انتظارَ Retry-After مرّةً واحدة أو النزولَ إلى مقاسٍ قياسيٍّ آخر
                 raise Upload429(e.headers.get("Retry-After"), url)
             if e.code == 429 and attempt < 3:      # تحديدُ معدّل API: ننتظر ولا نلتفّ
@@ -233,7 +233,7 @@ def build(sel_path, dl_dir, repo):
     out_dir = os.path.join(repo, "assets", "images"); os.makedirs(out_dir, exist_ok=True)
     wi = 0
     thumbs = {"source": "thumburl من API (prop=imageinfo، iiurlwidth)", "widths_tried": [THUMB_WIDTHS[0]],
-              "required_host": THUMB_HOST, "host_seen": None, "events": []}
+              "allowed_hosts": list(THUMB_HOSTS), "host_seen": None, "events": []}
     acc, todo = [], list(sel["accepted"])
 
     def stop(msg):
@@ -252,9 +252,9 @@ def build(sel_path, dl_dir, repo):
         if thumbs["host_seen"] is None:
             print("thumburl (أول مرشَّح):", turl)
             thumbs["host_seen"], thumbs["first_thumburl"] = host, turl
-        if host != THUMB_HOST:
-            stop("مضيفُ المصغّر %s لا %s: توقّفنا قبل أي تنزيل ولم نجرّب مضيفًا آخر ولا رابطًا مصوغًا باليد (%s)"
-                 % (host, THUMB_HOST, turl))
+        if host not in THUMB_HOSTS:
+            stop("مضيفُ المصغّر %s ليس من %s: توقّفنا قبل التنزيل ولم نجرّب مضيفًا آخر ولا رابطًا مصوغًا باليد (%s)"
+                 % (host, THUMB_HOSTS, turl))
         sub = os.path.join(dl_dir, m["sha1"]); src = os.path.join(sub, "thumb-%d.bin" % m["thumbw"])
         if not os.path.exists(src):
             raw, waited = None, False

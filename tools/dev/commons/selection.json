@@ -10,14 +10,6 @@
   {
    "batch": 1,
    "target_page": "saudi-coffee/ritual",
-   "title": "File:One dallah per guest (4569431037).jpg",
-   "name": "dallah-guest-hall",
-   "what_page_states": "الوصف: «The guest hall has a huge set of brass and silver Dallah (coffee pots). We were served with kahwa (Arabic coffee), tea, cold drinks and cakes». التصنيفات: Dallah؛ Men of Saudi Arabia. لا يسمّي الوصفُ نفسُه البلدَ؛ السعوديةُ واردةٌ في التصنيف وحدَه.",
-   "note": "تصنيفها Men of Saudi Arabia: قد يكون فيها أشخاص — تُعايَن قبل القبول"
-  },
-  {
-   "batch": 1,
-   "target_page": "saudi-coffee/ritual",
    "title": "File:A dallah of Arabic coffee.jpg",
    "name": "dallah-arabic-coffee",
    "what_page_states": "الوصف: «A dallah of Arabic coffee». التصنيف: Dallah. لا تذكر الصفحةُ بلدًا ولا مكانًا.",
@@ -95,6 +87,12 @@
   }
  ],
  "skipped": [
+  {
+   "batch": 1,
+   "target_page": "saudi-coffee/ritual",
+   "commons_title": "File:One dallah per guest (4569431037).jpg",
+   "reason": "رُفضت بالمعاينة البصرية: في وسط الصورة رجلٌ جالسٌ وجهُه ظاهرٌ يُعرف، وهو أبرزُ ما فيها والدِّلالُ خلفه؛ فموضوعُها الرئيس شخصٌ يُعرف وجهُه. حُذف ملفُّ WebP المحوَّل ولم يُلتزم."
+  },
   {
    "batch": 1,
    "target_page": "saudi-coffee/ritual",
