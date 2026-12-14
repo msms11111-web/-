@@ -68,6 +68,7 @@ PAGES = [
     ("processes/monsooned/", "القهوة المَمطورة"),
     ("origins/rwanda/", "رواندا"),
     ("origins/burundi/", "بوروندي"),
+    ("origins/hawaii/", "هاواي"),
     ("saudi-coffee/naming/", "تسمية القهوة السعودية"),
     ("saudi-coffee/agriculture/", "زراعة البن في السعودية"),
     ("evaluation/cva/", "تقييم قيمة القهوة"),
