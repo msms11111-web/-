@@ -17,27 +17,27 @@
    "approximate": false
   },
   "brewing/espresso/": {
-   "date": "2026-11-03",
-   "sha": "5e17eab9ec815a80206fb47c94e08d2c07a55699",
-   "subject": "ثلاثةُ مقاطع: الإسبريسو والطحن والمعالجات، بعد مراجعتها",
+   "date": "2026-11-10",
+   "sha": "42c97715ac116264637639dbbfb8bb210db93ab8",
+   "subject": "جاهزيةُ الإطلاق: قائمةُ الإطلاق، وأداةُ سطر الإصدار، والمقاطعُ لا تُحمَّل قبل التشغيل",
    "url": "brewing/espresso/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/5e17eab9ec815a80206fb47c94e08d2c07a55699",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42c97715ac116264637639dbbfb8bb210db93ab8",
    "approximate": false
   },
   "brewing/french-press/": {
-   "date": "2026-11-01",
-   "sha": "20e55b32a090c0bffa489ee27c1d233139bcd9af",
-   "subject": "المكبس الفرنسي: مقطعٌ مرئيّ «ما يحجزه الفلتر»، بعد مراجعتين",
+   "date": "2026-11-10",
+   "sha": "42c97715ac116264637639dbbfb8bb210db93ab8",
+   "subject": "جاهزيةُ الإطلاق: قائمةُ الإطلاق، وأداةُ سطر الإصدار، والمقاطعُ لا تُحمَّل قبل التشغيل",
    "url": "brewing/french-press/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/20e55b32a090c0bffa489ee27c1d233139bcd9af",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42c97715ac116264637639dbbfb8bb210db93ab8",
    "approximate": false
   },
   "brewing/grinding/": {
-   "date": "2026-11-03",
-   "sha": "5e17eab9ec815a80206fb47c94e08d2c07a55699",
-   "subject": "ثلاثةُ مقاطع: الإسبريسو والطحن والمعالجات، بعد مراجعتها",
+   "date": "2026-11-10",
+   "sha": "42c97715ac116264637639dbbfb8bb210db93ab8",
+   "subject": "جاهزيةُ الإطلاق: قائمةُ الإطلاق، وأداةُ سطر الإصدار، والمقاطعُ لا تُحمَّل قبل التشغيل",
    "url": "brewing/grinding/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/5e17eab9ec815a80206fb47c94e08d2c07a55699",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42c97715ac116264637639dbbfb8bb210db93ab8",
    "approximate": false
   },
   "brewing/": {
@@ -57,11 +57,11 @@
    "approximate": false
   },
   "brewing/v60/": {
-   "date": "2026-11-01",
-   "sha": "8587abb2c6a16ddc6036d0ddfad186061b3a47f1",
-   "subject": "V60: محاكاةٌ مرئيةٌ للأداة وهي تعمل، موسومةٌ بما هي — رسمٌ ونموذج لا قياس",
+   "date": "2026-11-10",
+   "sha": "42c97715ac116264637639dbbfb8bb210db93ab8",
+   "subject": "جاهزيةُ الإطلاق: قائمةُ الإطلاق، وأداةُ سطر الإصدار، والمقاطعُ لا تُحمَّل قبل التشغيل",
    "url": "brewing/v60/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8587abb2c6a16ddc6036d0ddfad186061b3a47f1",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42c97715ac116264637639dbbfb8bb210db93ab8",
    "approximate": false
   },
   "changelog/": {
@@ -81,11 +81,11 @@
    "approximate": false
   },
   "encyclopedia/": {
-   "date": "2026-11-04",
-   "sha": "f6ade15b0f63fad718ee1c86921478407c30c27d",
-   "subject": "المناشئ الأحد عشر الغائبة: صفحةٌ لكلٍّ ببطاقةٍ موحَّدة، وما لم نبلغه مكتوبٌ باسمه",
+   "date": "2026-12-14",
+   "sha": "393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
+   "subject": "بوروندي: منشأٌ جديدٌ يَعُدّه جدولٌ رسميٌّ مرّتين، وخلافُ سنة 2019 منشورًا بمصادره",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f6ade15b0f63fad718ee1c86921478407c30c27d",
+   "commit": "https://github.com/msms11111-web/qatra/commit/393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -97,11 +97,11 @@
    "approximate": false
   },
   "evaluation/fine-robusta/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "9add5c680d2d98ebf9f53f8f9a2aab18a06c9c02",
+   "subject": "الموجة 105: طبعةُ 2019 من معايير الروبوستا الفاخرة مقروءةً ومقابَلةً بطبعة 2010",
    "url": "evaluation/fine-robusta/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9add5c680d2d98ebf9f53f8f9a2aab18a06c9c02",
    "approximate": false
   },
   "evaluation/flavor-wheel/": {
@@ -113,11 +113,11 @@
    "approximate": false
   },
   "evaluation/green-grading/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "4855486e18bff8cc97b6b500519c0dbdb07d5c97",
+   "subject": "إصلاح مصدرٍ أُزيل، والموجات 110–112: بطاقات بيرو وإندونيسيا وإثيوبيا",
    "url": "evaluation/green-grading/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/4855486e18bff8cc97b6b500519c0dbdb07d5c97",
    "approximate": false
   },
   "evaluation/": {
@@ -145,11 +145,11 @@
    "approximate": false
   },
   "": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-10",
+   "sha": "42c97715ac116264637639dbbfb8bb210db93ab8",
+   "subject": "جاهزيةُ الإطلاق: قائمةُ الإطلاق، وأداةُ سطر الإصدار، والمقاطعُ لا تُحمَّل قبل التشغيل",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42c97715ac116264637639dbbfb8bb210db93ab8",
    "approximate": false
   },
   "market/certifications/": {
@@ -249,177 +249,203 @@
    "approximate": false
   },
   "methodology/": {
-   "date": "2026-11-03",
-   "sha": "d9c2deddd03e339b31ada974adf79bbea24d5ebf",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "date": "2026-12-04",
+   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d9c2deddd03e339b31ada974adf79bbea24d5ebf",
+   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
    "approximate": false
   },
   "origins/brazil/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "c638eb54b7554c51a4319d4acc64f34bdd965bc8",
+   "subject": "البرازيل: «مساحتُهم في الإنتاج» بدل «المنتِجة»، فلا تُزاحم صفحةَ المناشئ في «الدول المنتجة»",
    "url": "origins/brazil/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c638eb54b7554c51a4319d4acc64f34bdd965bc8",
+   "approximate": false
+  },
+  "origins/burundi/": {
+   "date": "2026-12-14",
+   "sha": "393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
+   "subject": "بوروندي: منشأٌ جديدٌ يَعُدّه جدولٌ رسميٌّ مرّتين، وخلافُ سنة 2019 منشورًا بمصادره",
+   "url": "origins/burundi/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
    "approximate": false
   },
   "origins/china/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-06",
+   "sha": "e888925c4f3f28aaa1283817ab9c61a46e7d158d",
+   "subject": "الموجات 113–134: بطاقاتُ عشرين منشأً، وجدولُ منظمة القهوة الدولية",
+   "url": "origins/china/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e888925c4f3f28aaa1283817ab9c61a46e7d158d",
+   "approximate": false
   },
   "origins/colombia/": {
-   "date": "2026-10-31",
-   "sha": "2475fe1c94e7d1eb47ec66ebb76ad62c346b33e1",
-   "subject": "هويلا: رقمُ الإنتاج بوحدتيه من تقرير لجنة الإقليم 2023، ومحسوبٌ بنصّه",
+   "date": "2026-11-06",
+   "sha": "1f0699882ccbba72823a0715a4bb8a4bf155e074",
+   "subject": "كولومبيا: الإنتاجُ بالإقليم بأرقام الاتحاد كما نقلتها حكومةُ هويلا، ومقاما الغزارة",
    "url": "origins/colombia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2475fe1c94e7d1eb47ec66ebb76ad62c346b33e1",
+   "commit": "https://github.com/msms11111-web/qatra/commit/1f0699882ccbba72823a0715a4bb8a4bf155e074",
    "approximate": false
   },
   "origins/costa-rica/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "e888925c4f3f28aaa1283817ab9c61a46e7d158d",
+   "subject": "الموجات 113–134: بطاقاتُ عشرين منشأً، وجدولُ منظمة القهوة الدولية",
    "url": "origins/costa-rica/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e888925c4f3f28aaa1283817ab9c61a46e7d158d",
    "approximate": false
   },
   "origins/cote-divoire/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-07",
+   "sha": "b952b69382bb72b3541c8254ad45591a13809fbe",
+   "subject": "الخاناتُ الفارغة: موسمُ ساحل العاج وفنزويلا وماليزيا، ومعالجةُ ماليزيا",
+   "url": "origins/cote-divoire/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b952b69382bb72b3541c8254ad45591a13809fbe",
+   "approximate": false
   },
   "origins/ecuador/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-07",
+   "sha": "c5cea7a3060f1f7c34aad9592939d3970edad55f",
+   "subject": "الخاناتُ الفارغة: سلالاتُ الإكوادور ولاوس",
+   "url": "origins/ecuador/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c5cea7a3060f1f7c34aad9592939d3970edad55f",
+   "approximate": false
   },
   "origins/el-salvador/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-06",
+   "sha": "34ddadef85ace415065f1152f1bb6f17e10d8c7d",
+   "subject": "شجرةُ السلالات: سبعةُ فروعٍ جديدة نسبُها مكتوبٌ بمصدره في صفحات المناشئ",
+   "url": "origins/el-salvador/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/34ddadef85ace415065f1152f1bb6f17e10d8c7d",
+   "approximate": false
   },
   "origins/ethiopia/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "4855486e18bff8cc97b6b500519c0dbdb07d5c97",
+   "subject": "إصلاح مصدرٍ أُزيل، والموجات 110–112: بطاقات بيرو وإندونيسيا وإثيوبيا",
    "url": "origins/ethiopia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/4855486e18bff8cc97b6b500519c0dbdb07d5c97",
    "approximate": false
   },
   "origins/guatemala/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "e888925c4f3f28aaa1283817ab9c61a46e7d158d",
+   "subject": "الموجات 113–134: بطاقاتُ عشرين منشأً، وجدولُ منظمة القهوة الدولية",
    "url": "origins/guatemala/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e888925c4f3f28aaa1283817ab9c61a46e7d158d",
    "approximate": false
   },
   "origins/honduras/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "2a03f54f0d59be6791d7d7a390abcbf1770ed239",
+   "subject": "تقويةُ البرازيل وكولومبيا وكينيا، وإصلاحُ شاهدَي بحث",
    "url": "origins/honduras/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2a03f54f0d59be6791d7d7a390abcbf1770ed239",
    "approximate": false
   },
   "origins/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-11",
+   "sha": "891ddd492f541534e7073cac698af21d74cb14b0",
+   "subject": "صفحةُ دوي تونغ ودوي تشانغ: اسمان تايلانديان محميّان من وثيقتَي تسجيلهما",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/891ddd492f541534e7073cac698af21d74cb14b0",
    "approximate": false
   },
   "origins/india/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "e888925c4f3f28aaa1283817ab9c61a46e7d158d",
+   "subject": "الموجات 113–134: بطاقاتُ عشرين منشأً، وجدولُ منظمة القهوة الدولية",
    "url": "origins/india/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e888925c4f3f28aaa1283817ab9c61a46e7d158d",
    "approximate": false
   },
   "origins/indonesia/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-10",
+   "sha": "80ba85581bf776649f9d8f59646158e44af7e17d",
+   "subject": "صفحةُ منطقة غايو، ورقمٌ رسميٌّ لرطوبة التقشير الرطب",
    "url": "origins/indonesia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/80ba85581bf776649f9d8f59646158e44af7e17d",
    "approximate": false
   },
   "origins/kenya/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "2a03f54f0d59be6791d7d7a390abcbf1770ed239",
+   "subject": "تقويةُ البرازيل وكولومبيا وكينيا، وإصلاحُ شاهدَي بحث",
    "url": "origins/kenya/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2a03f54f0d59be6791d7d7a390abcbf1770ed239",
    "approximate": false
   },
   "origins/laos/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-07",
+   "sha": "b9a8b696df91acaab7db80162c10342e085d9a2e",
+   "subject": "لاوس: «كتيّب المجلس» تصير «كتيّب مجلس البنّ» — إصلاحُ فحص البحث عند سببه",
+   "url": "origins/laos/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b9a8b696df91acaab7db80162c10342e085d9a2e",
+   "approximate": false
   },
   "origins/malaysia/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-07",
+   "sha": "b952b69382bb72b3541c8254ad45591a13809fbe",
+   "subject": "الخاناتُ الفارغة: موسمُ ساحل العاج وفنزويلا وماليزيا، ومعالجةُ ماليزيا",
+   "url": "origins/malaysia/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b952b69382bb72b3541c8254ad45591a13809fbe",
+   "approximate": false
   },
   "origins/mexico/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "7a8a868db45f952693b51f938fc8fe963df11f82",
+   "subject": "الموجتان 108 و109: خاناتُ البطاقات في غواتيمالا وكوستاريكا وهندوراس والمكسيك",
    "url": "origins/mexico/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/7a8a868db45f952693b51f938fc8fe963df11f82",
    "approximate": false
   },
   "origins/nicaragua/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-06",
+   "sha": "e888925c4f3f28aaa1283817ab9c61a46e7d158d",
+   "subject": "الموجات 113–134: بطاقاتُ عشرين منشأً، وجدولُ منظمة القهوة الدولية",
+   "url": "origins/nicaragua/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e888925c4f3f28aaa1283817ab9c61a46e7d158d",
+   "approximate": false
   },
   "origins/panama/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "53c4e06c62c398c60e08b53aa54dce4973882745",
+   "subject": "إصلاحُ أربعة شواهد بحثٍ أزاحتها الموجاتُ الجديدة، عند سببها",
    "url": "origins/panama/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/53c4e06c62c398c60e08b53aa54dce4973882745",
    "approximate": false
   },
   "origins/papua-new-guinea/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-07",
+   "sha": "b1092d6c79746397ff58c78893279921e99b7ae7",
+   "subject": "شروطُ الرفع: ساحلُ العاج بأرقام مجلس البنّ والكاكاو، وبابوا غينيا الجديدة بإحصاء مؤسسة صناعة البنّ",
+   "url": "origins/papua-new-guinea/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b1092d6c79746397ff58c78893279921e99b7ae7",
+   "approximate": false
   },
   "origins/peru/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "4855486e18bff8cc97b6b500519c0dbdb07d5c97",
+   "subject": "إصلاح مصدرٍ أُزيل، والموجات 110–112: بطاقات بيرو وإندونيسيا وإثيوبيا",
    "url": "origins/peru/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/4855486e18bff8cc97b6b500519c0dbdb07d5c97",
    "approximate": false
   },
   "origins/philippines/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-07",
+   "sha": "b1092d6c79746397ff58c78893279921e99b7ae7",
+   "subject": "شروطُ الرفع: ساحلُ العاج بأرقام مجلس البنّ والكاكاو، وبابوا غينيا الجديدة بإحصاء مؤسسة صناعة البنّ",
+   "url": "origins/philippines/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b1092d6c79746397ff58c78893279921e99b7ae7",
+   "approximate": false
   },
   "origins/rwanda/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "53c4e06c62c398c60e08b53aa54dce4973882745",
+   "subject": "إصلاحُ أربعة شواهد بحثٍ أزاحتها الموجاتُ الجديدة، عند سببها",
    "url": "origins/rwanda/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/53c4e06c62c398c60e08b53aa54dce4973882745",
    "approximate": false
   },
   "origins/tanzania/": {
@@ -431,63 +457,67 @@
    "approximate": false
   },
   "origins/thailand/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-11",
+   "sha": "891ddd492f541534e7073cac698af21d74cb14b0",
+   "subject": "صفحةُ دوي تونغ ودوي تشانغ: اسمان تايلانديان محميّان من وثيقتَي تسجيلهما",
+   "url": "origins/thailand/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/891ddd492f541534e7073cac698af21d74cb14b0",
+   "approximate": false
   },
   "origins/uganda/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "e888925c4f3f28aaa1283817ab9c61a46e7d158d",
+   "subject": "الموجات 113–134: بطاقاتُ عشرين منشأً، وجدولُ منظمة القهوة الدولية",
    "url": "origins/uganda/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e888925c4f3f28aaa1283817ab9c61a46e7d158d",
    "approximate": false
   },
   "origins/venezuela/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-11-07",
+   "sha": "ed9d2a543f0921496c25df2192497d6bab1d0574",
+   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "url": "origins/venezuela/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ed9d2a543f0921496c25df2192497d6bab1d0574",
+   "approximate": false
   },
   "origins/vietnam/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "53c4e06c62c398c60e08b53aa54dce4973882745",
+   "subject": "إصلاحُ أربعة شواهد بحثٍ أزاحتها الموجاتُ الجديدة، عند سببها",
    "url": "origins/vietnam/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/53c4e06c62c398c60e08b53aa54dce4973882745",
    "approximate": false
   },
   "origins/yemen/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-07",
+   "sha": "73c9f513cef796633d73abc48e34c05a0270bfa8",
+   "subject": "فحصُ البحث عند سببه: «البعثة الفرنسية» تعود إلى صفحة SL28 وSL34",
    "url": "origins/yemen/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/73c9f513cef796633d73abc48e34c05a0270bfa8",
    "approximate": false
   },
   "processes/anaerobic/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-15",
+   "sha": "c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
+   "subject": "المعالجات: مخطَّطُ خطواتٍ مرسومٌ من نصّ الصفحة في خمس صفحات",
    "url": "processes/anaerobic/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
    "approximate": false
   },
   "processes/cascara/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "f006077ae55762c3791bb5666684fadf9055d06a",
+   "subject": "الفيوران في القهوة صفحةً جديدة، والقشرُ يجد وثيقتَه التاريخية في الموسوعة نفسِها",
    "url": "processes/cascara/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f006077ae55762c3791bb5666684fadf9055d06a",
    "approximate": false
   },
   "processes/drying/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "4855486e18bff8cc97b6b500519c0dbdb07d5c97",
+   "subject": "إصلاح مصدرٍ أُزيل، والموجات 110–112: بطاقات بيرو وإندونيسيا وإثيوبيا",
    "url": "processes/drying/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/4855486e18bff8cc97b6b500519c0dbdb07d5c97",
    "approximate": false
   },
   "processes/fermentation/": {
@@ -499,43 +529,43 @@
    "approximate": false
   },
   "processes/honey/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-15",
+   "sha": "c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
+   "subject": "المعالجات: مخطَّطُ خطواتٍ مرسومٌ من نصّ الصفحة في خمس صفحات",
    "url": "processes/honey/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
    "approximate": false
   },
   "processes/": {
-   "date": "2026-11-03",
-   "sha": "5e17eab9ec815a80206fb47c94e08d2c07a55699",
-   "subject": "ثلاثةُ مقاطع: الإسبريسو والطحن والمعالجات، بعد مراجعتها",
+   "date": "2026-11-10",
+   "sha": "42c97715ac116264637639dbbfb8bb210db93ab8",
+   "subject": "جاهزيةُ الإطلاق: قائمةُ الإطلاق، وأداةُ سطر الإصدار، والمقاطعُ لا تُحمَّل قبل التشغيل",
    "url": "processes/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/5e17eab9ec815a80206fb47c94e08d2c07a55699",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42c97715ac116264637639dbbfb8bb210db93ab8",
    "approximate": false
   },
   "processes/monsooned/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-15",
+   "sha": "c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
+   "subject": "المعالجات: مخطَّطُ خطواتٍ مرسومٌ من نصّ الصفحة في خمس صفحات",
    "url": "processes/monsooned/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
    "approximate": false
   },
   "processes/natural/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-15",
+   "sha": "c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
+   "subject": "المعالجات: مخطَّطُ خطواتٍ مرسومٌ من نصّ الصفحة في خمس صفحات",
    "url": "processes/natural/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
    "approximate": false
   },
   "processes/washed/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-15",
+   "sha": "c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
+   "subject": "المعالجات: مخطَّطُ خطواتٍ مرسومٌ من نصّ الصفحة في خمس صفحات",
    "url": "processes/washed/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
    "approximate": false
   },
   "processes/water/": {
@@ -546,12 +576,36 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
    "approximate": false
   },
+  "regions/antigua/": {
+   "date": "2026-11-05",
+   "sha": "b99e0b822b3ba02ff0c03c017f4f8293e7823411",
+   "subject": "أنتيغوا وتارازو: تسميتا منشأٍ في أمريكا الوسطى بنصوصهما الرسمية، وتصحيحُ فكّ «Dhl» في كوستاريكا",
+   "url": "regions/antigua/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b99e0b822b3ba02ff0c03c017f4f8293e7823411",
+   "approximate": false
+  },
   "regions/cerrado-mineiro/": {
    "date": "2026-10-31",
    "sha": "bf3d3aa51454000cb558d7e53e18f5d2798ac010",
    "subject": "سيرادو ميناس: قُرئ قرارا معهد ميناس 397/2000 و561/2002، وقائمةُ 2019",
    "url": "regions/cerrado-mineiro/",
    "commit": "https://github.com/msms11111-web/qatra/commit/bf3d3aa51454000cb558d7e53e18f5d2798ac010",
+   "approximate": false
+  },
+  "regions/doi-tung-doi-chaang/": {
+   "date": "2026-11-11",
+   "sha": "891ddd492f541534e7073cac698af21d74cb14b0",
+   "subject": "صفحةُ دوي تونغ ودوي تشانغ: اسمان تايلانديان محميّان من وثيقتَي تسجيلهما",
+   "url": "regions/doi-tung-doi-chaang/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/891ddd492f541534e7073cac698af21d74cb14b0",
+   "approximate": false
+  },
+  "regions/gayo/": {
+   "date": "2026-11-10",
+   "sha": "61e02b506615561a3c4184b321c33328af4222a5",
+   "subject": "غايو: عنوانُ قسم الاسم بلا «تسجيل» — إصلاحُ فحص البحث عند سببه",
+   "url": "regions/gayo/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/61e02b506615561a3c4184b321c33328af4222a5",
    "approximate": false
   },
   "regions/guji/": {
@@ -570,6 +624,30 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/2475fe1c94e7d1eb47ec66ebb76ad62c346b33e1",
    "approximate": false
   },
+  "regions/narino-tolima/": {
+   "date": "2026-11-05",
+   "sha": "87269d8e0ff7cec7ff7d2641598cacd3890e51e9",
+   "subject": "نارينيو وتوليما: تسميتا منشأٍ كولومبيتان بقرارين حكوميين، ومساحاتٌ بتواريخها، وأكياسٌ بلا وزن",
+   "url": "regions/narino-tolima/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/87269d8e0ff7cec7ff7d2641598cacd3890e51e9",
+   "approximate": false
+  },
+  "regions/tarrazu/": {
+   "date": "2026-11-05",
+   "sha": "b99e0b822b3ba02ff0c03c017f4f8293e7823411",
+   "subject": "أنتيغوا وتارازو: تسميتا منشأٍ في أمريكا الوسطى بنصوصهما الرسمية، وتصحيحُ فكّ «Dhl» في كوستاريكا",
+   "url": "regions/tarrazu/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b99e0b822b3ba02ff0c03c017f4f8293e7823411",
+   "approximate": false
+  },
+  "regions/yirgacheffe-sidama/": {
+   "date": "2026-11-05",
+   "sha": "5829842439f6f4b0336ebe01beb124dd8627e4e2",
+   "subject": "يرغاتشيفي وسيداما: علامتان تجاريتان لا تسميتا منشأ، ومساحةُ البنّ في جيديو وسيداما من الإحصاء الرسمي",
+   "url": "regions/yirgacheffe-sidama/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/5829842439f6f4b0336ebe01beb124dd8627e4e2",
+   "approximate": false
+  },
   "roasting/first-crack/": {
    "date": "2026-10-31",
    "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
@@ -579,35 +657,35 @@
    "approximate": false
   },
   "roasting/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "119c3aa0336d0df1e0ec942b6d975006dfa10ec8",
+   "subject": "الموجتان 106 و107: المواصفةُ الإندونيسية للبنّ الأخضر، وSCA-110 مسوَّدةٌ لا معيار",
    "url": "roasting/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/119c3aa0336d0df1e0ec942b6d975006dfa10ec8",
    "approximate": false
   },
   "saudi-coffee/agriculture/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-03",
+   "sha": "ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
+   "subject": "القهوة السعودية: خمسُ صورٍ من Wikimedia Commons بعزوها، وسجلُّ الصور وفحصُه",
    "url": "saudi-coffee/agriculture/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
    "approximate": false
   },
   "saudi-coffee/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-03",
+   "sha": "ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
+   "subject": "القهوة السعودية: خمسُ صورٍ من Wikimedia Commons بعزوها، وسجلُّ الصور وفحصُه",
    "url": "saudi-coffee/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
    "approximate": false
   },
   "saudi-coffee/khawlani/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-03",
+   "sha": "ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
+   "subject": "القهوة السعودية: خمسُ صورٍ من Wikimedia Commons بعزوها، وسجلُّ الصور وفحصُه",
    "url": "saudi-coffee/khawlani/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
    "approximate": false
   },
   "saudi-coffee/naming/": {
@@ -619,11 +697,11 @@
    "approximate": false
   },
   "saudi-coffee/ritual/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-03",
+   "sha": "ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
+   "subject": "القهوة السعودية: خمسُ صورٍ من Wikimedia Commons بعزوها، وسجلُّ الصور وفحصُه",
    "url": "saudi-coffee/ritual/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
    "approximate": false
   },
   "saudi-coffee/standards/": {
@@ -675,11 +753,11 @@
    "approximate": false
   },
   "science/decaffeination/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "6450f4b8abc247ea1e789b74f8933d0a68399823",
+   "subject": "نزع الكافيين: نصّا ألمانيا وسويسرا مقروءين، ومسحٌ رقابيٌّ بافاري",
    "url": "science/decaffeination/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/6450f4b8abc247ea1e789b74f8933d0a68399823",
    "approximate": false
   },
   "science/degassing/": {
@@ -706,12 +784,20 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
    "approximate": false
   },
+  "science/furan/": {
+   "date": "2026-11-06",
+   "sha": "f006077ae55762c3791bb5666684fadf9055d06a",
+   "subject": "الفيوران في القهوة صفحةً جديدة، والقشرُ يجد وثيقتَه التاريخية في الموسوعة نفسِها",
+   "url": "science/furan/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f006077ae55762c3791bb5666684fadf9055d06a",
+   "approximate": false
+  },
   "science/health/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-06",
+   "sha": "e5df5e06d7ef2b23b880d7ab45150b7837422155",
+   "subject": "القهوة والصحة: تصحيحُ المراجعة المظلّية مقروءًا، وخلاصةُ المجلَّد 116 لكل موضع، والتوصيةُ بالأكواب ووحدتُها",
    "url": "science/health/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e5df5e06d7ef2b23b880d7ab45150b7837422155",
    "approximate": false
   },
   "science/": {
@@ -763,43 +849,51 @@
    "approximate": false
   },
   "species/arabica/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-04",
+   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
    "url": "species/arabica/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
    "approximate": false
   },
   "species/canephora/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-04",
+   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
    "url": "species/canephora/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
    "approximate": false
   },
   "species/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-11-10",
+   "sha": "96ba0c1db350608347e67ab117e84979d6739839",
+   "subject": "صفحتان للسلالات: 74110 و74112، وباكاس وفيلا سارتشي",
    "url": "species/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/96ba0c1db350608347e67ab117e84979d6739839",
    "approximate": false
   },
   "species/liberica/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-04",
+   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
    "url": "species/liberica/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
    "approximate": false
   },
   "species/stenophylla/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-04",
+   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
    "url": "species/stenophylla/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "approximate": false
+  },
+  "varieties/74110-74112/": {
+   "date": "2026-11-10",
+   "sha": "96ba0c1db350608347e67ab117e84979d6739839",
+   "subject": "صفحتان للسلالات: 74110 و74112، وباكاس وفيلا سارتشي",
+   "url": "varieties/74110-74112/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/96ba0c1db350608347e67ab117e84979d6739839",
    "approximate": false
   },
   "varieties/caturra/": {
@@ -834,12 +928,44 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
    "approximate": false
   },
+  "varieties/mundo-novo-catuai/": {
+   "date": "2026-12-04",
+   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
+   "url": "varieties/mundo-novo-catuai/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "approximate": false
+  },
+  "varieties/pacamara/": {
+   "date": "2026-11-07",
+   "sha": "1eb14f035205705f7355a77fbe314664689fa76f",
+   "subject": "ثلاثُ صفحاتٍ لسلالاتٍ مشهورة: SL28 وSL34، وموندو نوفو وكاتوايي، وباكامارا",
+   "url": "varieties/pacamara/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/1eb14f035205705f7355a77fbe314664689fa76f",
+   "approximate": false
+  },
+  "varieties/pacas-villa-sarchi/": {
+   "date": "2026-11-10",
+   "sha": "96ba0c1db350608347e67ab117e84979d6739839",
+   "subject": "صفحتان للسلالات: 74110 و74112، وباكاس وفيلا سارتشي",
+   "url": "varieties/pacas-villa-sarchi/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/96ba0c1db350608347e67ab117e84979d6739839",
+   "approximate": false
+  },
+  "varieties/sl28-sl34/": {
+   "date": "2026-11-07",
+   "sha": "73c9f513cef796633d73abc48e34c05a0270bfa8",
+   "subject": "فحصُ البحث عند سببه: «البعثة الفرنسية» تعود إلى صفحة SL28 وSL34",
+   "url": "varieties/sl28-sl34/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/73c9f513cef796633d73abc48e34c05a0270bfa8",
+   "approximate": false
+  },
   "varieties/timor-catimor/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-04",
+   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
    "url": "varieties/timor-catimor/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
    "approximate": false
   },
   "varieties/typica-bourbon/": {
@@ -853,12 +979,456 @@
  },
  "history": [
   {
+   "date": "2026-12-14",
+   "sha": "393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
+   "subject": "بوروندي: منشأٌ جديدٌ يَعُدّه جدولٌ رسميٌّ مرّتين، وخلافُ سنة 2019 منشورًا بمصادره",
+   "commit": "https://github.com/msms11111-web/qatra/commit/393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
+   "pages": [
+    "encyclopedia/",
+    "origins/burundi/"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
+   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "pages": [
+    "methodology/",
+    "species/arabica/",
+    "species/canephora/",
+    "species/liberica/",
+    "species/stenophylla/",
+    "varieties/mundo-novo-catuai/",
+    "varieties/timor-catimor/"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "sha": "ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
+   "subject": "القهوة السعودية: خمسُ صورٍ من Wikimedia Commons بعزوها، وسجلُّ الصور وفحصُه",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
+   "pages": [
+    "methodology/",
+    "saudi-coffee/",
+    "saudi-coffee/agriculture/",
+    "saudi-coffee/khawlani/",
+    "saudi-coffee/ritual/"
+   ]
+  },
+  {
+   "date": "2026-11-15",
+   "sha": "c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
+   "subject": "المعالجات: مخطَّطُ خطواتٍ مرسومٌ من نصّ الصفحة في خمس صفحات",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
+   "pages": [
+    "methodology/",
+    "processes/anaerobic/",
+    "processes/honey/",
+    "processes/monsooned/",
+    "processes/natural/",
+    "processes/washed/"
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "sha": "891ddd492f541534e7073cac698af21d74cb14b0",
+   "subject": "صفحةُ دوي تونغ ودوي تشانغ: اسمان تايلانديان محميّان من وثيقتَي تسجيلهما",
+   "commit": "https://github.com/msms11111-web/qatra/commit/891ddd492f541534e7073cac698af21d74cb14b0",
+   "pages": [
+    "encyclopedia/",
+    "origins/",
+    "origins/thailand/",
+    "regions/doi-tung-doi-chaang/"
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "sha": "96ba0c1db350608347e67ab117e84979d6739839",
+   "subject": "صفحتان للسلالات: 74110 و74112، وباكاس وفيلا سارتشي",
+   "commit": "https://github.com/msms11111-web/qatra/commit/96ba0c1db350608347e67ab117e84979d6739839",
+   "pages": [
+    "encyclopedia/",
+    "species/",
+    "varieties/74110-74112/",
+    "varieties/pacas-villa-sarchi/"
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "sha": "80ba85581bf776649f9d8f59646158e44af7e17d",
+   "subject": "صفحةُ منطقة غايو، ورقمٌ رسميٌّ لرطوبة التقشير الرطب",
+   "commit": "https://github.com/msms11111-web/qatra/commit/80ba85581bf776649f9d8f59646158e44af7e17d",
+   "pages": [
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/indonesia/",
+    "regions/gayo/"
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "sha": "61e02b506615561a3c4184b321c33328af4222a5",
+   "subject": "غايو: عنوانُ قسم الاسم بلا «تسجيل» — إصلاحُ فحص البحث عند سببه",
+   "commit": "https://github.com/msms11111-web/qatra/commit/61e02b506615561a3c4184b321c33328af4222a5",
+   "pages": [
+    "regions/gayo/"
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "sha": "42c97715ac116264637639dbbfb8bb210db93ab8",
+   "subject": "جاهزيةُ الإطلاق: قائمةُ الإطلاق، وأداةُ سطر الإصدار، والمقاطعُ لا تُحمَّل قبل التشغيل",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42c97715ac116264637639dbbfb8bb210db93ab8",
+   "pages": [
+    "",
+    "brewing/espresso/",
+    "brewing/french-press/",
+    "brewing/grinding/",
+    "brewing/v60/",
+    "processes/"
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "sha": "ed9d2a543f0921496c25df2192497d6bab1d0574",
+   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ed9d2a543f0921496c25df2192497d6bab1d0574",
+   "pages": [
+    "origins/venezuela/"
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "sha": "cf583bda7065dc50c8417b1de448febb48e332a8",
+   "subject": "اليمن: موسمُ الحصاد بالأشهر من مصدرين لا يتّفقان — آخرُ خانةٍ فارغةٍ في البطاقات",
+   "commit": "https://github.com/msms11111-web/qatra/commit/cf583bda7065dc50c8417b1de448febb48e332a8",
+   "pages": [
+    "methodology/",
+    "origins/yemen/"
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "sha": "c5cea7a3060f1f7c34aad9592939d3970edad55f",
+   "subject": "الخاناتُ الفارغة: سلالاتُ الإكوادور ولاوس",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c5cea7a3060f1f7c34aad9592939d3970edad55f",
+   "pages": [
+    "methodology/",
+    "origins/ecuador/",
+    "origins/laos/"
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "sha": "be59628b7d9ec5dfa48e2dfe4f147894efdd82c7",
+   "subject": "المنهج: سطرُ «مناشئُ بلا ملفٍّ مؤسسيٍّ وطني» يُضيَّق بما بُلغ",
+   "commit": "https://github.com/msms11111-web/qatra/commit/be59628b7d9ec5dfa48e2dfe4f147894efdd82c7",
+   "pages": [
+    "methodology/"
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "sha": "b9a8b696df91acaab7db80162c10342e085d9a2e",
+   "subject": "لاوس: «كتيّب المجلس» تصير «كتيّب مجلس البنّ» — إصلاحُ فحص البحث عند سببه",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b9a8b696df91acaab7db80162c10342e085d9a2e",
+   "pages": [
+    "origins/laos/"
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "sha": "b952b69382bb72b3541c8254ad45591a13809fbe",
+   "subject": "الخاناتُ الفارغة: موسمُ ساحل العاج وفنزويلا وماليزيا، ومعالجةُ ماليزيا",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b952b69382bb72b3541c8254ad45591a13809fbe",
+   "pages": [
+    "methodology/",
+    "origins/cote-divoire/",
+    "origins/malaysia/",
+    "origins/venezuela/"
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "sha": "b1092d6c79746397ff58c78893279921e99b7ae7",
+   "subject": "شروطُ الرفع: ساحلُ العاج بأرقام مجلس البنّ والكاكاو، وبابوا غينيا الجديدة بإحصاء مؤسسة صناعة البنّ",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b1092d6c79746397ff58c78893279921e99b7ae7",
+   "pages": [
+    "origins/cote-divoire/",
+    "origins/ecuador/",
+    "origins/laos/",
+    "origins/malaysia/",
+    "origins/papua-new-guinea/",
+    "origins/philippines/",
+    "origins/thailand/",
+    "origins/venezuela/"
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "sha": "73c9f513cef796633d73abc48e34c05a0270bfa8",
+   "subject": "فحصُ البحث عند سببه: «البعثة الفرنسية» تعود إلى صفحة SL28 وSL34",
+   "commit": "https://github.com/msms11111-web/qatra/commit/73c9f513cef796633d73abc48e34c05a0270bfa8",
+   "pages": [
+    "origins/yemen/",
+    "varieties/sl28-sl34/"
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "sha": "1eb14f035205705f7355a77fbe314664689fa76f",
+   "subject": "ثلاثُ صفحاتٍ لسلالاتٍ مشهورة: SL28 وSL34، وموندو نوفو وكاتوايي، وباكامارا",
+   "commit": "https://github.com/msms11111-web/qatra/commit/1eb14f035205705f7355a77fbe314664689fa76f",
+   "pages": [
+    "encyclopedia/",
+    "species/",
+    "varieties/mundo-novo-catuai/",
+    "varieties/pacamara/",
+    "varieties/sl28-sl34/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "f006077ae55762c3791bb5666684fadf9055d06a",
+   "subject": "الفيوران في القهوة صفحةً جديدة، والقشرُ يجد وثيقتَه التاريخية في الموسوعة نفسِها",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f006077ae55762c3791bb5666684fadf9055d06a",
+   "pages": [
+    "encyclopedia/",
+    "methodology/",
+    "processes/cascara/",
+    "science/furan/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "e888925c4f3f28aaa1283817ab9c61a46e7d158d",
+   "subject": "الموجات 113–134: بطاقاتُ عشرين منشأً، وجدولُ منظمة القهوة الدولية",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e888925c4f3f28aaa1283817ab9c61a46e7d158d",
+   "pages": [
+    "methodology/",
+    "origins/china/",
+    "origins/costa-rica/",
+    "origins/cote-divoire/",
+    "origins/ecuador/",
+    "origins/el-salvador/",
+    "origins/guatemala/",
+    "origins/india/",
+    "origins/indonesia/",
+    "origins/laos/",
+    "origins/malaysia/",
+    "origins/nicaragua/",
+    "origins/panama/",
+    "origins/papua-new-guinea/",
+    "origins/philippines/",
+    "origins/rwanda/",
+    "origins/thailand/",
+    "origins/uganda/",
+    "origins/venezuela/",
+    "origins/vietnam/",
+    "origins/yemen/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "e5df5e06d7ef2b23b880d7ab45150b7837422155",
+   "subject": "القهوة والصحة: تصحيحُ المراجعة المظلّية مقروءًا، وخلاصةُ المجلَّد 116 لكل موضع، والتوصيةُ بالأكواب ووحدتُها",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e5df5e06d7ef2b23b880d7ab45150b7837422155",
+   "pages": [
+    "methodology/",
+    "science/health/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "c638eb54b7554c51a4319d4acc64f34bdd965bc8",
+   "subject": "البرازيل: «مساحتُهم في الإنتاج» بدل «المنتِجة»، فلا تُزاحم صفحةَ المناشئ في «الدول المنتجة»",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c638eb54b7554c51a4319d4acc64f34bdd965bc8",
+   "pages": [
+    "origins/brazil/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "9b6cd720bf90c3d3a0b44ee99a0e9220cff8c516",
+   "subject": "القهوة المَمطورة: سجلُّ التسجيل الهندي، وخطواتُ التمطير ومدّتُه من وثيقة الطلب نفسِها، وتصحيح",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9b6cd720bf90c3d3a0b44ee99a0e9220cff8c516",
+   "pages": [
+    "methodology/",
+    "processes/monsooned/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "9add5c680d2d98ebf9f53f8f9a2aab18a06c9c02",
+   "subject": "الموجة 105: طبعةُ 2019 من معايير الروبوستا الفاخرة مقروءةً ومقابَلةً بطبعة 2010",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9add5c680d2d98ebf9f53f8f9a2aab18a06c9c02",
+   "pages": [
+    "evaluation/fine-robusta/",
+    "methodology/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "7a8a868db45f952693b51f938fc8fe963df11f82",
+   "subject": "الموجتان 108 و109: خاناتُ البطاقات في غواتيمالا وكوستاريكا وهندوراس والمكسيك",
+   "commit": "https://github.com/msms11111-web/qatra/commit/7a8a868db45f952693b51f938fc8fe963df11f82",
+   "pages": [
+    "methodology/",
+    "origins/costa-rica/",
+    "origins/guatemala/",
+    "origins/honduras/",
+    "origins/mexico/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "6450f4b8abc247ea1e789b74f8933d0a68399823",
+   "subject": "نزع الكافيين: نصّا ألمانيا وسويسرا مقروءين، ومسحٌ رقابيٌّ بافاري",
+   "commit": "https://github.com/msms11111-web/qatra/commit/6450f4b8abc247ea1e789b74f8933d0a68399823",
+   "pages": [
+    "methodology/",
+    "science/decaffeination/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "53c4e06c62c398c60e08b53aa54dce4973882745",
+   "subject": "إصلاحُ أربعة شواهد بحثٍ أزاحتها الموجاتُ الجديدة، عند سببها",
+   "commit": "https://github.com/msms11111-web/qatra/commit/53c4e06c62c398c60e08b53aa54dce4973882745",
+   "pages": [
+    "origins/panama/",
+    "origins/papua-new-guinea/",
+    "origins/rwanda/",
+    "origins/vietnam/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "4855486e18bff8cc97b6b500519c0dbdb07d5c97",
+   "subject": "إصلاح مصدرٍ أُزيل، والموجات 110–112: بطاقات بيرو وإندونيسيا وإثيوبيا",
+   "commit": "https://github.com/msms11111-web/qatra/commit/4855486e18bff8cc97b6b500519c0dbdb07d5c97",
+   "pages": [
+    "evaluation/green-grading/",
+    "methodology/",
+    "origins/ethiopia/",
+    "origins/indonesia/",
+    "origins/peru/",
+    "processes/drying/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "34ddadef85ace415065f1152f1bb6f17e10d8c7d",
+   "subject": "شجرةُ السلالات: سبعةُ فروعٍ جديدة نسبُها مكتوبٌ بمصدره في صفحات المناشئ",
+   "commit": "https://github.com/msms11111-web/qatra/commit/34ddadef85ace415065f1152f1bb6f17e10d8c7d",
+   "pages": [
+    "encyclopedia/",
+    "origins/el-salvador/",
+    "origins/papua-new-guinea/",
+    "origins/thailand/",
+    "species/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "2a03f54f0d59be6791d7d7a390abcbf1770ed239",
+   "subject": "تقويةُ البرازيل وكولومبيا وكينيا، وإصلاحُ شاهدَي بحث",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2a03f54f0d59be6791d7d7a390abcbf1770ed239",
+   "pages": [
+    "origins/brazil/",
+    "origins/colombia/",
+    "origins/honduras/",
+    "origins/kenya/",
+    "species/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "1f0699882ccbba72823a0715a4bb8a4bf155e074",
+   "subject": "كولومبيا: الإنتاجُ بالإقليم بأرقام الاتحاد كما نقلتها حكومةُ هويلا، ومقاما الغزارة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/1f0699882ccbba72823a0715a4bb8a4bf155e074",
+   "pages": [
+    "origins/colombia/"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "sha": "119c3aa0336d0df1e0ec942b6d975006dfa10ec8",
+   "subject": "الموجتان 106 و107: المواصفةُ الإندونيسية للبنّ الأخضر، وSCA-110 مسوَّدةٌ لا معيار",
+   "commit": "https://github.com/msms11111-web/qatra/commit/119c3aa0336d0df1e0ec942b6d975006dfa10ec8",
+   "pages": [
+    "evaluation/green-grading/",
+    "methodology/",
+    "origins/indonesia/",
+    "processes/drying/",
+    "roasting/"
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "sha": "b99e0b822b3ba02ff0c03c017f4f8293e7823411",
+   "subject": "أنتيغوا وتارازو: تسميتا منشأٍ في أمريكا الوسطى بنصوصهما الرسمية، وتصحيحُ فكّ «Dhl» في كوستاريكا",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b99e0b822b3ba02ff0c03c017f4f8293e7823411",
+   "pages": [
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/costa-rica/",
+    "regions/antigua/",
+    "regions/tarrazu/"
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "sha": "87269d8e0ff7cec7ff7d2641598cacd3890e51e9",
+   "subject": "نارينيو وتوليما: تسميتا منشأٍ كولومبيتان بقرارين حكوميين، ومساحاتٌ بتواريخها، وأكياسٌ بلا وزن",
+   "commit": "https://github.com/msms11111-web/qatra/commit/87269d8e0ff7cec7ff7d2641598cacd3890e51e9",
+   "pages": [
+    "encyclopedia/",
+    "regions/narino-tolima/"
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "sha": "5829842439f6f4b0336ebe01beb124dd8627e4e2",
+   "subject": "يرغاتشيفي وسيداما: علامتان تجاريتان لا تسميتا منشأ، ومساحةُ البنّ في جيديو وسيداما من الإحصاء الرسمي",
+   "commit": "https://github.com/msms11111-web/qatra/commit/5829842439f6f4b0336ebe01beb124dd8627e4e2",
+   "pages": [
+    "encyclopedia/",
+    "regions/yirgacheffe-sidama/"
+   ]
+  },
+  {
    "date": "2026-11-04",
    "sha": "f6ade15b0f63fad718ee1c86921478407c30c27d",
    "subject": "المناشئ الأحد عشر الغائبة: صفحةٌ لكلٍّ ببطاقةٍ موحَّدة، وما لم نبلغه مكتوبٌ باسمه",
    "commit": "https://github.com/msms11111-web/qatra/commit/f6ade15b0f63fad718ee1c86921478407c30c27d",
    "pages": [
     "encyclopedia/"
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "sha": "2b1c31def004411e1c01ad4857c952c2b0ed5c6c",
+   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2b1c31def004411e1c01ad4857c952c2b0ed5c6c",
+   "pages": [
+    "",
+    "methodology/",
+    "origins/",
+    "origins/china/",
+    "origins/cote-divoire/",
+    "origins/ecuador/",
+    "origins/el-salvador/",
+    "origins/laos/",
+    "origins/malaysia/",
+    "origins/nicaragua/",
+    "origins/papua-new-guinea/",
+    "origins/philippines/",
+    "origins/thailand/",
+    "origins/venezuela/"
    ]
   },
   {
