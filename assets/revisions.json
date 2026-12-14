@@ -130,10 +130,10 @@
   },
   "history/beginnings/": {
    "date": "2026-11-03",
-   "sha": "d9c2deddd03e339b31ada974adf79bbea24d5ebf",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "sha": "63a56779f8633222500a51fd4af933283688c953",
+   "subject": "بدايات القهوة: أوامرُ الديوان العثماني من بحثٍ محكَّمٍ على الأرشيف، وحدُّه",
    "url": "history/beginnings/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d9c2deddd03e339b31ada974adf79bbea24d5ebf",
+   "commit": "https://github.com/msms11111-web/qatra/commit/63a56779f8633222500a51fd4af933283688c953",
    "approximate": false
   },
   "history/three-waves/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-14",
-   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "sha": "18376e6d11807c146a40a6eb04e379fba4b7f01a",
+   "subject": "هاواي: منشأٌ جديدٌ يَعُدّ إحصاؤه الرسميُّ المحصولَ بثلاث قواعد، وقانونُ خلطةٍ من 10٪ إلى 51٪",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18376e6d11807c146a40a6eb04e379fba4b7f01a",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-14",
-   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "sha": "18376e6d11807c146a40a6eb04e379fba4b7f01a",
+   "subject": "هاواي: منشأٌ جديدٌ يَعُدّ إحصاؤه الرسميُّ المحصولَ بثلاث قواعد، وقانونُ خلطةٍ من 10٪ إلى 51٪",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18376e6d11807c146a40a6eb04e379fba4b7f01a",
    "approximate": false
   },
   "origins/brazil/": {
@@ -266,10 +266,10 @@
   },
   "origins/burundi/": {
    "date": "2026-12-14",
-   "sha": "393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
-   "subject": "بوروندي: منشأٌ جديدٌ يَعُدّه جدولٌ رسميٌّ مرّتين، وخلافُ سنة 2019 منشورًا بمصادره",
+   "sha": "18376e6d11807c146a40a6eb04e379fba4b7f01a",
+   "subject": "هاواي: منشأٌ جديدٌ يَعُدّ إحصاؤه الرسميُّ المحصولَ بثلاث قواعد، وقانونُ خلطةٍ من 10٪ إلى 51٪",
    "url": "origins/burundi/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18376e6d11807c146a40a6eb04e379fba4b7f01a",
    "approximate": false
   },
   "origins/china/": {
@@ -337,10 +337,12 @@
    "approximate": false
   },
   "origins/hawaii/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-14",
+   "sha": "18376e6d11807c146a40a6eb04e379fba4b7f01a",
+   "subject": "هاواي: منشأٌ جديدٌ يَعُدّ إحصاؤه الرسميُّ المحصولَ بثلاث قواعد، وقانونُ خلطةٍ من 10٪ إلى 51٪",
+   "url": "origins/hawaii/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18376e6d11807c146a40a6eb04e379fba4b7f01a",
+   "approximate": false
   },
   "origins/honduras/": {
    "date": "2026-11-06",
@@ -352,10 +354,10 @@
   },
   "origins/": {
    "date": "2026-12-14",
-   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "sha": "18376e6d11807c146a40a6eb04e379fba4b7f01a",
+   "subject": "هاواي: منشأٌ جديدٌ يَعُدّ إحصاؤه الرسميُّ المحصولَ بثلاث قواعد، وقانونُ خلطةٍ من 10٪ إلى 51٪",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18376e6d11807c146a40a6eb04e379fba4b7f01a",
    "approximate": false
   },
   "origins/india/": {
@@ -373,6 +375,12 @@
    "url": "origins/indonesia/",
    "commit": "https://github.com/msms11111-web/qatra/commit/80ba85581bf776649f9d8f59646158e44af7e17d",
    "approximate": false
+  },
+  "origins/jamaica/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
   },
   "origins/kenya/": {
    "date": "2026-11-06",
@@ -480,10 +488,10 @@
   },
   "origins/venezuela/": {
    "date": "2026-11-07",
-   "sha": "ed9d2a543f0921496c25df2192497d6bab1d0574",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "sha": "b952b69382bb72b3541c8254ad45591a13809fbe",
+   "subject": "الخاناتُ الفارغة: موسمُ ساحل العاج وفنزويلا وماليزيا، ومعالجةُ ماليزيا",
    "url": "origins/venezuela/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ed9d2a543f0921496c25df2192497d6bab1d0574",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b952b69382bb72b3541c8254ad45591a13809fbe",
    "approximate": false
   },
   "origins/vietnam/": {
@@ -744,10 +752,10 @@
   },
   "science/climate/": {
    "date": "2026-12-14",
-   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "sha": "393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
+   "subject": "بوروندي: منشأٌ جديدٌ يَعُدّه جدولٌ رسميٌّ مرّتين، وخلافُ سنة 2019 منشورًا بمصادره",
    "url": "science/climate/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
+   "commit": "https://github.com/msms11111-web/qatra/commit/393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
    "approximate": false
   },
   "science/cup-caffeine/": {
@@ -824,10 +832,10 @@
   },
   "science/potato-defect/": {
    "date": "2026-12-14",
-   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "sha": "393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
+   "subject": "بوروندي: منشأٌ جديدٌ يَعُدّه جدولٌ رسميٌّ مرّتين، وخلافُ سنة 2019 منشورًا بمصادره",
    "url": "science/potato-defect/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
+   "commit": "https://github.com/msms11111-web/qatra/commit/393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
    "approximate": false
   },
   "science/storage/": {
@@ -912,10 +920,10 @@
   },
   "varieties/dega/": {
    "date": "2026-11-03",
-   "sha": "0ed77ba2ff2f3a88ce47643e63f9a36b28de5a6c",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "sha": "186fe561e6e2c37f7d6126401c17ecbc04241c3e",
+   "subject": "ديجا: الاسمُ في قائمة المسوح من وثيقةٍ بحثية، وإحالتُها ناقصة",
    "url": "varieties/dega/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/0ed77ba2ff2f3a88ce47643e63f9a36b28de5a6c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/186fe561e6e2c37f7d6126401c17ecbc04241c3e",
    "approximate": false
   },
   "varieties/f1-hybrids/": {
@@ -986,25 +994,17 @@
  "history": [
   {
    "date": "2026-12-14",
-   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
-   "pages": [
-    "",
-    "methodology/",
-    "origins/",
-    "science/climate/",
-    "science/potato-defect/"
-   ]
-  },
-  {
-   "date": "2026-12-14",
    "sha": "393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
    "subject": "بوروندي: منشأٌ جديدٌ يَعُدّه جدولٌ رسميٌّ مرّتين، وخلافُ سنة 2019 منشورًا بمصادره",
    "commit": "https://github.com/msms11111-web/qatra/commit/393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
    "pages": [
+    "",
     "encyclopedia/",
-    "origins/burundi/"
+    "methodology/",
+    "origins/",
+    "origins/burundi/",
+    "science/climate/",
+    "science/potato-defect/"
    ]
   },
   {
@@ -1013,7 +1013,12 @@
    "subject": "هاواي: منشأٌ جديدٌ يَعُدّ إحصاؤه الرسميُّ المحصولَ بثلاث قواعد، وقانونُ خلطةٍ من 10٪ إلى 51٪",
    "commit": "https://github.com/msms11111-web/qatra/commit/18376e6d11807c146a40a6eb04e379fba4b7f01a",
    "pages": [
-    "encyclopedia/"
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/burundi/",
+    "origins/hawaii/"
    ]
   },
   {
@@ -1116,15 +1121,6 @@
     "brewing/grinding/",
     "brewing/v60/",
     "processes/"
-   ]
-  },
-  {
-   "date": "2026-11-07",
-   "sha": "ed9d2a543f0921496c25df2192497d6bab1d0574",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ed9d2a543f0921496c25df2192497d6bab1d0574",
-   "pages": [
-    "origins/venezuela/"
    ]
   },
   {
@@ -1434,16 +1430,8 @@
    "subject": "المناشئ الأحد عشر الغائبة: صفحةٌ لكلٍّ ببطاقةٍ موحَّدة، وما لم نبلغه مكتوبٌ باسمه",
    "commit": "https://github.com/msms11111-web/qatra/commit/f6ade15b0f63fad718ee1c86921478407c30c27d",
    "pages": [
-    "encyclopedia/"
-   ]
-  },
-  {
-   "date": "2026-11-04",
-   "sha": "2b1c31def004411e1c01ad4857c952c2b0ed5c6c",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2b1c31def004411e1c01ad4857c952c2b0ed5c6c",
-   "pages": [
     "",
+    "encyclopedia/",
     "methodology/",
     "origins/",
     "origins/china/",
@@ -1470,21 +1458,21 @@
   },
   {
    "date": "2026-11-03",
-   "sha": "d9c2deddd03e339b31ada974adf79bbea24d5ebf",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d9c2deddd03e339b31ada974adf79bbea24d5ebf",
-   "pages": [
-    "history/beginnings/",
-    "methodology/"
-   ]
-  },
-  {
-   "date": "2026-11-03",
    "sha": "b9c2c244d3103fc045d5e5f382ee0659ab1dfcbd",
    "subject": "قوجي: مديرياتُها في وثيقةٍ رسمية، وغربُ قوجي بين قولين للهيئة نفسِها",
    "commit": "https://github.com/msms11111-web/qatra/commit/b9c2c244d3103fc045d5e5f382ee0659ab1dfcbd",
    "pages": [
     "regions/guji/"
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "sha": "63a56779f8633222500a51fd4af933283688c953",
+   "subject": "بدايات القهوة: أوامرُ الديوان العثماني من بحثٍ محكَّمٍ على الأرشيف، وحدُّه",
+   "commit": "https://github.com/msms11111-web/qatra/commit/63a56779f8633222500a51fd4af933283688c953",
+   "pages": [
+    "history/beginnings/",
+    "methodology/"
    ]
   },
   {
@@ -1500,9 +1488,9 @@
   },
   {
    "date": "2026-11-03",
-   "sha": "0ed77ba2ff2f3a88ce47643e63f9a36b28de5a6c",
-   "subject": "مراجعة الصفحة بعد التزام التغيير",
-   "commit": "https://github.com/msms11111-web/qatra/commit/0ed77ba2ff2f3a88ce47643e63f9a36b28de5a6c",
+   "sha": "186fe561e6e2c37f7d6126401c17ecbc04241c3e",
+   "subject": "ديجا: الاسمُ في قائمة المسوح من وثيقةٍ بحثية، وإحالتُها ناقصة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/186fe561e6e2c37f7d6126401c17ecbc04241c3e",
    "pages": [
     "methodology/",
     "varieties/dega/"

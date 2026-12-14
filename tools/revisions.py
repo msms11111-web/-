@@ -87,8 +87,28 @@ def content_changes(path: str) -> list[dict]:
     for i, (sha, date, subject, digest) in enumerate(seen):
         older = seen[i + 1][3] if i + 1 < len(seen) else None
         if digest != older:
-            changes.append({"date": date, "sha": sha, "subject": subject})
+            sha, date, subject = attribute(sha, date, subject)
+            if not any(c["sha"] == sha for c in changes):
+                changes.append({"date": date, "sha": sha, "subject": subject})
     return changes
+
+
+# كلُّ موجةٍ التزامان: الأولُ للمحتوى، والثاني «مراجعة الصفحة بعد التزام
+# التغيير» يَحمل ما يولّده البناء. فإن لم يَحمل الأولُ الصفحةَ المبنيّة، ظهر
+# تغيّرُ محتواها أولَ مرةٍ في الثاني، فنُسبت مراجعتُها إلى عنوانٍ لا يقول شيئًا
+# — وقد وُجد ذلك في تسع صفحات، منها هاواي في يوم نشرها. فيُنسب تغيّرٌ في التزامِ
+# مراجعةٍ إلى أبيه: الالتزامِ الذي أحدثه.
+REVIEW = "مراجعة الصفحة بعد التزام التغيير"
+
+
+def attribute(sha: str, date: str, subject: str) -> tuple[str, str, str]:
+    if not subject.startswith(REVIEW):
+        return sha, date, subject
+    parent = git("log", "-1", "--format=%H%x1f%ad%x1f%s", "--date=short", f"{sha}^").strip()
+    parts = parent.split("\x1f")
+    if len(parts) == 3 and not parts[2].startswith(REVIEW):
+        return parts[0], parts[1], parts[2]
+    return sha, date, subject
 
 
 def last_content_change(path: str) -> dict | None:
