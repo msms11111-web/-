@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-14",
-   "sha": "393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
-   "subject": "بوروندي: منشأٌ جديدٌ يَعُدّه جدولٌ رسميٌّ مرّتين، وخلافُ سنة 2019 منشورًا بمصادره",
+   "sha": "18376e6d11807c146a40a6eb04e379fba4b7f01a",
+   "subject": "هاواي: منشأٌ جديدٌ يَعُدّ إحصاؤه الرسميُّ المحصولَ بثلاث قواعد، وقانونُ خلطةٍ من 10٪ إلى 51٪",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18376e6d11807c146a40a6eb04e379fba4b7f01a",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -145,11 +145,11 @@
    "approximate": false
   },
   "": {
-   "date": "2026-11-10",
-   "sha": "42c97715ac116264637639dbbfb8bb210db93ab8",
-   "subject": "جاهزيةُ الإطلاق: قائمةُ الإطلاق، وأداةُ سطر الإصدار، والمقاطعُ لا تُحمَّل قبل التشغيل",
+   "date": "2026-12-14",
+   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
+   "subject": "مراجعة الصفحة بعد التزام التغيير",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/42c97715ac116264637639dbbfb8bb210db93ab8",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
    "approximate": false
   },
   "market/certifications/": {
@@ -249,11 +249,11 @@
    "approximate": false
   },
   "methodology/": {
-   "date": "2026-12-04",
-   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
-   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
+   "date": "2026-12-14",
+   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
+   "subject": "مراجعة الصفحة بعد التزام التغيير",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
    "approximate": false
   },
   "origins/brazil/": {
@@ -336,6 +336,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/e888925c4f3f28aaa1283817ab9c61a46e7d158d",
    "approximate": false
   },
+  "origins/hawaii/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/honduras/": {
    "date": "2026-11-06",
    "sha": "2a03f54f0d59be6791d7d7a390abcbf1770ed239",
@@ -345,11 +351,11 @@
    "approximate": false
   },
   "origins/": {
-   "date": "2026-11-11",
-   "sha": "891ddd492f541534e7073cac698af21d74cb14b0",
-   "subject": "صفحةُ دوي تونغ ودوي تشانغ: اسمان تايلانديان محميّان من وثيقتَي تسجيلهما",
+   "date": "2026-12-14",
+   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
+   "subject": "مراجعة الصفحة بعد التزام التغيير",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/891ddd492f541534e7073cac698af21d74cb14b0",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
    "approximate": false
   },
   "origins/india/": {
@@ -737,11 +743,11 @@
    "approximate": false
   },
   "science/climate/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-14",
+   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
+   "subject": "مراجعة الصفحة بعد التزام التغيير",
    "url": "science/climate/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
    "approximate": false
   },
   "science/cup-caffeine/": {
@@ -817,11 +823,11 @@
    "approximate": false
   },
   "science/potato-defect/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-14",
+   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
+   "subject": "مراجعة الصفحة بعد التزام التغيير",
    "url": "science/potato-defect/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
    "approximate": false
   },
   "science/storage/": {
@@ -980,12 +986,34 @@
  "history": [
   {
    "date": "2026-12-14",
+   "sha": "b460b7742dd7d9003ca69ae392e32adad540d548",
+   "subject": "مراجعة الصفحة بعد التزام التغيير",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b460b7742dd7d9003ca69ae392e32adad540d548",
+   "pages": [
+    "",
+    "methodology/",
+    "origins/",
+    "science/climate/",
+    "science/potato-defect/"
+   ]
+  },
+  {
+   "date": "2026-12-14",
    "sha": "393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
    "subject": "بوروندي: منشأٌ جديدٌ يَعُدّه جدولٌ رسميٌّ مرّتين، وخلافُ سنة 2019 منشورًا بمصادره",
    "commit": "https://github.com/msms11111-web/qatra/commit/393e8f06470ebe007f61e8b8f9d2a7b804dd38e7",
    "pages": [
     "encyclopedia/",
     "origins/burundi/"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "sha": "18376e6d11807c146a40a6eb04e379fba4b7f01a",
+   "subject": "هاواي: منشأٌ جديدٌ يَعُدّ إحصاؤه الرسميُّ المحصولَ بثلاث قواعد، وقانونُ خلطةٍ من 10٪ إلى 51٪",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18376e6d11807c146a40a6eb04e379fba4b7f01a",
+   "pages": [
+    "encyclopedia/"
    ]
   },
   {
