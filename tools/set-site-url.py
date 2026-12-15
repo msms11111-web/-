@@ -71,6 +71,7 @@ PAGES = [
     ("origins/hawaii/", "هاواي"),
     ("origins/jamaica/", "جامايكا"),
     ("origins/dominican-republic/", "جمهورية الدومينيكان"),
+    ("origins/bolivia/", "بوليفيا"),
     ("saudi-coffee/naming/", "تسمية القهوة السعودية"),
     ("saudi-coffee/agriculture/", "زراعة البن في السعودية"),
     ("evaluation/cva/", "تقييم قيمة القهوة"),
