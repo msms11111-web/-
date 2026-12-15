@@ -81,11 +81,11 @@
    "approximate": false
   },
   "encyclopedia/": {
-   "date": "2026-12-14",
-   "sha": "f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
-   "subject": "الدومينيكان: منشأٌ جديدٌ يُعَدّ بالطاريا وقنطار «أورو»، ورقمٌ للوزارة «لسنة 2025» هو توقُّعُ موسمٍ يعبر سنتين",
+   "date": "2026-12-15",
+   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
+   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -145,11 +145,11 @@
    "approximate": false
   },
   "": {
-   "date": "2026-12-14",
-   "sha": "f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
-   "subject": "الدومينيكان: منشأٌ جديدٌ يُعَدّ بالطاريا وقنطار «أورو»، ورقمٌ للوزارة «لسنة 2025» هو توقُّعُ موسمٍ يعبر سنتين",
+   "date": "2026-12-15",
+   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
+   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
    "approximate": false
   },
   "market/certifications/": {
@@ -249,18 +249,20 @@
    "approximate": false
   },
   "methodology/": {
-   "date": "2026-12-14",
-   "sha": "f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
-   "subject": "الدومينيكان: منشأٌ جديدٌ يُعَدّ بالطاريا وقنطار «أورو»، ورقمٌ للوزارة «لسنة 2025» هو توقُّعُ موسمٍ يعبر سنتين",
+   "date": "2026-12-15",
+   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
+   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
    "approximate": false
   },
   "origins/bolivia/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-15",
+   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
+   "url": "origins/bolivia/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "approximate": false
   },
   "origins/brazil/": {
    "date": "2026-11-06",
@@ -367,11 +369,11 @@
    "approximate": false
   },
   "origins/": {
-   "date": "2026-12-14",
-   "sha": "f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
-   "subject": "الدومينيكان: منشأٌ جديدٌ يُعَدّ بالطاريا وقنطار «أورو»، ورقمٌ للوزارة «لسنة 2025» هو توقُّعُ موسمٍ يعبر سنتين",
+   "date": "2026-12-15",
+   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
+   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
    "approximate": false
   },
   "origins/india/": {
@@ -1008,6 +1010,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-15",
+   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
+   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/bolivia/"
+   ]
+  },
   {
    "date": "2026-12-14",
    "sha": "f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
