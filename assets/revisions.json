@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-15",
-   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
-   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
+   "sha": "b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
+   "subject": "الكاميرون: منشأٌ جديدٌ برقمٍ وطنيٍّ لما سُوِّق لا لما قُطف، وحصيلةٌ رسميةٌ تكتب لحملةٍ واحدةٍ رقمين",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-15",
-   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
-   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
+   "sha": "b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
+   "subject": "الكاميرون: منشأٌ جديدٌ برقمٍ وطنيٍّ لما سُوِّق لا لما قُطف، وحصيلةٌ رسميةٌ تكتب لحملةٍ واحدةٍ رقمين",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-15",
-   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
-   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
+   "sha": "b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
+   "subject": "الكاميرون: منشأٌ جديدٌ برقمٍ وطنيٍّ لما سُوِّق لا لما قُطف، وحصيلةٌ رسميةٌ تكتب لحملةٍ واحدةٍ رقمين",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
    "approximate": false
   },
   "origins/bolivia/": {
@@ -281,10 +281,12 @@
    "approximate": false
   },
   "origins/cameroon/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-15",
+   "sha": "b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
+   "subject": "الكاميرون: منشأٌ جديدٌ برقمٍ وطنيٍّ لما سُوِّق لا لما قُطف، وحصيلةٌ رسميةٌ تكتب لحملةٍ واحدةٍ رقمين",
+   "url": "origins/cameroon/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
+   "approximate": false
   },
   "origins/china/": {
    "date": "2026-11-06",
@@ -376,10 +378,10 @@
   },
   "origins/": {
    "date": "2026-12-15",
-   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
-   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
+   "sha": "b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
+   "subject": "الكاميرون: منشأٌ جديدٌ برقمٍ وطنيٍّ لما سُوِّق لا لما قُطف، وحصيلةٌ رسميةٌ تكتب لحملةٍ واحدةٍ رقمين",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
    "approximate": false
   },
   "origins/india/": {
@@ -1027,6 +1029,19 @@
     "methodology/",
     "origins/",
     "origins/bolivia/"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "sha": "b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
+   "subject": "الكاميرون: منشأٌ جديدٌ برقمٍ وطنيٍّ لما سُوِّق لا لما قُطف، وحصيلةٌ رسميةٌ تكتب لحملةٍ واحدةٍ رقمين",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/cameroon/"
    ]
   },
   {
