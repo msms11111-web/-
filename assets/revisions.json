@@ -432,6 +432,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/b9a8b696df91acaab7db80162c10342e085d9a2e",
    "approximate": false
   },
+  "origins/madagascar/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/malaysia/": {
    "date": "2026-11-07",
    "sha": "b952b69382bb72b3541c8254ad45591a13809fbe",
