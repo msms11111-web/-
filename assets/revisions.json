@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-15",
-   "sha": "143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
-   "subject": "أنغولا: منشأٌ جديدٌ بجدولٍ رسميٍّ يكتب القهوةَ بشكلين، ونسبتُهما ثابتةٌ إلى الرقم الرابع",
+   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
+   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-15",
-   "sha": "143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
-   "subject": "أنغولا: منشأٌ جديدٌ بجدولٍ رسميٍّ يكتب القهوةَ بشكلين، ونسبتُهما ثابتةٌ إلى الرقم الرابع",
+   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
+   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-15",
-   "sha": "143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
-   "subject": "أنغولا: منشأٌ جديدٌ بجدولٍ رسميٍّ يكتب القهوةَ بشكلين، ونسبتُهما ثابتةٌ إلى الرقم الرابع",
+   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
+   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
    "approximate": false
   },
   "origins/angola/": {
@@ -386,10 +386,10 @@
   },
   "origins/": {
    "date": "2026-12-15",
-   "sha": "143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
-   "subject": "أنغولا: منشأٌ جديدٌ بجدولٍ رسميٍّ يكتب القهوةَ بشكلين، ونسبتُهما ثابتةٌ إلى الرقم الرابع",
+   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
+   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
    "approximate": false
   },
   "origins/india/": {
@@ -433,10 +433,12 @@
    "approximate": false
   },
   "origins/madagascar/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-15",
+   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
+   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
+   "url": "origins/madagascar/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
+   "approximate": false
   },
   "origins/malaysia/": {
    "date": "2026-11-07",
@@ -623,11 +625,11 @@
    "approximate": false
   },
   "processes/water/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-15",
+   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
+   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
    "url": "processes/water/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
    "approximate": false
   },
   "regions/antigua/": {
@@ -719,11 +721,11 @@
    "approximate": false
   },
   "saudi-coffee/agriculture/": {
-   "date": "2026-12-03",
-   "sha": "ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
-   "subject": "القهوة السعودية: خمسُ صورٍ من Wikimedia Commons بعزوها، وسجلُّ الصور وفحصُه",
+   "date": "2026-12-15",
+   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
+   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
    "url": "saudi-coffee/agriculture/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
+   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
    "approximate": false
   },
   "saudi-coffee/": {
@@ -911,11 +913,11 @@
    "approximate": false
   },
   "species/canephora/": {
-   "date": "2026-12-04",
-   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
-   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
+   "date": "2026-12-15",
+   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
+   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
    "url": "species/canephora/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
    "approximate": false
   },
   "species/": {
@@ -1056,6 +1058,22 @@
     "methodology/",
     "origins/",
     "origins/cameroon/"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
+   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
+   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/madagascar/",
+    "processes/water/",
+    "saudi-coffee/agriculture/",
+    "species/canephora/"
    ]
   },
   {
