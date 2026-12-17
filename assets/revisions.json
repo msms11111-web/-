@@ -330,18 +330,18 @@
   },
   "origins/cuba/": {
    "date": "2026-12-17",
-   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
-   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
+   "sha": "8cb9dab1453638696e2878636d380671724dd11e",
+   "subject": "المصادر الخارجية: أربعةُ روابط ردّت على فاحص CI ‏404 جَريتين متتاليتين",
    "url": "origins/cuba/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8cb9dab1453638696e2878636d380671724dd11e",
    "approximate": false
   },
   "origins/dominican-republic/": {
-   "date": "2026-12-14",
-   "sha": "f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
-   "subject": "الدومينيكان: منشأٌ جديدٌ يُعَدّ بالطاريا وقنطار «أورو»، ورقمٌ للوزارة «لسنة 2025» هو توقُّعُ موسمٍ يعبر سنتين",
+   "date": "2026-12-17",
+   "sha": "8cb9dab1453638696e2878636d380671724dd11e",
+   "subject": "المصادر الخارجية: أربعةُ روابط ردّت على فاحص CI ‏404 جَريتين متتاليتين",
    "url": "origins/dominican-republic/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f737ba10d7cf3e4e9217b70bafe2053979aa37b7",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8cb9dab1453638696e2878636d380671724dd11e",
    "approximate": false
   },
   "origins/dr-congo/": {
@@ -1079,6 +1079,16 @@
     "origins/guinea/",
     "origins/hawaii/",
     "processes/monsooned/"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "sha": "8cb9dab1453638696e2878636d380671724dd11e",
+   "subject": "المصادر الخارجية: أربعةُ روابط ردّت على فاحص CI ‏404 جَريتين متتاليتين",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8cb9dab1453638696e2878636d380671724dd11e",
+   "pages": [
+    "origins/cuba/",
+    "origins/dominican-republic/"
    ]
   },
   {
