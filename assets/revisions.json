@@ -538,10 +538,10 @@
   },
   "origins/sierra-leone/": {
    "date": "2026-12-17",
-   "sha": "5f9865934141d5a7682910bd7ed2b1430285b018",
-   "subject": "سيراليون: منشأٌ جديدٌ يرفع مسحُه الرسميّ إنتاجَه 34.5 أضعافًا في سنة",
+   "sha": "f5e178432c3582c37d2fb9c516137931297b1dc2",
+   "subject": "سيراليون: عنوانُ تقرير المعهد السنويّ 2024 إلى موضعه المُفهرَس الجديد",
    "url": "origins/sierra-leone/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/5f9865934141d5a7682910bd7ed2b1430285b018",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f5e178432c3582c37d2fb9c516137931297b1dc2",
    "approximate": false
   },
   "origins/tanzania/": {
@@ -1082,6 +1082,15 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "sha": "f5e178432c3582c37d2fb9c516137931297b1dc2",
+   "subject": "سيراليون: عنوانُ تقرير المعهد السنويّ 2024 إلى موضعه المُفهرَس الجديد",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f5e178432c3582c37d2fb9c516137931297b1dc2",
+   "pages": [
+    "origins/sierra-leone/"
+   ]
+  },
   {
    "date": "2026-12-17",
    "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
