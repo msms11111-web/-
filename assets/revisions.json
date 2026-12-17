@@ -81,11 +81,11 @@
    "approximate": false
   },
   "encyclopedia/": {
-   "date": "2026-12-15",
-   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
-   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
+   "date": "2026-12-17",
+   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
+   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -97,11 +97,11 @@
    "approximate": false
   },
   "evaluation/fine-robusta/": {
-   "date": "2026-11-06",
-   "sha": "9add5c680d2d98ebf9f53f8f9a2aab18a06c9c02",
-   "subject": "الموجة 105: طبعةُ 2019 من معايير الروبوستا الفاخرة مقروءةً ومقابَلةً بطبعة 2010",
+   "date": "2026-12-17",
+   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
    "url": "evaluation/fine-robusta/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9add5c680d2d98ebf9f53f8f9a2aab18a06c9c02",
+   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
    "approximate": false
   },
   "evaluation/flavor-wheel/": {
@@ -145,11 +145,11 @@
    "approximate": false
   },
   "": {
-   "date": "2026-12-15",
-   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
-   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
+   "date": "2026-12-17",
+   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
+   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
    "approximate": false
   },
   "market/certifications/": {
@@ -249,11 +249,11 @@
    "approximate": false
   },
   "methodology/": {
-   "date": "2026-12-15",
-   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
-   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
+   "date": "2026-12-17",
+   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
+   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
    "approximate": false
   },
   "origins/angola/": {
@@ -329,10 +329,12 @@
    "approximate": false
   },
   "origins/cuba/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-17",
+   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
+   "url": "origins/cuba/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "approximate": false
   },
   "origins/dominican-republic/": {
    "date": "2026-12-14",
@@ -391,11 +393,11 @@
    "approximate": false
   },
   "origins/": {
-   "date": "2026-12-15",
-   "sha": "35acca1b613494985e9b9556af980f5d3ff47837",
-   "subject": "مدغشقر: منشأٌ جديدٌ يُكتب فيه رقمُ الصادرات إنتاجًا، وجدولٌ «بآلاف الأطنان» أرقامُه بالأطنان",
+   "date": "2026-12-17",
+   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/35acca1b613494985e9b9556af980f5d3ff47837",
+   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
    "approximate": false
   },
   "origins/india/": {
@@ -1040,6 +1042,20 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
+   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "evaluation/fine-robusta/",
+    "methodology/",
+    "origins/",
+    "origins/cuba/"
+   ]
+  },
   {
    "date": "2026-12-15",
    "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
