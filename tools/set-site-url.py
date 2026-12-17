@@ -78,6 +78,7 @@ PAGES = [
     ("origins/cuba/", "كوبا"),
     ("origins/dr-congo/", "الكونغو الديمقراطية"),
     ("origins/guinea/", "غينيا"),
+    ("origins/malawi/", "مالاوي"),
     ("saudi-coffee/naming/", "تسمية القهوة السعودية"),
     ("saudi-coffee/agriculture/", "زراعة البن في السعودية"),
     ("evaluation/cva/", "تقييم قيمة القهوة"),
