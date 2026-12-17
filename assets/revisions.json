@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-17",
-   "sha": "806306fb3350c0e0d676980bf929189b5e0180ee",
-   "subject": "الكونغو الديمقراطية: منشأٌ جديدٌ في جدوله الرسميّ نسبةٌ ثابتةٌ بين الصادرات و«الإنتاج»",
+   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/806306fb3350c0e0d676980bf929189b5e0180ee",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-17",
-   "sha": "806306fb3350c0e0d676980bf929189b5e0180ee",
-   "subject": "الكونغو الديمقراطية: منشأٌ جديدٌ في جدوله الرسميّ نسبةٌ ثابتةٌ بين الصادرات و«الإنتاج»",
+   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/806306fb3350c0e0d676980bf929189b5e0180ee",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-17",
-   "sha": "806306fb3350c0e0d676980bf929189b5e0180ee",
-   "subject": "الكونغو الديمقراطية: منشأٌ جديدٌ في جدوله الرسميّ نسبةٌ ثابتةٌ بين الصادرات و«الإنتاج»",
+   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/806306fb3350c0e0d676980bf929189b5e0180ee",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
    "approximate": false
   },
   "origins/angola/": {
@@ -385,17 +385,19 @@
    "approximate": false
   },
   "origins/guinea/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-17",
+   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
+   "url": "origins/guinea/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "approximate": false
   },
   "origins/hawaii/": {
-   "date": "2026-12-14",
-   "sha": "18376e6d11807c146a40a6eb04e379fba4b7f01a",
-   "subject": "هاواي: منشأٌ جديدٌ يَعُدّ إحصاؤه الرسميُّ المحصولَ بثلاث قواعد، وقانونُ خلطةٍ من 10٪ إلى 51٪",
+   "date": "2026-12-17",
+   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
    "url": "origins/hawaii/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/18376e6d11807c146a40a6eb04e379fba4b7f01a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
    "approximate": false
   },
   "origins/honduras/": {
@@ -408,10 +410,10 @@
   },
   "origins/": {
    "date": "2026-12-17",
-   "sha": "806306fb3350c0e0d676980bf929189b5e0180ee",
-   "subject": "الكونغو الديمقراطية: منشأٌ جديدٌ في جدوله الرسميّ نسبةٌ ثابتةٌ بين الصادرات و«الإنتاج»",
+   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/806306fb3350c0e0d676980bf929189b5e0180ee",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
    "approximate": false
   },
   "origins/india/": {
@@ -623,11 +625,11 @@
    "approximate": false
   },
   "processes/monsooned/": {
-   "date": "2026-11-15",
-   "sha": "c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
-   "subject": "المعالجات: مخطَّطُ خطواتٍ مرسومٌ من نصّ الصفحة في خمس صفحات",
+   "date": "2026-12-17",
+   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
    "url": "processes/monsooned/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c3e1e9cc9de74a04182f47738ce1cb6088d5f367",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
    "approximate": false
   },
   "processes/natural/": {
@@ -1056,6 +1058,21 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/guinea/",
+    "origins/hawaii/",
+    "processes/monsooned/"
+   ]
+  },
   {
    "date": "2026-12-17",
    "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
