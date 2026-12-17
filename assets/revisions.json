@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-17",
-   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
-   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
+   "sha": "18a08746dd1ca489b87cb54843ad6d18ce80bad0",
+   "subject": "مالاوي: منشأٌ جديدٌ لإنتاجه رقمان رسميّان بينهما عشرةُ أضعاف",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18a08746dd1ca489b87cb54843ad6d18ce80bad0",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-17",
-   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
-   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
+   "sha": "18a08746dd1ca489b87cb54843ad6d18ce80bad0",
+   "subject": "مالاوي: منشأٌ جديدٌ لإنتاجه رقمان رسميّان بينهما عشرةُ أضعاف",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18a08746dd1ca489b87cb54843ad6d18ce80bad0",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-17",
-   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
-   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
+   "sha": "18a08746dd1ca489b87cb54843ad6d18ce80bad0",
+   "subject": "مالاوي: منشأٌ جديدٌ لإنتاجه رقمان رسميّان بينهما عشرةُ أضعاف",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18a08746dd1ca489b87cb54843ad6d18ce80bad0",
    "approximate": false
   },
   "origins/angola/": {
@@ -410,10 +410,10 @@
   },
   "origins/": {
    "date": "2026-12-17",
-   "sha": "b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
-   "subject": "غينيا: منشأٌ جديدٌ لإنتاجه سلسلتان رسميتان في معهدٍ واحد بينهما 4.70 أضعاف",
+   "sha": "18a08746dd1ca489b87cb54843ad6d18ce80bad0",
+   "subject": "مالاوي: منشأٌ جديدٌ لإنتاجه رقمان رسميّان بينهما عشرةُ أضعاف",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b3c7fce8a1ddb5b9211012ac553d4d5e39844c6d",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18a08746dd1ca489b87cb54843ad6d18ce80bad0",
    "approximate": false
   },
   "origins/india/": {
@@ -465,10 +465,12 @@
    "approximate": false
   },
   "origins/malawi/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-17",
+   "sha": "18a08746dd1ca489b87cb54843ad6d18ce80bad0",
+   "subject": "مالاوي: منشأٌ جديدٌ لإنتاجه رقمان رسميّان بينهما عشرةُ أضعاف",
+   "url": "origins/malawi/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18a08746dd1ca489b87cb54843ad6d18ce80bad0",
+   "approximate": false
   },
   "origins/malaysia/": {
    "date": "2026-11-07",
@@ -1104,6 +1106,19 @@
     "methodology/",
     "origins/",
     "origins/dr-congo/"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "sha": "18a08746dd1ca489b87cb54843ad6d18ce80bad0",
+   "subject": "مالاوي: منشأٌ جديدٌ لإنتاجه رقمان رسميّان بينهما عشرةُ أضعاف",
+   "commit": "https://github.com/msms11111-web/qatra/commit/18a08746dd1ca489b87cb54843ad6d18ce80bad0",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/malawi/"
    ]
   },
   {
