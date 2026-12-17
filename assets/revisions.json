@@ -346,10 +346,10 @@
   },
   "origins/dr-congo/": {
    "date": "2026-12-17",
-   "sha": "56f8a0be3373d781c3941060431a37e48a627886",
-   "subject": "توغو: منشأٌ جديدٌ تكتب وزارتان لإنتاجه رقمين بينهما نحو عشرة أضعاف",
+   "sha": "37e7d116d108ad7a79084c7254a66eae181173b1",
+   "subject": "روابطُ CI الباقية: دراسةُ غينيا إلى نسختها المحفوظة، وحذفُ صفحة ONAPAC وتقليصُ ما انفردت به",
    "url": "origins/dr-congo/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/56f8a0be3373d781c3941060431a37e48a627886",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37e7d116d108ad7a79084c7254a66eae181173b1",
    "approximate": false
   },
   "origins/ecuador/": {
@@ -386,10 +386,10 @@
   },
   "origins/guinea/": {
    "date": "2026-12-17",
-   "sha": "56f8a0be3373d781c3941060431a37e48a627886",
-   "subject": "توغو: منشأٌ جديدٌ تكتب وزارتان لإنتاجه رقمين بينهما نحو عشرة أضعاف",
+   "sha": "37e7d116d108ad7a79084c7254a66eae181173b1",
+   "subject": "روابطُ CI الباقية: دراسةُ غينيا إلى نسختها المحفوظة، وحذفُ صفحة ONAPAC وتقليصُ ما انفردت به",
    "url": "origins/guinea/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/56f8a0be3373d781c3941060431a37e48a627886",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37e7d116d108ad7a79084c7254a66eae181173b1",
    "approximate": false
   },
   "origins/hawaii/": {
@@ -1172,6 +1172,16 @@
     "origins/guinea/",
     "origins/malawi/",
     "origins/togo/"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "sha": "37e7d116d108ad7a79084c7254a66eae181173b1",
+   "subject": "روابطُ CI الباقية: دراسةُ غينيا إلى نسختها المحفوظة، وحذفُ صفحة ONAPAC وتقليصُ ما انفردت به",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37e7d116d108ad7a79084c7254a66eae181173b1",
+   "pages": [
+    "origins/dr-congo/",
+    "origins/guinea/"
    ]
   },
   {
