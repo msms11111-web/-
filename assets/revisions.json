@@ -328,6 +328,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/b952b69382bb72b3541c8254ad45591a13809fbe",
    "approximate": false
   },
+  "origins/cuba/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/dominican-republic/": {
    "date": "2026-12-14",
    "sha": "f737ba10d7cf3e4e9217b70bafe2053979aa37b7",

@@ -31,6 +31,8 @@ CASES = [
     ("500 ثم 500 → تعذّر الوصول", [500, 500, 500], "unreachable"),
     ("522 مرتين → تعذّر الوصول", [522, 522, 522], "unreachable"),
     ("522 ثم 404 → ميت", [522, 404, 404], "dead"),
+    ("307 لم يكتمل → مُمانَع", [307], "tolerated"),
+    ("503 ثم 307 → مُمانَع", [503, 307], "tolerated"),
 ]
 
 bad = 0
@@ -38,7 +40,7 @@ for name, replies, want in CASES:
     seq = list(replies)
     def probe(url, method, seq=seq):
         code = seq.pop(0)
-        if code >= 400:
+        if code >= 300:
             raise urllib.error.HTTPError(url, code, "x", None, None)
         return code
     cel.probe = probe
