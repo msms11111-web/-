@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-17",
-   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
-   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
+   "sha": "806306fb3350c0e0d676980bf929189b5e0180ee",
+   "subject": "الكونغو الديمقراطية: منشأٌ جديدٌ في جدوله الرسميّ نسبةٌ ثابتةٌ بين الصادرات و«الإنتاج»",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "commit": "https://github.com/msms11111-web/qatra/commit/806306fb3350c0e0d676980bf929189b5e0180ee",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-17",
-   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
-   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
+   "sha": "806306fb3350c0e0d676980bf929189b5e0180ee",
+   "subject": "الكونغو الديمقراطية: منشأٌ جديدٌ في جدوله الرسميّ نسبةٌ ثابتةٌ بين الصادرات و«الإنتاج»",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "commit": "https://github.com/msms11111-web/qatra/commit/806306fb3350c0e0d676980bf929189b5e0180ee",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-17",
-   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
-   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
+   "sha": "806306fb3350c0e0d676980bf929189b5e0180ee",
+   "subject": "الكونغو الديمقراطية: منشأٌ جديدٌ في جدوله الرسميّ نسبةٌ ثابتةٌ بين الصادرات و«الإنتاج»",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "commit": "https://github.com/msms11111-web/qatra/commit/806306fb3350c0e0d676980bf929189b5e0180ee",
    "approximate": false
   },
   "origins/angola/": {
@@ -345,10 +345,12 @@
    "approximate": false
   },
   "origins/dr-congo/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-17",
+   "sha": "806306fb3350c0e0d676980bf929189b5e0180ee",
+   "subject": "الكونغو الديمقراطية: منشأٌ جديدٌ في جدوله الرسميّ نسبةٌ ثابتةٌ بين الصادرات و«الإنتاج»",
+   "url": "origins/dr-congo/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/806306fb3350c0e0d676980bf929189b5e0180ee",
+   "approximate": false
   },
   "origins/ecuador/": {
    "date": "2026-11-07",
@@ -400,10 +402,10 @@
   },
   "origins/": {
    "date": "2026-12-17",
-   "sha": "852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
-   "subject": "كوبا: منشأٌ جديدٌ تُنشر فيه «الكمّياتُ المجموعة» بوحدتها، وتقديرٌ بنحو ثلاثة أضعافها في الوثيقة نفسِها",
+   "sha": "806306fb3350c0e0d676980bf929189b5e0180ee",
+   "subject": "الكونغو الديمقراطية: منشأٌ جديدٌ في جدوله الرسميّ نسبةٌ ثابتةٌ بين الصادرات و«الإنتاج»",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/852461b08f5d050a7f703862e1fcbfe75f2c2ec4",
+   "commit": "https://github.com/msms11111-web/qatra/commit/806306fb3350c0e0d676980bf929189b5e0180ee",
    "approximate": false
   },
   "origins/india/": {
@@ -1060,6 +1062,19 @@
     "methodology/",
     "origins/",
     "origins/cuba/"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "sha": "806306fb3350c0e0d676980bf929189b5e0180ee",
+   "subject": "الكونغو الديمقراطية: منشأٌ جديدٌ في جدوله الرسميّ نسبةٌ ثابتةٌ بين الصادرات و«الإنتاج»",
+   "commit": "https://github.com/msms11111-web/qatra/commit/806306fb3350c0e0d676980bf929189b5e0180ee",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/dr-congo/"
    ]
   },
   {
