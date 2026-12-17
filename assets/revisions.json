@@ -536,6 +536,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/53c4e06c62c398c60e08b53aa54dce4973882745",
    "approximate": false
   },
+  "origins/sierra-leone/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/tanzania/": {
    "date": "2026-11-03",
    "sha": "e430a98bdf0f630a33f9a57c9527265855446ff5",
