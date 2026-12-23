@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-23",
-   "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
-   "subject": "منشأٌ جديد: نيبال — رقمان رسميّان لسنةٍ واحدة، وتجارةٌ هي كلُّ بند القهوة",
+   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-23",
-   "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
-   "subject": "منشأٌ جديد: نيبال — رقمان رسميّان لسنةٍ واحدة، وتجارةٌ هي كلُّ بند القهوة",
+   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-23",
-   "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
-   "subject": "منشأٌ جديد: نيبال — رقمان رسميّان لسنةٍ واحدة، وتجارةٌ هي كلُّ بند القهوة",
+   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
    "approximate": false
   },
   "origins/angola/": {
@@ -418,10 +418,10 @@
   },
   "origins/": {
    "date": "2026-12-23",
-   "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
-   "subject": "منشأٌ جديد: نيبال — رقمان رسميّان لسنةٍ واحدة، وتجارةٌ هي كلُّ بند القهوة",
+   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
    "approximate": false
   },
   "origins/india/": {
@@ -497,10 +497,12 @@
    "approximate": false
   },
   "origins/myanmar/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-23",
+   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
+   "url": "origins/myanmar/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "approximate": false
   },
   "origins/nepal/": {
    "date": "2026-12-23",
@@ -1148,6 +1150,19 @@
     "methodology/",
     "origins/",
     "origins/nepal/"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/myanmar/"
    ]
   },
   {
