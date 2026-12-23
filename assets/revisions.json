@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-23",
-   "sha": "36bb004750c9154ab9eb2d1ba18774a21b481c7e",
-   "subject": "منشأٌ جديد: هايتي — رقمُ الإنتاج يساوي المساحةَ × الغلّة، و«80٪» من الصادرات لا من المحصول",
+   "sha": "257f5781a9d744f06289b64a4049691a0bec63cd",
+   "subject": "منشأٌ جديد: زيمبابوي — ثلاثةُ أرقامٍ لإنتاج 2011، وجدولٌ موسومٌ بالأطنان أكبرُ من المحصول",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/257f5781a9d744f06289b64a4049691a0bec63cd",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-23",
-   "sha": "36bb004750c9154ab9eb2d1ba18774a21b481c7e",
-   "subject": "منشأٌ جديد: هايتي — رقمُ الإنتاج يساوي المساحةَ × الغلّة، و«80٪» من الصادرات لا من المحصول",
+   "sha": "257f5781a9d744f06289b64a4049691a0bec63cd",
+   "subject": "منشأٌ جديد: زيمبابوي — ثلاثةُ أرقامٍ لإنتاج 2011، وجدولٌ موسومٌ بالأطنان أكبرُ من المحصول",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/257f5781a9d744f06289b64a4049691a0bec63cd",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-23",
-   "sha": "36bb004750c9154ab9eb2d1ba18774a21b481c7e",
-   "subject": "منشأٌ جديد: هايتي — رقمُ الإنتاج يساوي المساحةَ × الغلّة، و«80٪» من الصادرات لا من المحصول",
+   "sha": "257f5781a9d744f06289b64a4049691a0bec63cd",
+   "subject": "منشأٌ جديد: زيمبابوي — ثلاثةُ أرقامٍ لإنتاج 2011، وجدولٌ موسومٌ بالأطنان أكبرُ من المحصول",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/257f5781a9d744f06289b64a4049691a0bec63cd",
    "approximate": false
   },
   "origins/angola/": {
@@ -418,10 +418,10 @@
   },
   "origins/": {
    "date": "2026-12-23",
-   "sha": "36bb004750c9154ab9eb2d1ba18774a21b481c7e",
-   "subject": "منشأٌ جديد: هايتي — رقمُ الإنتاج يساوي المساحةَ × الغلّة، و«80٪» من الصادرات لا من المحصول",
+   "sha": "257f5781a9d744f06289b64a4049691a0bec63cd",
+   "subject": "منشأٌ جديد: زيمبابوي — ثلاثةُ أرقامٍ لإنتاج 2011، وجدولٌ موسومٌ بالأطنان أكبرُ من المحصول",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/257f5781a9d744f06289b64a4049691a0bec63cd",
    "approximate": false
   },
   "origins/india/": {
@@ -617,10 +617,12 @@
    "approximate": false
   },
   "origins/zimbabwe/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-23",
+   "sha": "257f5781a9d744f06289b64a4049691a0bec63cd",
+   "subject": "منشأٌ جديد: زيمبابوي — ثلاثةُ أرقامٍ لإنتاج 2011، وجدولٌ موسومٌ بالأطنان أكبرُ من المحصول",
+   "url": "origins/zimbabwe/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/257f5781a9d744f06289b64a4049691a0bec63cd",
+   "approximate": false
   },
   "processes/anaerobic/": {
    "date": "2026-11-15",
@@ -1140,6 +1142,19 @@
     "methodology/",
     "origins/",
     "origins/haiti/"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "sha": "257f5781a9d744f06289b64a4049691a0bec63cd",
+   "subject": "منشأٌ جديد: زيمبابوي — ثلاثةُ أرقامٍ لإنتاج 2011، وجدولٌ موسومٌ بالأطنان أكبرُ من المحصول",
+   "commit": "https://github.com/msms11111-web/qatra/commit/257f5781a9d744f06289b64a4049691a0bec63cd",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/zimbabwe/"
    ]
   },
   {
