@@ -81,11 +81,11 @@
    "approximate": false
   },
   "encyclopedia/": {
-   "date": "2026-12-17",
-   "sha": "56f8a0be3373d781c3941060431a37e48a627886",
-   "subject": "توغو: منشأٌ جديدٌ تكتب وزارتان لإنتاجه رقمين بينهما نحو عشرة أضعاف",
+   "date": "2026-12-23",
+   "sha": "43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "subject": "منشأٌ جديد: تيمور الشرقية — منشأُ هجين تيمور، ورقمان لإنتاجها بينهما ضعفان",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/56f8a0be3373d781c3941060431a37e48a627886",
+   "commit": "https://github.com/msms11111-web/qatra/commit/43db9d5b65bfc0582793f7ac34148cee10fc0041",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -145,11 +145,11 @@
    "approximate": false
   },
   "": {
-   "date": "2026-12-17",
-   "sha": "56f8a0be3373d781c3941060431a37e48a627886",
-   "subject": "توغو: منشأٌ جديدٌ تكتب وزارتان لإنتاجه رقمين بينهما نحو عشرة أضعاف",
+   "date": "2026-12-23",
+   "sha": "43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "subject": "منشأٌ جديد: تيمور الشرقية — منشأُ هجين تيمور، ورقمان لإنتاجها بينهما ضعفان",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/56f8a0be3373d781c3941060431a37e48a627886",
+   "commit": "https://github.com/msms11111-web/qatra/commit/43db9d5b65bfc0582793f7ac34148cee10fc0041",
    "approximate": false
   },
   "market/certifications/": {
@@ -249,11 +249,11 @@
    "approximate": false
   },
   "methodology/": {
-   "date": "2026-12-17",
-   "sha": "56f8a0be3373d781c3941060431a37e48a627886",
-   "subject": "توغو: منشأٌ جديدٌ تكتب وزارتان لإنتاجه رقمين بينهما نحو عشرة أضعاف",
+   "date": "2026-12-23",
+   "sha": "43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "subject": "منشأٌ جديد: تيمور الشرقية — منشأُ هجين تيمور، ورقمان لإنتاجها بينهما ضعفان",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/56f8a0be3373d781c3941060431a37e48a627886",
+   "commit": "https://github.com/msms11111-web/qatra/commit/43db9d5b65bfc0582793f7ac34148cee10fc0041",
    "approximate": false
   },
   "origins/angola/": {
@@ -409,11 +409,11 @@
    "approximate": false
   },
   "origins/": {
-   "date": "2026-12-17",
-   "sha": "56f8a0be3373d781c3941060431a37e48a627886",
-   "subject": "توغو: منشأٌ جديدٌ تكتب وزارتان لإنتاجه رقمين بينهما نحو عشرة أضعاف",
+   "date": "2026-12-23",
+   "sha": "43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "subject": "منشأٌ جديد: تيمور الشرقية — منشأُ هجين تيمور، ورقمان لإنتاجها بينهما ضعفان",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/56f8a0be3373d781c3941060431a37e48a627886",
+   "commit": "https://github.com/msms11111-web/qatra/commit/43db9d5b65bfc0582793f7ac34148cee10fc0041",
    "approximate": false
   },
   "origins/india/": {
@@ -561,10 +561,12 @@
    "approximate": false
   },
   "origins/timor-leste/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-23",
+   "sha": "43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "subject": "منشأٌ جديد: تيمور الشرقية — منشأُ هجين تيمور، ورقمان لإنتاجها بينهما ضعفان",
+   "url": "origins/timor-leste/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "approximate": false
   },
   "origins/togo/": {
    "date": "2026-12-17",
@@ -1088,6 +1090,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-23",
+   "sha": "43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "subject": "منشأٌ جديد: تيمور الشرقية — منشأُ هجين تيمور، ورقمان لإنتاجها بينهما ضعفان",
+   "commit": "https://github.com/msms11111-web/qatra/commit/43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/timor-leste/"
+   ]
+  },
   {
    "date": "2026-12-17",
    "sha": "f5e178432c3582c37d2fb9c516137931297b1dc2",
