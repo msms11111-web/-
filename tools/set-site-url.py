@@ -83,6 +83,7 @@ PAGES = [
     ("origins/zimbabwe/", "زيمبابوي"),
     ("origins/zambia/", "زامبيا"),
     ("origins/nepal/", "نيبال"),
+    ("origins/myanmar/", "ميانمار"),
     ("origins/sierra-leone/", "سيراليون"),
     ("origins/togo/", "توغو"),
     ("origins/timor-leste/", "تيمور الشرقية"),
