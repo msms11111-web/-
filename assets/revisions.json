@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-23",
-   "sha": "8e358cc648eed0163ba2a3da156ea53e85232812",
-   "subject": "منشأٌ جديد: زامبيا — أربعةُ أرقامٍ للذروة، وصادراتٌ أكبرُ من الإنتاج المنسوب إلى الرابطة",
+   "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "subject": "منشأٌ جديد: نيبال — رقمان رسميّان لسنةٍ واحدة، وتجارةٌ هي كلُّ بند القهوة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8e358cc648eed0163ba2a3da156ea53e85232812",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-23",
-   "sha": "8e358cc648eed0163ba2a3da156ea53e85232812",
-   "subject": "منشأٌ جديد: زامبيا — أربعةُ أرقامٍ للذروة، وصادراتٌ أكبرُ من الإنتاج المنسوب إلى الرابطة",
+   "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "subject": "منشأٌ جديد: نيبال — رقمان رسميّان لسنةٍ واحدة، وتجارةٌ هي كلُّ بند القهوة",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8e358cc648eed0163ba2a3da156ea53e85232812",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-23",
-   "sha": "10b9e351e931b02aea59ed8fbba0c2099f31cc39",
-   "subject": "تصحيحٌ في بوليفيا: معهدُ أكتوبر 2000 أُلغي في ديسمبر — وروابطُ لا يبلغها الفاحص",
+   "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "subject": "منشأٌ جديد: نيبال — رقمان رسميّان لسنةٍ واحدة، وتجارةٌ هي كلُّ بند القهوة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/10b9e351e931b02aea59ed8fbba0c2099f31cc39",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
    "approximate": false
   },
   "origins/angola/": {
@@ -418,10 +418,10 @@
   },
   "origins/": {
    "date": "2026-12-23",
-   "sha": "8e358cc648eed0163ba2a3da156ea53e85232812",
-   "subject": "منشأٌ جديد: زامبيا — أربعةُ أرقامٍ للذروة، وصادراتٌ أكبرُ من الإنتاج المنسوب إلى الرابطة",
+   "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "subject": "منشأٌ جديد: نيبال — رقمان رسميّان لسنةٍ واحدة، وتجارةٌ هي كلُّ بند القهوة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8e358cc648eed0163ba2a3da156ea53e85232812",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
    "approximate": false
   },
   "origins/india/": {
@@ -497,10 +497,12 @@
    "approximate": false
   },
   "origins/nepal/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-23",
+   "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "subject": "منشأٌ جديد: نيبال — رقمان رسميّان لسنةٍ واحدة، وتجارةٌ هي كلُّ بند القهوة",
+   "url": "origins/nepal/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "approximate": false
   },
   "origins/nicaragua/": {
    "date": "2026-11-06",
@@ -1120,6 +1122,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-23",
+   "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "subject": "منشأٌ جديد: نيبال — رقمان رسميّان لسنةٍ واحدة، وتجارةٌ هي كلُّ بند القهوة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/nepal/"
+   ]
+  },
   {
    "date": "2026-12-23",
    "sha": "8e358cc648eed0163ba2a3da156ea53e85232812",
