@@ -138,10 +138,10 @@
   },
   "history/three-waves/": {
    "date": "2026-12-23",
-   "sha": "42dad179b565f9e66ef5f30536131659902b1f6c",
-   "subject": "هجين تيمور: سنتان لاكتشافه تُنشَران معًا؛ وخمسةُ روابطَ ميتةٍ تُستبدَل",
+   "sha": "10b9e351e931b02aea59ed8fbba0c2099f31cc39",
+   "subject": "تصحيحٌ في بوليفيا: معهدُ أكتوبر 2000 أُلغي في ديسمبر — وروابطُ لا يبلغها الفاحص",
    "url": "history/three-waves/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/42dad179b565f9e66ef5f30536131659902b1f6c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/10b9e351e931b02aea59ed8fbba0c2099f31cc39",
    "approximate": false
   },
   "": {
@@ -250,26 +250,26 @@
   },
   "methodology/": {
    "date": "2026-12-23",
-   "sha": "8e358cc648eed0163ba2a3da156ea53e85232812",
-   "subject": "منشأٌ جديد: زامبيا — أربعةُ أرقامٍ للذروة، وصادراتٌ أكبرُ من الإنتاج المنسوب إلى الرابطة",
+   "sha": "10b9e351e931b02aea59ed8fbba0c2099f31cc39",
+   "subject": "تصحيحٌ في بوليفيا: معهدُ أكتوبر 2000 أُلغي في ديسمبر — وروابطُ لا يبلغها الفاحص",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8e358cc648eed0163ba2a3da156ea53e85232812",
+   "commit": "https://github.com/msms11111-web/qatra/commit/10b9e351e931b02aea59ed8fbba0c2099f31cc39",
    "approximate": false
   },
   "origins/angola/": {
-   "date": "2026-12-15",
-   "sha": "143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
-   "subject": "أنغولا: منشأٌ جديدٌ بجدولٍ رسميٍّ يكتب القهوةَ بشكلين، ونسبتُهما ثابتةٌ إلى الرقم الرابع",
+   "date": "2026-12-23",
+   "sha": "10b9e351e931b02aea59ed8fbba0c2099f31cc39",
+   "subject": "تصحيحٌ في بوليفيا: معهدُ أكتوبر 2000 أُلغي في ديسمبر — وروابطُ لا يبلغها الفاحص",
    "url": "origins/angola/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/10b9e351e931b02aea59ed8fbba0c2099f31cc39",
    "approximate": false
   },
   "origins/bolivia/": {
    "date": "2026-12-23",
-   "sha": "42dad179b565f9e66ef5f30536131659902b1f6c",
-   "subject": "هجين تيمور: سنتان لاكتشافه تُنشَران معًا؛ وخمسةُ روابطَ ميتةٍ تُستبدَل",
+   "sha": "10b9e351e931b02aea59ed8fbba0c2099f31cc39",
+   "subject": "تصحيحٌ في بوليفيا: معهدُ أكتوبر 2000 أُلغي في ديسمبر — وروابطُ لا يبلغها الفاحص",
    "url": "origins/bolivia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/42dad179b565f9e66ef5f30536131659902b1f6c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/10b9e351e931b02aea59ed8fbba0c2099f31cc39",
    "approximate": false
   },
   "origins/brazil/": {
@@ -1176,6 +1176,18 @@
     "methodology/",
     "origins/",
     "origins/zimbabwe/"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "sha": "10b9e351e931b02aea59ed8fbba0c2099f31cc39",
+   "subject": "تصحيحٌ في بوليفيا: معهدُ أكتوبر 2000 أُلغي في ديسمبر — وروابطُ لا يبلغها الفاحص",
+   "commit": "https://github.com/msms11111-web/qatra/commit/10b9e351e931b02aea59ed8fbba0c2099f31cc39",
+   "pages": [
+    "history/three-waves/",
+    "methodology/",
+    "origins/angola/",
+    "origins/bolivia/"
    ]
   },
   {
