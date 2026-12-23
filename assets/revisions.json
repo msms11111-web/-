@@ -626,10 +626,10 @@
   },
   "origins/zambia/": {
    "date": "2026-12-23",
-   "sha": "8e358cc648eed0163ba2a3da156ea53e85232812",
-   "subject": "منشأٌ جديد: زامبيا — أربعةُ أرقامٍ للذروة، وصادراتٌ أكبرُ من الإنتاج المنسوب إلى الرابطة",
+   "sha": "f0ca601247e0f22b98bdab286f20acf477d2e5ac",
+   "subject": "زامبيا: شهادةُ «التجارة العادلة» مكانَ خيطٍ إعلاميٍّ ماتَ رابطُه",
    "url": "origins/zambia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8e358cc648eed0163ba2a3da156ea53e85232812",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f0ca601247e0f22b98bdab286f20acf477d2e5ac",
    "approximate": false
   },
   "origins/zimbabwe/": {
@@ -1122,6 +1122,15 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-23",
+   "sha": "f0ca601247e0f22b98bdab286f20acf477d2e5ac",
+   "subject": "زامبيا: شهادةُ «التجارة العادلة» مكانَ خيطٍ إعلاميٍّ ماتَ رابطُه",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f0ca601247e0f22b98bdab286f20acf477d2e5ac",
+   "pages": [
+    "origins/zambia/"
+   ]
+  },
   {
    "date": "2026-12-23",
    "sha": "b82c1b06cc6dc0de767f90631ca7da1a5d6803ab",
