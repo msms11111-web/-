@@ -616,6 +616,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/73c9f513cef796633d73abc48e34c05a0270bfa8",
    "approximate": false
   },
+  "origins/zambia/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/zimbabwe/": {
    "date": "2026-12-23",
    "sha": "257f5781a9d744f06289b64a4049691a0bec63cd",
