@@ -137,11 +137,11 @@
    "approximate": false
   },
   "history/three-waves/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-23",
+   "sha": "42dad179b565f9e66ef5f30536131659902b1f6c",
+   "subject": "هجين تيمور: سنتان لاكتشافه تُنشَران معًا؛ وخمسةُ روابطَ ميتةٍ تُستبدَل",
    "url": "history/three-waves/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42dad179b565f9e66ef5f30536131659902b1f6c",
    "approximate": false
   },
   "": {
@@ -265,11 +265,11 @@
    "approximate": false
   },
   "origins/bolivia/": {
-   "date": "2026-12-15",
-   "sha": "df0ddba316f2ce7b27b10f00726312ea1221659f",
-   "subject": "بوليفيا: منشأٌ جديدٌ بسلسلةٍ وطنيةٍ بلا شكلٍ للحبّ تبلغ قرابةَ خمسة أضعاف أرقام منظمة القهوة، وتعدادٌ يَعُدّ القهوةَ «مُوتي»",
+   "date": "2026-12-23",
+   "sha": "42dad179b565f9e66ef5f30536131659902b1f6c",
+   "subject": "هجين تيمور: سنتان لاكتشافه تُنشَران معًا؛ وخمسةُ روابطَ ميتةٍ تُستبدَل",
    "url": "origins/bolivia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/df0ddba316f2ce7b27b10f00726312ea1221659f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42dad179b565f9e66ef5f30536131659902b1f6c",
    "approximate": false
   },
   "origins/brazil/": {
@@ -481,11 +481,11 @@
    "approximate": false
   },
   "origins/malaysia/": {
-   "date": "2026-11-07",
-   "sha": "b952b69382bb72b3541c8254ad45591a13809fbe",
-   "subject": "الخاناتُ الفارغة: موسمُ ساحل العاج وفنزويلا وماليزيا، ومعالجةُ ماليزيا",
+   "date": "2026-12-23",
+   "sha": "42dad179b565f9e66ef5f30536131659902b1f6c",
+   "subject": "هجين تيمور: سنتان لاكتشافه تُنشَران معًا؛ وخمسةُ روابطَ ميتةٍ تُستبدَل",
    "url": "origins/malaysia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/b952b69382bb72b3541c8254ad45591a13809fbe",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42dad179b565f9e66ef5f30536131659902b1f6c",
    "approximate": false
   },
   "origins/mexico/": {
@@ -1081,11 +1081,11 @@
    "approximate": false
   },
   "varieties/timor-catimor/": {
-   "date": "2026-12-04",
-   "sha": "15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
-   "subject": "الأنواع والسلالات: ستُّ صورٍ من Wikimedia Commons مؤكَّدةِ الهويّة، وما تُخطّي ولماذا",
+   "date": "2026-12-23",
+   "sha": "42dad179b565f9e66ef5f30536131659902b1f6c",
+   "subject": "هجين تيمور: سنتان لاكتشافه تُنشَران معًا؛ وخمسةُ روابطَ ميتةٍ تُستبدَل",
    "url": "varieties/timor-catimor/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/15378b1b6cd255ffa0fbdc561c89e893c5c0493c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42dad179b565f9e66ef5f30536131659902b1f6c",
    "approximate": false
   },
   "varieties/typica-bourbon/": {
@@ -1109,6 +1109,18 @@
     "methodology/",
     "origins/",
     "origins/timor-leste/"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "sha": "42dad179b565f9e66ef5f30536131659902b1f6c",
+   "subject": "هجين تيمور: سنتان لاكتشافه تُنشَران معًا؛ وخمسةُ روابطَ ميتةٍ تُستبدَل",
+   "commit": "https://github.com/msms11111-web/qatra/commit/42dad179b565f9e66ef5f30536131659902b1f6c",
+   "pages": [
+    "history/three-waves/",
+    "origins/bolivia/",
+    "origins/malaysia/",
+    "varieties/timor-catimor/"
    ]
   },
   {
