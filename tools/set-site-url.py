@@ -76,6 +76,7 @@ PAGES = [
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/cuba/", "كوبا"),
+    ("origins/haiti/", "هايتي"),
     ("origins/dr-congo/", "الكونغو الديمقراطية"),
     ("origins/guinea/", "غينيا"),
     ("origins/malawi/", "مالاوي"),
