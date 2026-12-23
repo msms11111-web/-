@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-23",
-   "sha": "43db9d5b65bfc0582793f7ac34148cee10fc0041",
-   "subject": "منشأٌ جديد: تيمور الشرقية — منشأُ هجين تيمور، ورقمان لإنتاجها بينهما ضعفان",
+   "sha": "36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "subject": "منشأٌ جديد: هايتي — رقمُ الإنتاج يساوي المساحةَ × الغلّة، و«80٪» من الصادرات لا من المحصول",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "commit": "https://github.com/msms11111-web/qatra/commit/36bb004750c9154ab9eb2d1ba18774a21b481c7e",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-23",
-   "sha": "43db9d5b65bfc0582793f7ac34148cee10fc0041",
-   "subject": "منشأٌ جديد: تيمور الشرقية — منشأُ هجين تيمور، ورقمان لإنتاجها بينهما ضعفان",
+   "sha": "36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "subject": "منشأٌ جديد: هايتي — رقمُ الإنتاج يساوي المساحةَ × الغلّة، و«80٪» من الصادرات لا من المحصول",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "commit": "https://github.com/msms11111-web/qatra/commit/36bb004750c9154ab9eb2d1ba18774a21b481c7e",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-23",
-   "sha": "43db9d5b65bfc0582793f7ac34148cee10fc0041",
-   "subject": "منشأٌ جديد: تيمور الشرقية — منشأُ هجين تيمور، ورقمان لإنتاجها بينهما ضعفان",
+   "sha": "36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "subject": "منشأٌ جديد: هايتي — رقمُ الإنتاج يساوي المساحةَ × الغلّة، و«80٪» من الصادرات لا من المحصول",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "commit": "https://github.com/msms11111-web/qatra/commit/36bb004750c9154ab9eb2d1ba18774a21b481c7e",
    "approximate": false
   },
   "origins/angola/": {
@@ -393,10 +393,12 @@
    "approximate": false
   },
   "origins/haiti/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-23",
+   "sha": "36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "subject": "منشأٌ جديد: هايتي — رقمُ الإنتاج يساوي المساحةَ × الغلّة، و«80٪» من الصادرات لا من المحصول",
+   "url": "origins/haiti/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "approximate": false
   },
   "origins/hawaii/": {
    "date": "2026-12-17",
@@ -416,10 +418,10 @@
   },
   "origins/": {
    "date": "2026-12-23",
-   "sha": "43db9d5b65bfc0582793f7ac34148cee10fc0041",
-   "subject": "منشأٌ جديد: تيمور الشرقية — منشأُ هجين تيمور، ورقمان لإنتاجها بينهما ضعفان",
+   "sha": "36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "subject": "منشأٌ جديد: هايتي — رقمُ الإنتاج يساوي المساحةَ × الغلّة، و«80٪» من الصادرات لا من المحصول",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/43db9d5b65bfc0582793f7ac34148cee10fc0041",
+   "commit": "https://github.com/msms11111-web/qatra/commit/36bb004750c9154ab9eb2d1ba18774a21b481c7e",
    "approximate": false
   },
   "origins/india/": {
@@ -1107,6 +1109,19 @@
     "methodology/",
     "origins/",
     "origins/timor-leste/"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "sha": "36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "subject": "منشأٌ جديد: هايتي — رقمُ الإنتاج يساوي المساحةَ × الغلّة، و«80٪» من الصادرات لا من المحصول",
+   "commit": "https://github.com/msms11111-web/qatra/commit/36bb004750c9154ab9eb2d1ba18774a21b481c7e",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/haiti/"
    ]
   },
   {
