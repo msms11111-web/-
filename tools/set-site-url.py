@@ -96,6 +96,7 @@ PAGES = [
     ("origins/cape-verde/", "الرأس الأخضر"),
     ("origins/guadeloupe/", "غوادلوب"),
     ("origins/martinique/", "المارتينيك"),
+    ("origins/mauritius/", "موريشيوس"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
