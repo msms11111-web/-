@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
-   "subject": "منشأٌ جديد: سورينام — 292 هكتارًا أم مزرعةٌ واحدة",
+   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
-   "subject": "منشأٌ جديد: سورينام — 292 هكتارًا أم مزرعةٌ واحدة",
+   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
-   "subject": "منشأٌ جديد: سورينام — 292 هكتارًا أم مزرعةٌ واحدة",
+   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
    "approximate": false
   },
   "origins/angola/": {
@@ -273,10 +273,12 @@
    "approximate": false
   },
   "origins/belize/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
+   "url": "origins/belize/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "approximate": false
   },
   "origins/bolivia/": {
    "date": "2026-12-23",
@@ -504,10 +506,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
-   "subject": "منشأٌ جديد: سورينام — 292 هكتارًا أم مزرعةٌ واحدة",
+   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
    "approximate": false
   },
   "origins/india/": {
@@ -1589,6 +1591,19 @@
     "methodology/",
     "origins/",
     "origins/ghana/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
+   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/belize/"
    ]
   },
   {
