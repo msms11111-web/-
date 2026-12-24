@@ -93,6 +93,7 @@ PAGES = [
     ("origins/new-caledonia/", "كاليدونيا الجديدة"),
     ("origins/samoa/", "ساموا"),
     ("origins/tonga/", "تونغا"),
+    ("origins/cape-verde/", "الرأس الأخضر"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),

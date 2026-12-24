@@ -312,6 +312,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
    "approximate": false
   },
+  "origins/cape-verde/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/central-african-republic/": {
    "date": "2026-12-24",
    "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
