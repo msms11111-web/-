@@ -83,6 +83,7 @@ PAGES = [
     ("origins/gabon/", "الغابون"),
     ("origins/mozambique/", "موزمبيق"),
     ("origins/republic-of-congo/", "الكونغو برازافيل"),
+    ("origins/sao-tome-and-principe/", "ساو تومي وبرينسيب"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),

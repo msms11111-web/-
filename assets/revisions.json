@@ -656,6 +656,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/53c4e06c62c398c60e08b53aa54dce4973882745",
    "approximate": false
   },
+  "origins/sao-tome-and-principe/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/sierra-leone/": {
    "date": "2026-12-17",
    "sha": "f5e178432c3582c37d2fb9c516137931297b1dc2",
