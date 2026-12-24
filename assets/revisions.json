@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
-   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
+   "sha": "9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "subject": "منشأٌ جديد: دومينيكا — 50 فدّانًا أم 419 هكتارًا",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9911aea395ebf75a4dad4fc19c32ea682d152cb6",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
-   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
+   "sha": "9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "subject": "منشأٌ جديد: دومينيكا — 50 فدّانًا أم 419 هكتارًا",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9911aea395ebf75a4dad4fc19c32ea682d152cb6",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
-   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
+   "sha": "9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "subject": "منشأٌ جديد: دومينيكا — 50 فدّانًا أم 419 هكتارًا",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9911aea395ebf75a4dad4fc19c32ea682d152cb6",
    "approximate": false
   },
   "origins/angola/": {
@@ -377,10 +377,12 @@
    "approximate": false
   },
   "origins/dominica/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "subject": "منشأٌ جديد: دومينيكا — 50 فدّانًا أم 419 هكتارًا",
+   "url": "origins/dominica/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "approximate": false
   },
   "origins/dominican-republic/": {
    "date": "2026-12-17",
@@ -512,10 +514,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
-   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
+   "sha": "9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "subject": "منشأٌ جديد: دومينيكا — 50 فدّانًا أم 419 هكتارًا",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9911aea395ebf75a4dad4fc19c32ea682d152cb6",
    "approximate": false
   },
   "origins/india/": {
@@ -1584,6 +1586,19 @@
     "methodology/",
     "origins/",
     "origins/guadeloupe/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "subject": "منشأٌ جديد: دومينيكا — 50 فدّانًا أم 419 هكتارًا",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/dominica/"
    ]
   },
   {
