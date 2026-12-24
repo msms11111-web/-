@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "d142561a372d39658403f3e2e42a0fd969dd6357",
-   "subject": "منشأٌ جديد: موريشيوس — صفرٌ عند المنظمة وعشرةُ أطنانٍ في الميزان",
+   "sha": "c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "subject": "منشأٌ جديد: غيانا — سنةٌ واحدة برقمين",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d142561a372d39658403f3e2e42a0fd969dd6357",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7d25cc6b74d41f542335ca8a343e7f76730c38b",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "d142561a372d39658403f3e2e42a0fd969dd6357",
-   "subject": "منشأٌ جديد: موريشيوس — صفرٌ عند المنظمة وعشرةُ أطنانٍ في الميزان",
+   "sha": "c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "subject": "منشأٌ جديد: غيانا — سنةٌ واحدة برقمين",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d142561a372d39658403f3e2e42a0fd969dd6357",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7d25cc6b74d41f542335ca8a343e7f76730c38b",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "d142561a372d39658403f3e2e42a0fd969dd6357",
-   "subject": "منشأٌ جديد: موريشيوس — صفرٌ عند المنظمة وعشرةُ أطنانٍ في الميزان",
+   "sha": "c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "subject": "منشأٌ جديد: غيانا — سنةٌ واحدة برقمين",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d142561a372d39658403f3e2e42a0fd969dd6357",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7d25cc6b74d41f542335ca8a343e7f76730c38b",
    "approximate": false
   },
   "origins/angola/": {
@@ -465,10 +465,12 @@
    "approximate": false
   },
   "origins/guyana/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "subject": "منشأٌ جديد: غيانا — سنةٌ واحدة برقمين",
+   "url": "origins/guyana/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "approximate": false
   },
   "origins/haiti/": {
    "date": "2026-12-23",
@@ -496,10 +498,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "d142561a372d39658403f3e2e42a0fd969dd6357",
-   "subject": "منشأٌ جديد: موريشيوس — صفرٌ عند المنظمة وعشرةُ أطنانٍ في الميزان",
+   "sha": "c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "subject": "منشأٌ جديد: غيانا — سنةٌ واحدة برقمين",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d142561a372d39658403f3e2e42a0fd969dd6357",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7d25cc6b74d41f542335ca8a343e7f76730c38b",
    "approximate": false
   },
   "origins/india/": {
@@ -1481,6 +1483,19 @@
     "methodology/",
     "origins/",
     "origins/sri-lanka/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "subject": "منشأٌ جديد: غيانا — سنةٌ واحدة برقمين",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/guyana/"
    ]
   },
   {
