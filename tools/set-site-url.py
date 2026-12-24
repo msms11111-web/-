@@ -98,6 +98,7 @@ PAGES = [
     ("origins/martinique/", "المارتينيك"),
     ("origins/mauritius/", "موريشيوس"),
     ("origins/guyana/", "غيانا"),
+    ("origins/suriname/", "سورينام"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
