@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
-   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
+   "sha": "124884552461ac013367396dd7b4f7b2dbdbeec4",
+   "subject": "منشأٌ جديد: ساموا — أشجارٌ تُعَدّ ولا تُوزَن، ومساحةٌ بوحدتين",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
+   "commit": "https://github.com/msms11111-web/qatra/commit/124884552461ac013367396dd7b4f7b2dbdbeec4",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
-   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
+   "sha": "124884552461ac013367396dd7b4f7b2dbdbeec4",
+   "subject": "منشأٌ جديد: ساموا — أشجارٌ تُعَدّ ولا تُوزَن، ومساحةٌ بوحدتين",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
+   "commit": "https://github.com/msms11111-web/qatra/commit/124884552461ac013367396dd7b4f7b2dbdbeec4",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
-   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
+   "sha": "124884552461ac013367396dd7b4f7b2dbdbeec4",
+   "subject": "منشأٌ جديد: ساموا — أشجارٌ تُعَدّ ولا تُوزَن، ومساحةٌ بوحدتين",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
+   "commit": "https://github.com/msms11111-web/qatra/commit/124884552461ac013367396dd7b4f7b2dbdbeec4",
    "approximate": false
   },
   "origins/angola/": {
@@ -474,10 +474,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
-   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
+   "sha": "124884552461ac013367396dd7b4f7b2dbdbeec4",
+   "subject": "منشأٌ جديد: ساموا — أشجارٌ تُعَدّ ولا تُوزَن، ومساحةٌ بوحدتين",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
+   "commit": "https://github.com/msms11111-web/qatra/commit/124884552461ac013367396dd7b4f7b2dbdbeec4",
    "approximate": false
   },
   "origins/india/": {
@@ -689,10 +689,12 @@
    "approximate": false
   },
   "origins/samoa/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "124884552461ac013367396dd7b4f7b2dbdbeec4",
+   "subject": "منشأٌ جديد: ساموا — أشجارٌ تُعَدّ ولا تُوزَن، ومساحةٌ بوحدتين",
+   "url": "origins/samoa/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/124884552461ac013367396dd7b4f7b2dbdbeec4",
+   "approximate": false
   },
   "origins/sao-tome-and-principe/": {
    "date": "2026-12-24",
@@ -1607,6 +1609,19 @@
     "methodology/",
     "origins/",
     "origins/trinidad-and-tobago/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "124884552461ac013367396dd7b4f7b2dbdbeec4",
+   "subject": "منشأٌ جديد: ساموا — أشجارٌ تُعَدّ ولا تُوزَن، ومساحةٌ بوحدتين",
+   "commit": "https://github.com/msms11111-web/qatra/commit/124884552461ac013367396dd7b4f7b2dbdbeec4",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/samoa/"
    ]
   },
   {
