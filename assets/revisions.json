@@ -584,6 +584,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/e2b3a445395e0c1b07850b7b003307ded88e4789",
    "approximate": false
   },
+  "origins/reunion/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/rwanda/": {
    "date": "2026-11-06",
    "sha": "53c4e06c62c398c60e08b53aa54dce4973882745",
