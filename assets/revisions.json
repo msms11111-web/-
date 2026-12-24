@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
-   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
+   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
-   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
+   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
-   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
+   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
    "approximate": false
   },
   "origins/angola/": {
@@ -265,10 +265,12 @@
    "approximate": false
   },
   "origins/australia/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
+   "url": "origins/australia/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "approximate": false
   },
   "origins/bolivia/": {
    "date": "2026-12-23",
@@ -432,10 +434,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
-   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
+   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
    "approximate": false
   },
   "origins/india/": {
@@ -1160,6 +1162,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-24",
+   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/australia/"
+   ]
+  },
   {
    "date": "2026-12-24",
    "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
