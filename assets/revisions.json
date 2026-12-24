@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "81947cac619ef499884549ddcc1145e1f49b5fa9",
-   "subject": "منشأٌ جديد: المارتينيك — شُعبةٌ غائبة ورقمٌ حاضر",
+   "sha": "d142561a372d39658403f3e2e42a0fd969dd6357",
+   "subject": "منشأٌ جديد: موريشيوس — صفرٌ عند المنظمة وعشرةُ أطنانٍ في الميزان",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d142561a372d39658403f3e2e42a0fd969dd6357",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "81947cac619ef499884549ddcc1145e1f49b5fa9",
-   "subject": "منشأٌ جديد: المارتينيك — شُعبةٌ غائبة ورقمٌ حاضر",
+   "sha": "d142561a372d39658403f3e2e42a0fd969dd6357",
+   "subject": "منشأٌ جديد: موريشيوس — صفرٌ عند المنظمة وعشرةُ أطنانٍ في الميزان",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d142561a372d39658403f3e2e42a0fd969dd6357",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "81947cac619ef499884549ddcc1145e1f49b5fa9",
-   "subject": "منشأٌ جديد: المارتينيك — شُعبةٌ غائبة ورقمٌ حاضر",
+   "sha": "d142561a372d39658403f3e2e42a0fd969dd6357",
+   "subject": "منشأٌ جديد: موريشيوس — صفرٌ عند المنظمة وعشرةُ أطنانٍ في الميزان",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d142561a372d39658403f3e2e42a0fd969dd6357",
    "approximate": false
   },
   "origins/angola/": {
@@ -490,10 +490,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "81947cac619ef499884549ddcc1145e1f49b5fa9",
-   "subject": "منشأٌ جديد: المارتينيك — شُعبةٌ غائبة ورقمٌ حاضر",
+   "sha": "d142561a372d39658403f3e2e42a0fd969dd6357",
+   "subject": "منشأٌ جديد: موريشيوس — صفرٌ عند المنظمة وعشرةُ أطنانٍ في الميزان",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d142561a372d39658403f3e2e42a0fd969dd6357",
    "approximate": false
   },
   "origins/india/": {
@@ -577,10 +577,12 @@
    "approximate": false
   },
   "origins/mauritius/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "d142561a372d39658403f3e2e42a0fd969dd6357",
+   "subject": "منشأٌ جديد: موريشيوس — صفرٌ عند المنظمة وعشرةُ أطنانٍ في الميزان",
+   "url": "origins/mauritius/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d142561a372d39658403f3e2e42a0fd969dd6357",
+   "approximate": false
   },
   "origins/mexico/": {
    "date": "2026-11-06",
@@ -1447,6 +1449,19 @@
     "methodology/",
     "origins/",
     "origins/central-african-republic/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "d142561a372d39658403f3e2e42a0fd969dd6357",
+   "subject": "منشأٌ جديد: موريشيوس — صفرٌ عند المنظمة وعشرةُ أطنانٍ في الميزان",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d142561a372d39658403f3e2e42a0fd969dd6357",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/mauritius/"
    ]
   },
   {
