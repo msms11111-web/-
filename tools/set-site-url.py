@@ -87,6 +87,7 @@ PAGES = [
     ("origins/saint-helena/", "سانت هيلينا"),
     ("origins/vanuatu/", "فانواتو"),
     ("origins/south-sudan/", "جنوب السودان"),
+    ("origins/fiji/", "فيجي"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
