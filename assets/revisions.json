@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "756cde08fe7022651ecf25fa78edf601255858e1",
-   "subject": "منشأٌ جديد: نيجيريا — مساحةٌ بين 1,379 هكتارًا و«أكثر من 500,000»",
+   "sha": "71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "subject": "منشأٌ جديد: باراغواي — 309 هكتارات ثم 38 في جدولٍ رسميٍّ واحد",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/756cde08fe7022651ecf25fa78edf601255858e1",
+   "commit": "https://github.com/msms11111-web/qatra/commit/71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "756cde08fe7022651ecf25fa78edf601255858e1",
-   "subject": "منشأٌ جديد: نيجيريا — مساحةٌ بين 1,379 هكتارًا و«أكثر من 500,000»",
+   "sha": "71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "subject": "منشأٌ جديد: باراغواي — 309 هكتارات ثم 38 في جدولٍ رسميٍّ واحد",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/756cde08fe7022651ecf25fa78edf601255858e1",
+   "commit": "https://github.com/msms11111-web/qatra/commit/71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "756cde08fe7022651ecf25fa78edf601255858e1",
-   "subject": "منشأٌ جديد: نيجيريا — مساحةٌ بين 1,379 هكتارًا و«أكثر من 500,000»",
+   "sha": "71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "subject": "منشأٌ جديد: باراغواي — 309 هكتارات ثم 38 في جدولٍ رسميٍّ واحد",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/756cde08fe7022651ecf25fa78edf601255858e1",
+   "commit": "https://github.com/msms11111-web/qatra/commit/71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
    "approximate": false
   },
   "origins/angola/": {
@@ -434,10 +434,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "756cde08fe7022651ecf25fa78edf601255858e1",
-   "subject": "منشأٌ جديد: نيجيريا — مساحةٌ بين 1,379 هكتارًا و«أكثر من 500,000»",
+   "sha": "71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "subject": "منشأٌ جديد: باراغواي — 309 هكتارات ثم 38 في جدولٍ رسميٍّ واحد",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/756cde08fe7022651ecf25fa78edf601255858e1",
+   "commit": "https://github.com/msms11111-web/qatra/commit/71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
    "approximate": false
   },
   "origins/india/": {
@@ -569,10 +569,12 @@
    "approximate": false
   },
   "origins/paraguay/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "subject": "منشأٌ جديد: باراغواي — 309 هكتارات ثم 38 في جدولٍ رسميٍّ واحد",
+   "url": "origins/paraguay/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "approximate": false
   },
   "origins/peru/": {
    "date": "2026-11-06",
@@ -1288,6 +1290,19 @@
     "origins/liberia/",
     "origins/nigeria/",
     "origins/puerto-rico/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "subject": "منشأٌ جديد: باراغواي — 309 هكتارات ثم 38 في جدولٍ رسميٍّ واحد",
+   "commit": "https://github.com/msms11111-web/qatra/commit/71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/paraguay/"
    ]
   },
   {
