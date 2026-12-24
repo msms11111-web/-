@@ -404,9 +404,20 @@
   const escape = (s) =>
     s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
+  /* نصُّ الصفحات لا يتغيّر بين ضغطةٍ وأخرى، وكان يُطبَّع كلُّه مرّتين لكل نتيجةٍ
+     عند كل حرف: مرّةً للمقتطف ومرّةً للتعليم. فبلغت الضغطةُ الواحدة نحو ثانيةٍ
+     حين صارت الصفحاتُ مئةً واثنتين وسبعين. فيُطبَّع النصُّ مرّةً ويُحفظ. ولا يُمرَّر
+     إليها إلا نصُّ الفهرس، فالمحفوظُ محدودٌ بعدد الصفحات لا بما يُكتب في المربّع. */
+  const folded = new Map();
+  const foldOnce = (text) => {
+    let f = folded.get(text);
+    if (!f) folded.set(text, (f = fold(text)));
+    return f;
+  };
+
   // مواضع كل مطابقة على النص الأصلي، مرتبة وغير متداخلة
   const spans = (text, words) => {
-    const f = fold(text);
+    const f = foldOnce(text);
     const found = [];
     words.forEach((w) => {
       for (let i = f.text.indexOf(w); i >= 0; i = f.text.indexOf(w, i + w.length)) {
@@ -656,10 +667,10 @@
           ...p,
           href: new URL(p.url, SITE_ROOT).href,
           n: {
-            title: normalize(p.title),
+            title: foldOnce(p.title).text.trim(),
             desc: normalize(p.desc),
             headings: normalize((p.headings || []).join(" ")),
-            text: normalize(p.text),
+            text: foldOnce(p.text).text.trim(),
           },
         }));
         run();
