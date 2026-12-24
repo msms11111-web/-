@@ -768,6 +768,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/56f8a0be3373d781c3941060431a37e48a627886",
    "approximate": false
   },
+  "origins/tonga/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/trinidad-and-tobago/": {
    "date": "2026-12-24",
    "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",

@@ -92,6 +92,7 @@ PAGES = [
     ("origins/equatorial-guinea/", "غينيا الاستوائية"),
     ("origins/new-caledonia/", "كاليدونيا الجديدة"),
     ("origins/samoa/", "ساموا"),
+    ("origins/tonga/", "تونغا"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
