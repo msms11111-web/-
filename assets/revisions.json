@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "794b82cd11ca4aaac87ea8bcddd6d9971a04517f",
-   "subject": "منشأٌ جديد: تايوان — نحو ألف طنّ في جدولٍ رسميّ، ووزارةٌ تُسمّي شكلَه تسميتين",
+   "sha": "347e335a57e341c489fd29a529564753a93c39a7",
+   "subject": "منشأٌ جديد: ريونيون — «نحو طنٍّ من البنّ الأخضر في السنة»، وطفرةٌ بسنتين",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/794b82cd11ca4aaac87ea8bcddd6d9971a04517f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/347e335a57e341c489fd29a529564753a93c39a7",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "794b82cd11ca4aaac87ea8bcddd6d9971a04517f",
-   "subject": "منشأٌ جديد: تايوان — نحو ألف طنّ في جدولٍ رسميّ، ووزارةٌ تُسمّي شكلَه تسميتين",
+   "sha": "347e335a57e341c489fd29a529564753a93c39a7",
+   "subject": "منشأٌ جديد: ريونيون — «نحو طنٍّ من البنّ الأخضر في السنة»، وطفرةٌ بسنتين",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/794b82cd11ca4aaac87ea8bcddd6d9971a04517f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/347e335a57e341c489fd29a529564753a93c39a7",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "794b82cd11ca4aaac87ea8bcddd6d9971a04517f",
-   "subject": "منشأٌ جديد: تايوان — نحو ألف طنّ في جدولٍ رسميّ، ووزارةٌ تُسمّي شكلَه تسميتين",
+   "sha": "347e335a57e341c489fd29a529564753a93c39a7",
+   "subject": "منشأٌ جديد: ريونيون — «نحو طنٍّ من البنّ الأخضر في السنة»، وطفرةٌ بسنتين",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/794b82cd11ca4aaac87ea8bcddd6d9971a04517f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/347e335a57e341c489fd29a529564753a93c39a7",
    "approximate": false
   },
   "origins/angola/": {
@@ -434,10 +434,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "794b82cd11ca4aaac87ea8bcddd6d9971a04517f",
-   "subject": "منشأٌ جديد: تايوان — نحو ألف طنّ في جدولٍ رسميّ، ووزارةٌ تُسمّي شكلَه تسميتين",
+   "sha": "347e335a57e341c489fd29a529564753a93c39a7",
+   "subject": "منشأٌ جديد: ريونيون — «نحو طنٍّ من البنّ الأخضر في السنة»، وطفرةٌ بسنتين",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/794b82cd11ca4aaac87ea8bcddd6d9971a04517f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/347e335a57e341c489fd29a529564753a93c39a7",
    "approximate": false
   },
   "origins/india/": {
@@ -585,10 +585,12 @@
    "approximate": false
   },
   "origins/reunion/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "347e335a57e341c489fd29a529564753a93c39a7",
+   "subject": "منشأٌ جديد: ريونيون — «نحو طنٍّ من البنّ الأخضر في السنة»، وطفرةٌ بسنتين",
+   "url": "origins/reunion/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/347e335a57e341c489fd29a529564753a93c39a7",
+   "approximate": false
   },
   "origins/rwanda/": {
    "date": "2026-11-06",
@@ -1270,6 +1272,19 @@
     "methodology/",
     "origins/",
     "origins/puerto-rico/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "347e335a57e341c489fd29a529564753a93c39a7",
+   "subject": "منشأٌ جديد: ريونيون — «نحو طنٍّ من البنّ الأخضر في السنة»، وطفرةٌ بسنتين",
+   "commit": "https://github.com/msms11111-web/qatra/commit/347e335a57e341c489fd29a529564753a93c39a7",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/reunion/"
    ]
   },
   {
