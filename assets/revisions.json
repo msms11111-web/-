@@ -578,10 +578,10 @@
   },
   "origins/puerto-rico/": {
    "date": "2026-12-24",
-   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
-   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
+   "sha": "e2b3a445395e0c1b07850b7b003307ded88e4789",
+   "subject": "إصلاحُ ثلاثة روابط أعادت 404 في فحص CI: نُقلت ملفّاتها",
    "url": "origins/puerto-rico/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e2b3a445395e0c1b07850b7b003307ded88e4789",
    "approximate": false
   },
   "origins/rwanda/": {
@@ -602,10 +602,10 @@
   },
   "origins/sri-lanka/": {
    "date": "2026-12-24",
-   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
-   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
+   "sha": "e2b3a445395e0c1b07850b7b003307ded88e4789",
+   "subject": "إصلاحُ ثلاثة روابط أعادت 404 في فحص CI: نُقلت ملفّاتها",
    "url": "origins/sri-lanka/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e2b3a445395e0c1b07850b7b003307ded88e4789",
    "approximate": false
   },
   "origins/tanzania/": {
@@ -1181,6 +1181,16 @@
     "methodology/",
     "origins/",
     "origins/liberia/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "e2b3a445395e0c1b07850b7b003307ded88e4789",
+   "subject": "إصلاحُ ثلاثة روابط أعادت 404 في فحص CI: نُقلت ملفّاتها",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e2b3a445395e0c1b07850b7b003307ded88e4789",
+   "pages": [
+    "origins/puerto-rico/",
+    "origins/sri-lanka/"
    ]
   },
   {
