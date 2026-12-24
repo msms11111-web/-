@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
-   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
+   "sha": "d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
+   "subject": "منشأٌ جديد: ساو تومي وبرينسيب — صادراتٌ فوق الإنتاج، وغلّةٌ بـ98 طنًّا للهكتار",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
-   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
+   "sha": "d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
+   "subject": "منشأٌ جديد: ساو تومي وبرينسيب — صادراتٌ فوق الإنتاج، وغلّةٌ بـ98 طنًّا للهكتار",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
-   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
+   "sha": "d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
+   "subject": "منشأٌ جديد: ساو تومي وبرينسيب — صادراتٌ فوق الإنتاج، وغلّةٌ بـ98 طنًّا للهكتار",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
    "approximate": false
   },
   "origins/angola/": {
@@ -458,10 +458,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
-   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
+   "sha": "d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
+   "subject": "منشأٌ جديد: ساو تومي وبرينسيب — صادراتٌ فوق الإنتاج، وغلّةٌ بـ98 طنًّا للهكتار",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
    "approximate": false
   },
   "origins/india/": {
@@ -657,10 +657,12 @@
    "approximate": false
   },
   "origins/sao-tome-and-principe/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
+   "subject": "منشأٌ جديد: ساو تومي وبرينسيب — صادراتٌ فوق الإنتاج، وغلّةٌ بـ98 طنًّا للهكتار",
+   "url": "origins/sao-tome-and-principe/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
+   "approximate": false
   },
   "origins/sierra-leone/": {
    "date": "2026-12-17",
@@ -1282,6 +1284,19 @@
     "methodology/",
     "origins/",
     "origins/australia/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
+   "subject": "منشأٌ جديد: ساو تومي وبرينسيب — صادراتٌ فوق الإنتاج، وغلّةٌ بـ98 طنًّا للهكتار",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/sao-tome-and-principe/"
    ]
   },
   {
