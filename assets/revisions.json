@@ -392,6 +392,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/34ddadef85ace415065f1152f1bb6f17e10d8c7d",
    "approximate": false
   },
+  "origins/equatorial-guinea/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/ethiopia/": {
    "date": "2026-11-06",
    "sha": "4855486e18bff8cc97b6b500519c0dbdb07d5c97",

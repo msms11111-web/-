@@ -89,6 +89,7 @@ PAGES = [
     ("origins/south-sudan/", "جنوب السودان"),
     ("origins/fiji/", "فيجي"),
     ("origins/trinidad-and-tobago/", "ترينيداد وتوباغو"),
+    ("origins/equatorial-guinea/", "غينيا الاستوائية"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
