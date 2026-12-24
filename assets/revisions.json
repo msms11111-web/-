@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
-   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
+   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
-   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
+   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
-   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
+   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
    "approximate": false
   },
   "origins/angola/": {
@@ -458,10 +458,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
-   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
+   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
    "approximate": false
   },
   "origins/india/": {
@@ -681,10 +681,12 @@
    "approximate": false
   },
   "origins/south-sudan/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
+   "url": "origins/south-sudan/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "approximate": false
   },
   "origins/sri-lanka/": {
    "date": "2026-12-24",
@@ -1505,6 +1507,19 @@
     "origins/",
     "origins/gabon/",
     "origins/liberia/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/south-sudan/"
    ]
   },
   {
