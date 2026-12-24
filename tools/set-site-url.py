@@ -49,6 +49,7 @@ PAGES = [
     ("origins/costa-rica/", "كوستاريكا"),
     ("origins/guatemala/", "غواتيمالا"),
     ("origins/india/", "الهند"),
+    ("origins/sri-lanka/", "سريلانكا"),
     ("origins/honduras/", "هندوراس"),
     ("origins/uganda/", "أوغندا"),
     ("origins/tanzania/", "تنزانيا"),
