@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
-   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
+   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
-   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
+   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
-   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
+   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
    "approximate": false
   },
   "origins/angola/": {
@@ -401,10 +401,12 @@
    "approximate": false
   },
   "origins/fiji/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
+   "url": "origins/fiji/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "approximate": false
   },
   "origins/gabon/": {
    "date": "2026-12-24",
@@ -464,10 +466,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
-   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
+   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
    "approximate": false
   },
   "origins/india/": {
@@ -1455,6 +1457,19 @@
     "methodology/",
     "origins/",
     "origins/paraguay/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
+   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/fiji/"
    ]
   },
   {
