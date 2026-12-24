@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
-   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
+   "sha": "eb574a5eb1ed0beab8598763bf985ba04621f83f",
+   "subject": "منشأٌ جديد: ليبيريا — 426 طنًّا في مسحٍ رسميّ بغلّةٍ لا تساوي الكميةَ على المساحة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/eb574a5eb1ed0beab8598763bf985ba04621f83f",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
-   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
+   "sha": "eb574a5eb1ed0beab8598763bf985ba04621f83f",
+   "subject": "منشأٌ جديد: ليبيريا — 426 طنًّا في مسحٍ رسميّ بغلّةٍ لا تساوي الكميةَ على المساحة",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/eb574a5eb1ed0beab8598763bf985ba04621f83f",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
-   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
+   "sha": "eb574a5eb1ed0beab8598763bf985ba04621f83f",
+   "subject": "منشأٌ جديد: ليبيريا — 426 طنًّا في مسحٍ رسميّ بغلّةٍ لا تساوي الكميةَ على المساحة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/eb574a5eb1ed0beab8598763bf985ba04621f83f",
    "approximate": false
   },
   "origins/angola/": {
@@ -434,10 +434,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
-   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
+   "sha": "eb574a5eb1ed0beab8598763bf985ba04621f83f",
+   "subject": "منشأٌ جديد: ليبيريا — 426 طنًّا في مسحٍ رسميّ بغلّةٍ لا تساوي الكميةَ على المساحة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/eb574a5eb1ed0beab8598763bf985ba04621f83f",
    "approximate": false
   },
   "origins/india/": {
@@ -481,10 +481,12 @@
    "approximate": false
   },
   "origins/liberia/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "eb574a5eb1ed0beab8598763bf985ba04621f83f",
+   "subject": "منشأٌ جديد: ليبيريا — 426 طنًّا في مسحٍ رسميّ بغلّةٍ لا تساوي الكميةَ على المساحة",
+   "url": "origins/liberia/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/eb574a5eb1ed0beab8598763bf985ba04621f83f",
+   "approximate": false
   },
   "origins/madagascar/": {
    "date": "2026-12-15",
@@ -1168,6 +1170,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-24",
+   "sha": "eb574a5eb1ed0beab8598763bf985ba04621f83f",
+   "subject": "منشأٌ جديد: ليبيريا — 426 طنًّا في مسحٍ رسميّ بغلّةٍ لا تساوي الكميةَ على المساحة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/eb574a5eb1ed0beab8598763bf985ba04621f83f",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/liberia/"
+   ]
+  },
   {
    "date": "2026-12-24",
    "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
