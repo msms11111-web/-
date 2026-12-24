@@ -634,10 +634,10 @@
   },
   "origins/republic-of-congo/": {
    "date": "2026-12-24",
-   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
-   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
+   "sha": "ebd6857f07a16b0da4b65ac596101d2d53743d68",
+   "subject": "رابطٌ ميت: خبرُ وزارة الزراعة في الكونغو برازافيل إلى نسخة الأرشيف",
    "url": "origins/republic-of-congo/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ebd6857f07a16b0da4b65ac596101d2d53743d68",
    "approximate": false
   },
   "origins/reunion/": {
@@ -1285,6 +1285,15 @@
     "methodology/",
     "origins/",
     "origins/saint-helena/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "ebd6857f07a16b0da4b65ac596101d2d53743d68",
+   "subject": "رابطٌ ميت: خبرُ وزارة الزراعة في الكونغو برازافيل إلى نسخة الأرشيف",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ebd6857f07a16b0da4b65ac596101d2d53743d68",
+   "pages": [
+    "origins/republic-of-congo/"
    ]
   },
   {
