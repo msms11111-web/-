@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
-   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
+   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
-   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
+   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
-   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
+   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
    "approximate": false
   },
   "origins/angola/": {
@@ -426,10 +426,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
-   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
+   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
    "approximate": false
   },
   "origins/india/": {
@@ -577,10 +577,12 @@
    "approximate": false
   },
   "origins/sri-lanka/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
+   "url": "origins/sri-lanka/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "approximate": false
   },
   "origins/tanzania/": {
    "date": "2026-11-03",
@@ -1144,6 +1146,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-24",
+   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/sri-lanka/"
+   ]
+  },
   {
    "date": "2026-12-24",
    "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
