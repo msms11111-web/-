@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "a86484823e04625b50759fa18b274fab1faa2fa0",
-   "subject": "منشأٌ جديد: تونغا — 100,000 شجرة غُرست، و13,618 في التعداد",
+   "sha": "049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "subject": "منشأٌ جديد: الرأس الأخضر — كيلوغراماتٌ جُمعت أطنانًا",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/a86484823e04625b50759fa18b274fab1faa2fa0",
+   "commit": "https://github.com/msms11111-web/qatra/commit/049db8ee5dcce2a09849685adb66771f432bd4c9",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "a86484823e04625b50759fa18b274fab1faa2fa0",
-   "subject": "منشأٌ جديد: تونغا — 100,000 شجرة غُرست، و13,618 في التعداد",
+   "sha": "049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "subject": "منشأٌ جديد: الرأس الأخضر — كيلوغراماتٌ جُمعت أطنانًا",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/a86484823e04625b50759fa18b274fab1faa2fa0",
+   "commit": "https://github.com/msms11111-web/qatra/commit/049db8ee5dcce2a09849685adb66771f432bd4c9",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "a86484823e04625b50759fa18b274fab1faa2fa0",
-   "subject": "منشأٌ جديد: تونغا — 100,000 شجرة غُرست، و13,618 في التعداد",
+   "sha": "049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "subject": "منشأٌ جديد: الرأس الأخضر — كيلوغراماتٌ جُمعت أطنانًا",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/a86484823e04625b50759fa18b274fab1faa2fa0",
+   "commit": "https://github.com/msms11111-web/qatra/commit/049db8ee5dcce2a09849685adb66771f432bd4c9",
    "approximate": false
   },
   "origins/angola/": {
@@ -313,10 +313,12 @@
    "approximate": false
   },
   "origins/cape-verde/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "subject": "منشأٌ جديد: الرأس الأخضر — كيلوغراماتٌ جُمعت أطنانًا",
+   "url": "origins/cape-verde/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "approximate": false
   },
   "origins/central-african-republic/": {
    "date": "2026-12-24",
@@ -480,10 +482,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "a86484823e04625b50759fa18b274fab1faa2fa0",
-   "subject": "منشأٌ جديد: تونغا — 100,000 شجرة غُرست، و13,618 في التعداد",
+   "sha": "049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "subject": "منشأٌ جديد: الرأس الأخضر — كيلوغراماتٌ جُمعت أطنانًا",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/a86484823e04625b50759fa18b274fab1faa2fa0",
+   "commit": "https://github.com/msms11111-web/qatra/commit/049db8ee5dcce2a09849685adb66771f432bd4c9",
    "approximate": false
   },
   "origins/india/": {
@@ -1662,6 +1664,19 @@
     "methodology/",
     "origins/",
     "origins/south-sudan/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "subject": "منشأٌ جديد: الرأس الأخضر — كيلوغراماتٌ جُمعت أطنانًا",
+   "commit": "https://github.com/msms11111-web/qatra/commit/049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/cape-verde/"
    ]
   },
   {
