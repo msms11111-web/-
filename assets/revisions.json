@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
-   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
+   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
+   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
-   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
+   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
+   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
-   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
+   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
+   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
    "approximate": false
   },
   "origins/angola/": {
@@ -401,10 +401,12 @@
    "approximate": false
   },
   "origins/gabon/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
+   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
+   "url": "origins/gabon/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
+   "approximate": false
   },
   "origins/ghana/": {
    "date": "2026-12-24",
@@ -456,10 +458,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
-   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
+   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
+   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
    "approximate": false
   },
   "origins/india/": {
@@ -504,10 +506,10 @@
   },
   "origins/liberia/": {
    "date": "2026-12-24",
-   "sha": "756cde08fe7022651ecf25fa78edf601255858e1",
-   "subject": "منشأٌ جديد: نيجيريا — مساحةٌ بين 1,379 هكتارًا و«أكثر من 500,000»",
+   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
+   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
    "url": "origins/liberia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/756cde08fe7022651ecf25fa78edf601255858e1",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
    "approximate": false
   },
   "origins/madagascar/": {
@@ -1377,6 +1379,20 @@
     "methodology/",
     "origins/",
     "origins/reunion/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
+   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/gabon/",
+    "origins/liberia/"
    ]
   },
   {
