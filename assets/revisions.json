@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
-   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
+   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
-   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
+   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
-   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
+   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
    "approximate": false
   },
   "origins/angola/": {
@@ -426,10 +426,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "c7fc21d1a48769802cbf3855b333e2bdafbab34f",
-   "subject": "منشأٌ جديد: سريلانكا — دائرتان رسميتان لإنتاج السنة نفسِها، ومساحةٌ بين 4,388 هكتارًا و60,580",
+   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c7fc21d1a48769802cbf3855b333e2bdafbab34f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
    "approximate": false
   },
   "origins/india/": {
@@ -561,10 +561,12 @@
    "approximate": false
   },
   "origins/puerto-rico/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
+   "url": "origins/puerto-rico/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "approximate": false
   },
   "origins/rwanda/": {
    "date": "2026-11-06",
@@ -1176,6 +1178,19 @@
     "methodology/",
     "origins/",
     "origins/ghana/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "subject": "منشأٌ جديد: بورتوريكو — كويردا وهاندرِدوِيت في التعداد، وقنطارٌ «أساسُه مقشور» عند الوزارة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/3c6bd233c0069d38cff35119874bffe7c5bf318e",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/puerto-rico/"
    ]
   },
   {
