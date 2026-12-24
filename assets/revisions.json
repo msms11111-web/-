@@ -560,6 +560,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/b1092d6c79746397ff58c78893279921e99b7ae7",
    "approximate": false
   },
+  "origins/puerto-rico/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/rwanda/": {
    "date": "2026-11-06",
    "sha": "53c4e06c62c398c60e08b53aa54dce4973882745",

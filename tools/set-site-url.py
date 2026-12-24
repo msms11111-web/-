@@ -70,6 +70,7 @@ PAGES = [
     ("origins/rwanda/", "رواندا"),
     ("origins/burundi/", "بوروندي"),
     ("origins/hawaii/", "هاواي"),
+    ("origins/puerto-rico/", "بورتوريكو"),
     ("origins/jamaica/", "جامايكا"),
     ("origins/dominican-republic/", "جمهورية الدومينيكان"),
     ("origins/bolivia/", "بوليفيا"),
