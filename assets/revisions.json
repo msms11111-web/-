@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
-   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
+   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
-   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
+   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
-   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
+   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
    "approximate": false
   },
   "origins/angola/": {
@@ -458,10 +458,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
-   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
+   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
    "approximate": false
   },
   "origins/india/": {
@@ -545,10 +545,12 @@
    "approximate": false
   },
   "origins/mozambique/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
+   "url": "origins/mozambique/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "approximate": false
   },
   "origins/myanmar/": {
    "date": "2026-12-23",
@@ -1292,6 +1294,19 @@
     "methodology/",
     "origins/",
     "origins/sri-lanka/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/mozambique/"
    ]
   },
   {
