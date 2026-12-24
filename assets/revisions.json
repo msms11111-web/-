@@ -656,6 +656,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/53c4e06c62c398c60e08b53aa54dce4973882745",
    "approximate": false
   },
+  "origins/saint-helena/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/sao-tome-and-principe/": {
    "date": "2026-12-24",
    "sha": "d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
