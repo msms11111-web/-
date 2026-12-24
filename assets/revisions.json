@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",
-   "subject": "منشأٌ جديد: ترينيداد وتوباغو — «هبوطُ 94٪» يقارن فصلًا بسنة",
+   "sha": "ec4df9cd01ca51101bdca4818747eb7354867212",
+   "subject": "منشأٌ جديد: غينيا الاستوائية — كيلوغراماتٌ رسمية وآلافُ أطنانٍ مُسنَدة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ec4df9cd01ca51101bdca4818747eb7354867212",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",
-   "subject": "منشأٌ جديد: ترينيداد وتوباغو — «هبوطُ 94٪» يقارن فصلًا بسنة",
+   "sha": "ec4df9cd01ca51101bdca4818747eb7354867212",
+   "subject": "منشأٌ جديد: غينيا الاستوائية — كيلوغراماتٌ رسمية وآلافُ أطنانٍ مُسنَدة",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ec4df9cd01ca51101bdca4818747eb7354867212",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",
-   "subject": "منشأٌ جديد: ترينيداد وتوباغو — «هبوطُ 94٪» يقارن فصلًا بسنة",
+   "sha": "ec4df9cd01ca51101bdca4818747eb7354867212",
+   "subject": "منشأٌ جديد: غينيا الاستوائية — كيلوغراماتٌ رسمية وآلافُ أطنانٍ مُسنَدة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ec4df9cd01ca51101bdca4818747eb7354867212",
    "approximate": false
   },
   "origins/angola/": {
@@ -393,10 +393,12 @@
    "approximate": false
   },
   "origins/equatorial-guinea/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "ec4df9cd01ca51101bdca4818747eb7354867212",
+   "subject": "منشأٌ جديد: غينيا الاستوائية — كيلوغراماتٌ رسمية وآلافُ أطنانٍ مُسنَدة",
+   "url": "origins/equatorial-guinea/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ec4df9cd01ca51101bdca4818747eb7354867212",
+   "approximate": false
   },
   "origins/ethiopia/": {
    "date": "2026-11-06",
@@ -472,10 +474,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",
-   "subject": "منشأٌ جديد: ترينيداد وتوباغو — «هبوطُ 94٪» يقارن فصلًا بسنة",
+   "sha": "ec4df9cd01ca51101bdca4818747eb7354867212",
+   "subject": "منشأٌ جديد: غينيا الاستوائية — كيلوغراماتٌ رسمية وآلافُ أطنانٍ مُسنَدة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ec4df9cd01ca51101bdca4818747eb7354867212",
    "approximate": false
   },
   "origins/india/": {
@@ -1307,6 +1309,19 @@
     "methodology/",
     "origins/",
     "origins/saint-helena/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "ec4df9cd01ca51101bdca4818747eb7354867212",
+   "subject": "منشأٌ جديد: غينيا الاستوائية — كيلوغراماتٌ رسمية وآلافُ أطنانٍ مُسنَدة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ec4df9cd01ca51101bdca4818747eb7354867212",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/equatorial-guinea/"
    ]
   },
   {
