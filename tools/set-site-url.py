@@ -60,6 +60,7 @@ PAGES = [
     ("origins/laos/", "لاوس"),
     ("origins/philippines/", "الفلبين"),
     ("origins/papua-new-guinea/", "بابوا غينيا الجديدة"),
+    ("origins/australia/", "أستراليا"),
     ("origins/nicaragua/", "نيكاراغوا"),
     ("origins/el-salvador/", "السلفادور"),
     ("origins/venezuela/", "فنزويلا"),
