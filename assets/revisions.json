@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "c7d25cc6b74d41f542335ca8a343e7f76730c38b",
-   "subject": "منشأٌ جديد: غيانا — سنةٌ واحدة برقمين",
+   "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "subject": "منشأٌ جديد: سورينام — 292 هكتارًا أم مزرعةٌ واحدة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ffda9d05d04a7a85e8404c33c41795f57f56ab81",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "c7d25cc6b74d41f542335ca8a343e7f76730c38b",
-   "subject": "منشأٌ جديد: غيانا — سنةٌ واحدة برقمين",
+   "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "subject": "منشأٌ جديد: سورينام — 292 هكتارًا أم مزرعةٌ واحدة",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ffda9d05d04a7a85e8404c33c41795f57f56ab81",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "c7d25cc6b74d41f542335ca8a343e7f76730c38b",
-   "subject": "منشأٌ جديد: غيانا — سنةٌ واحدة برقمين",
+   "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "subject": "منشأٌ جديد: سورينام — 292 هكتارًا أم مزرعةٌ واحدة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ffda9d05d04a7a85e8404c33c41795f57f56ab81",
    "approximate": false
   },
   "origins/angola/": {
@@ -498,10 +498,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "c7d25cc6b74d41f542335ca8a343e7f76730c38b",
-   "subject": "منشأٌ جديد: غيانا — سنةٌ واحدة برقمين",
+   "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "subject": "منشأٌ جديد: سورينام — 292 هكتارًا أم مزرعةٌ واحدة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c7d25cc6b74d41f542335ca8a343e7f76730c38b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ffda9d05d04a7a85e8404c33c41795f57f56ab81",
    "approximate": false
   },
   "origins/india/": {
@@ -769,10 +769,12 @@
    "approximate": false
   },
   "origins/suriname/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "subject": "منشأٌ جديد: سورينام — 292 هكتارًا أم مزرعةٌ واحدة",
+   "url": "origins/suriname/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "approximate": false
   },
   "origins/taiwan/": {
    "date": "2026-12-24",
@@ -1368,6 +1370,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-24",
+   "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "subject": "منشأٌ جديد: سورينام — 292 هكتارًا أم مزرعةٌ واحدة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/ffda9d05d04a7a85e8404c33c41795f57f56ab81",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/suriname/"
+   ]
+  },
   {
    "date": "2026-12-24",
    "sha": "f263898a97e4551cbc372f200bf388d8907e5f0c",
