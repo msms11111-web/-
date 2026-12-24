@@ -93,6 +93,7 @@ PAGES = [
     ("origins/liberia/", "ليبيريا"),
     ("origins/togo/", "توغو"),
     ("origins/ghana/", "غانا"),
+    ("origins/nigeria/", "نيجيريا"),
     ("origins/timor-leste/", "تيمور الشرقية"),
     ("saudi-coffee/naming/", "تسمية القهوة السعودية"),
     ("saudi-coffee/agriculture/", "زراعة البن في السعودية"),
