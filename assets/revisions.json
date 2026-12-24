@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "ec4df9cd01ca51101bdca4818747eb7354867212",
-   "subject": "منشأٌ جديد: غينيا الاستوائية — كيلوغراماتٌ رسمية وآلافُ أطنانٍ مُسنَدة",
+   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
+   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ec4df9cd01ca51101bdca4818747eb7354867212",
+   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "ec4df9cd01ca51101bdca4818747eb7354867212",
-   "subject": "منشأٌ جديد: غينيا الاستوائية — كيلوغراماتٌ رسمية وآلافُ أطنانٍ مُسنَدة",
+   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
+   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ec4df9cd01ca51101bdca4818747eb7354867212",
+   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "ec4df9cd01ca51101bdca4818747eb7354867212",
-   "subject": "منشأٌ جديد: غينيا الاستوائية — كيلوغراماتٌ رسمية وآلافُ أطنانٍ مُسنَدة",
+   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
+   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ec4df9cd01ca51101bdca4818747eb7354867212",
+   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
    "approximate": false
   },
   "origins/angola/": {
@@ -474,10 +474,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "ec4df9cd01ca51101bdca4818747eb7354867212",
-   "subject": "منشأٌ جديد: غينيا الاستوائية — كيلوغراماتٌ رسمية وآلافُ أطنانٍ مُسنَدة",
+   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
+   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ec4df9cd01ca51101bdca4818747eb7354867212",
+   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
    "approximate": false
   },
   "origins/india/": {
@@ -585,10 +585,12 @@
    "approximate": false
   },
   "origins/new-caledonia/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
+   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
+   "url": "origins/new-caledonia/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
+   "approximate": false
   },
   "origins/nicaragua/": {
    "date": "2026-11-06",
@@ -831,11 +833,11 @@
    "approximate": false
   },
   "processes/cascara/": {
-   "date": "2026-12-15",
-   "sha": "143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
-   "subject": "أنغولا: منشأٌ جديدٌ بجدولٍ رسميٍّ يكتب القهوةَ بشكلين، ونسبتُهما ثابتةٌ إلى الرقم الرابع",
+   "date": "2026-12-24",
+   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
+   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
    "url": "processes/cascara/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/143edded67f2d5d007ff0a9fde796a3fc5d07b8b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
    "approximate": false
   },
   "processes/drying/": {
@@ -1425,6 +1427,20 @@
     "methodology/",
     "origins/",
     "origins/mozambique/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "a96add2d808588c0ebd3e8340760d60056e527f8",
+   "subject": "منشأٌ جديد: كاليدونيا الجديدة — رقمان لسنة 1992، وطنٌّ «مكافئ» للوارد",
+   "commit": "https://github.com/msms11111-web/qatra/commit/a96add2d808588c0ebd3e8340760d60056e527f8",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/new-caledonia/",
+    "processes/cascara/"
    ]
   },
   {
