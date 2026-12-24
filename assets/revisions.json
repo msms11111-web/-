@@ -440,6 +440,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
    "approximate": false
   },
+  "origins/guadeloupe/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/guatemala/": {
    "date": "2026-11-06",
    "sha": "e888925c4f3f28aaa1283817ab9c61a46e7d158d",
