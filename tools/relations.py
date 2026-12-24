@@ -586,6 +586,7 @@ RELATIONS: dict[str, list[tuple[str, str]]] = {
         ("origins/vietnam/", "أكبرُ منتجٍ للروبوستا"),
         ("market/instant-coffee/", "القابلةُ للذوبان في جدول صادراتها"),
         ("origins/myanmar/", "ميانمار: جارٌ في الغرب، وتايلاند وجهةُ 41٪ من صادراته المسجَّلة"),
+        ("origins/cambodia/", "كمبوديا: جارٌ في الشرق، 1,333 طنًّا في 2025 بنصّ وزارتها"),
     ],
     "origins/burundi/": [
         ("origins/rwanda/", "جارٌ في البحيرات الكبرى، وأكثرُ قياسات عيب البطاطس على بنّه"),
@@ -839,6 +840,14 @@ RELATIONS: dict[str, list[tuple[str, str]]] = {
         ("origins/vietnam/", "جارٌ، وأكبرُ منتجٍ للروبوستا"),
         ("species/canephora/", "النوعُ الذي كان سطرُها فيه"),
         ("origins/", "جدولُ الإنتاج الذي جاءت منه البطاقة"),
+        ("origins/cambodia/", "كمبوديا: جارٌ في الجنوب، ومساحتان رسميتان لسنةٍ واحدة"),
+    ],
+    "origins/cambodia/": [
+        ("origins/vietnam/", "جارٌ في الشرق"),
+        ("origins/laos/", "جارٌ في الشمال"),
+        ("origins/thailand/", "جارٌ في الغرب"),
+        ("origins/", "أربعةُ قيودٍ قبل أن يُقارَن رقمان، أوّلُها الوحدة"),
+        ("methodology/", "يُنشَر الخلافُ لا أحدُ طرفَيه: 705 هكتارات و223 لسنةٍ واحدة"),
     ],
     "origins/philippines/": [
         ("market/instant-coffee/", "القهوةُ القابلةُ للذوبان: ما تستورده أكثرَ من غيرها"),
@@ -1297,6 +1306,7 @@ RELATIONS: dict[str, list[tuple[str, str]]] = {
         ("varieties/timor-catimor/", "من الروبوستا جاءت مقاومة الصدأ في نصف سلالات العالم"),
         ("evaluation/", "لماذا لا يُقرأ حجم الإنتاج حكمًا على الجودة"),
         ("market/price/", "آلية التسعير التي تأثّرت بدخوله السوق"),
+        ("origins/cambodia/", "كمبوديا: جارٌ في الغرب، 1,333 طنًّا في 2025 بنصّ وزارتها"),
     ],
     "varieties/caturra/": [
         ("varieties/typica-bourbon/", "المجموعة التي طفرت عنها"),

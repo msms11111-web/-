@@ -296,6 +296,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/18376e6d11807c146a40a6eb04e379fba4b7f01a",
    "approximate": false
   },
+  "origins/cambodia/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/cameroon/": {
    "date": "2026-12-15",
    "sha": "b33ab8a927ac19d6de41594bc4eb6c868192ca7b",
