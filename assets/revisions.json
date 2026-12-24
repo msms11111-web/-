@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
-   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
+   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
-   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
+   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
-   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
+   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
    "approximate": false
   },
   "origins/angola/": {
@@ -297,10 +297,12 @@
    "approximate": false
   },
   "origins/cambodia/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
+   "url": "origins/cambodia/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "approximate": false
   },
   "origins/cameroon/": {
    "date": "2026-12-15",
@@ -448,10 +450,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
-   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
+   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
    "approximate": false
   },
   "origins/india/": {
@@ -1289,6 +1291,19 @@
     "methodology/",
     "origins/",
     "origins/ghana/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
+   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/cambodia/"
    ]
   },
   {
