@@ -76,6 +76,7 @@ PAGES = [
     ("origins/jamaica/", "جامايكا"),
     ("origins/dominican-republic/", "جمهورية الدومينيكان"),
     ("origins/bolivia/", "بوليفيا"),
+    ("origins/paraguay/", "باراغواي"),
     ("origins/cameroon/", "الكاميرون"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
