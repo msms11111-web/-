@@ -81,11 +81,11 @@
    "approximate": false
   },
   "encyclopedia/": {
-   "date": "2026-12-23",
-   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
-   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
+   "date": "2026-12-24",
+   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -145,11 +145,11 @@
    "approximate": false
   },
   "": {
-   "date": "2026-12-23",
-   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
-   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
+   "date": "2026-12-24",
+   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
    "approximate": false
   },
   "market/certifications/": {
@@ -249,11 +249,11 @@
    "approximate": false
   },
   "methodology/": {
-   "date": "2026-12-23",
-   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
-   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
+   "date": "2026-12-24",
+   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
    "approximate": false
   },
   "origins/angola/": {
@@ -377,10 +377,12 @@
    "approximate": false
   },
   "origins/ghana/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
+   "url": "origins/ghana/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "approximate": false
   },
   "origins/guatemala/": {
    "date": "2026-11-06",
@@ -423,11 +425,11 @@
    "approximate": false
   },
   "origins/": {
-   "date": "2026-12-23",
-   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
-   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
+   "date": "2026-12-24",
+   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
    "approximate": false
   },
   "origins/india/": {
@@ -1136,6 +1138,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-24",
+   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/ghana/"
+   ]
+  },
   {
    "date": "2026-12-23",
    "sha": "f0ca601247e0f22b98bdab286f20acf477d2e5ac",
