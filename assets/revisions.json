@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
-   "subject": "منشأٌ جديد: باراغواي — 309 هكتارات ثم 38 في جدولٍ رسميٍّ واحد",
+   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
-   "subject": "منشأٌ جديد: باراغواي — 309 هكتارات ثم 38 في جدولٍ رسميٍّ واحد",
+   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
-   "subject": "منشأٌ جديد: باراغواي — 309 هكتارات ثم 38 في جدولٍ رسميٍّ واحد",
+   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
    "approximate": false
   },
   "origins/angola/": {
@@ -305,10 +305,12 @@
    "approximate": false
   },
   "origins/central-african-republic/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
+   "url": "origins/central-african-republic/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "approximate": false
   },
   "origins/china/": {
    "date": "2026-11-06",
@@ -440,10 +442,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
-   "subject": "منشأٌ جديد: باراغواي — 309 هكتارات ثم 38 في جدولٍ رسميٍّ واحد",
+   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/71c792f60f9d0d0d37c3cfaba5873918f1a7f175",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
    "approximate": false
   },
   "origins/india/": {
@@ -1242,6 +1244,19 @@
     "methodology/",
     "origins/",
     "origins/australia/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
+   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/central-african-republic/"
    ]
   },
   {
