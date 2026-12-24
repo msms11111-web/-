@@ -78,6 +78,7 @@ PAGES = [
     ("origins/bolivia/", "بوليفيا"),
     ("origins/paraguay/", "باراغواي"),
     ("origins/cameroon/", "الكاميرون"),
+    ("origins/central-african-republic/", "جمهورية إفريقيا الوسطى"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
