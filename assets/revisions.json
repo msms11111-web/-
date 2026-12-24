@@ -400,6 +400,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/4855486e18bff8cc97b6b500519c0dbdb07d5c97",
    "approximate": false
   },
+  "origins/gabon/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/ghana/": {
    "date": "2026-12-24",
    "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
