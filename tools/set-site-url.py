@@ -82,6 +82,7 @@ PAGES = [
     ("origins/central-african-republic/", "جمهورية إفريقيا الوسطى"),
     ("origins/gabon/", "الغابون"),
     ("origins/mozambique/", "موزمبيق"),
+    ("origins/republic-of-congo/", "الكونغو برازافيل"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
