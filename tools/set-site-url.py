@@ -85,6 +85,7 @@ PAGES = [
     ("origins/republic-of-congo/", "الكونغو برازافيل"),
     ("origins/sao-tome-and-principe/", "ساو تومي وبرينسيب"),
     ("origins/saint-helena/", "سانت هيلينا"),
+    ("origins/vanuatu/", "فانواتو"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
