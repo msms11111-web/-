@@ -95,6 +95,7 @@ PAGES = [
     ("origins/tonga/", "تونغا"),
     ("origins/cape-verde/", "الرأس الأخضر"),
     ("origins/guadeloupe/", "غوادلوب"),
+    ("origins/martinique/", "المارتينيك"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
