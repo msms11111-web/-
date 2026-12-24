@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
-   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
+   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
-   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
+   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
-   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
+   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
    "approximate": false
   },
   "origins/angola/": {
@@ -402,10 +402,10 @@
   },
   "origins/gabon/": {
    "date": "2026-12-24",
-   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
-   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
+   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
    "url": "origins/gabon/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
    "approximate": false
   },
   "origins/ghana/": {
@@ -458,10 +458,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
-   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
+   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
    "approximate": false
   },
   "origins/india/": {
@@ -633,10 +633,12 @@
    "approximate": false
   },
   "origins/republic-of-congo/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
+   "url": "origins/republic-of-congo/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "approximate": false
   },
   "origins/reunion/": {
    "date": "2026-12-24",
@@ -1393,6 +1395,20 @@
     "methodology/",
     "origins/",
     "origins/puerto-rico/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/gabon/",
+    "origins/republic-of-congo/"
    ]
   },
   {
