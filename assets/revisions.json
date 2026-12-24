@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "f263898a97e4551cbc372f200bf388d8907e5f0c",
-   "subject": "منشأٌ جديد: سانت هيلينا — بنٌّ من المخا، وصادراتٌ بالجنيه لا بالطنّ",
+   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
+   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f263898a97e4551cbc372f200bf388d8907e5f0c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "f263898a97e4551cbc372f200bf388d8907e5f0c",
-   "subject": "منشأٌ جديد: سانت هيلينا — بنٌّ من المخا، وصادراتٌ بالجنيه لا بالطنّ",
+   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
+   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f263898a97e4551cbc372f200bf388d8907e5f0c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "f263898a97e4551cbc372f200bf388d8907e5f0c",
-   "subject": "منشأٌ جديد: سانت هيلينا — بنٌّ من المخا، وصادراتٌ بالجنيه لا بالطنّ",
+   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
+   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f263898a97e4551cbc372f200bf388d8907e5f0c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
    "approximate": false
   },
   "origins/angola/": {
@@ -458,10 +458,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "f263898a97e4551cbc372f200bf388d8907e5f0c",
-   "subject": "منشأٌ جديد: سانت هيلينا — بنٌّ من المخا، وصادراتٌ بالجنيه لا بالطنّ",
+   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
+   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f263898a97e4551cbc372f200bf388d8907e5f0c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
    "approximate": false
   },
   "origins/india/": {
@@ -737,10 +737,12 @@
    "approximate": false
   },
   "origins/vanuatu/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
+   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
+   "url": "origins/vanuatu/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
+   "approximate": false
   },
   "origins/venezuela/": {
    "date": "2026-11-07",
@@ -1457,6 +1459,19 @@
     "origins/",
     "origins/gabon/",
     "origins/republic-of-congo/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
+   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
+   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/vanuatu/"
    ]
   },
   {
