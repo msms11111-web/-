@@ -608,6 +608,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/e2b3a445395e0c1b07850b7b003307ded88e4789",
    "approximate": false
   },
+  "origins/taiwan/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/tanzania/": {
    "date": "2026-11-03",
    "sha": "e430a98bdf0f630a33f9a57c9527265855446ff5",

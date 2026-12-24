@@ -55,6 +55,7 @@ PAGES = [
     ("origins/tanzania/", "تنزانيا"),
     ("origins/cote-divoire/", "ساحل العاج"),
     ("origins/china/", "الصين"),
+    ("origins/taiwan/", "تايوان"),
     ("origins/malaysia/", "ماليزيا"),
     ("origins/thailand/", "تايلاند"),
     ("origins/laos/", "لاوس"),
