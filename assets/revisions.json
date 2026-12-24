@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
-   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
+   "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "subject": "منشأٌ جديد: ترينيداد وتوباغو — «هبوطُ 94٪» يقارن فصلًا بسنة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2468f26531e29e516c7f089a56c1beffb0fbef7a",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
-   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
+   "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "subject": "منشأٌ جديد: ترينيداد وتوباغو — «هبوطُ 94٪» يقارن فصلًا بسنة",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2468f26531e29e516c7f089a56c1beffb0fbef7a",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
-   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
+   "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "subject": "منشأٌ جديد: ترينيداد وتوباغو — «هبوطُ 94٪» يقارن فصلًا بسنة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2468f26531e29e516c7f089a56c1beffb0fbef7a",
    "approximate": false
   },
   "origins/angola/": {
@@ -466,10 +466,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
-   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
+   "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "subject": "منشأٌ جديد: ترينيداد وتوباغو — «هبوطُ 94٪» يقارن فصلًا بسنة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2468f26531e29e516c7f089a56c1beffb0fbef7a",
    "approximate": false
   },
   "origins/india/": {
@@ -745,10 +745,12 @@
    "approximate": false
   },
   "origins/trinidad-and-tobago/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "subject": "منشأٌ جديد: ترينيداد وتوباغو — «هبوطُ 94٪» يقارن فصلًا بسنة",
+   "url": "origins/trinidad-and-tobago/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "approximate": false
   },
   "origins/uganda/": {
    "date": "2026-11-06",
@@ -1543,6 +1545,19 @@
     "origins/",
     "origins/gabon/",
     "origins/liberia/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "subject": "منشأٌ جديد: ترينيداد وتوباغو — «هبوطُ 94٪» يقارن فصلًا بسنة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/2468f26531e29e516c7f089a56c1beffb0fbef7a",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/trinidad-and-tobago/"
    ]
   },
   {
