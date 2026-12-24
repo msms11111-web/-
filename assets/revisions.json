@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "049db8ee5dcce2a09849685adb66771f432bd4c9",
-   "subject": "منشأٌ جديد: الرأس الأخضر — كيلوغراماتٌ جُمعت أطنانًا",
+   "sha": "9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "subject": "منشأٌ جديد: غوادلوب — خمسةُ تقديراتٍ لا يجمعها مسح",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "049db8ee5dcce2a09849685adb66771f432bd4c9",
-   "subject": "منشأٌ جديد: الرأس الأخضر — كيلوغراماتٌ جُمعت أطنانًا",
+   "sha": "9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "subject": "منشأٌ جديد: غوادلوب — خمسةُ تقديراتٍ لا يجمعها مسح",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "049db8ee5dcce2a09849685adb66771f432bd4c9",
-   "subject": "منشأٌ جديد: الرأس الأخضر — كيلوغراماتٌ جُمعت أطنانًا",
+   "sha": "9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "subject": "منشأٌ جديد: غوادلوب — خمسةُ تقديراتٍ لا يجمعها مسح",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
    "approximate": false
   },
   "origins/angola/": {
@@ -441,10 +441,12 @@
    "approximate": false
   },
   "origins/guadeloupe/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "subject": "منشأٌ جديد: غوادلوب — خمسةُ تقديراتٍ لا يجمعها مسح",
+   "url": "origins/guadeloupe/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "approximate": false
   },
   "origins/guatemala/": {
    "date": "2026-11-06",
@@ -488,10 +490,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "049db8ee5dcce2a09849685adb66771f432bd4c9",
-   "subject": "منشأٌ جديد: الرأس الأخضر — كيلوغراماتٌ جُمعت أطنانًا",
+   "sha": "9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "subject": "منشأٌ جديد: غوادلوب — خمسةُ تقديراتٍ لا يجمعها مسح",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/049db8ee5dcce2a09849685adb66771f432bd4c9",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
    "approximate": false
   },
   "origins/india/": {
@@ -1484,6 +1486,19 @@
     "methodology/",
     "origins/",
     "origins/tonga/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "subject": "منشأٌ جديد: غوادلوب — خمسةُ تقديراتٍ لا يجمعها مسح",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/guadeloupe/"
    ]
   },
   {
