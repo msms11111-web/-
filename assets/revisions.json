@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-24",
-   "sha": "9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
-   "subject": "منشأٌ جديد: غوادلوب — خمسةُ تقديراتٍ لا يجمعها مسح",
+   "sha": "81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "subject": "منشأٌ جديد: المارتينيك — شُعبةٌ غائبة ورقمٌ حاضر",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/81947cac619ef499884549ddcc1145e1f49b5fa9",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-24",
-   "sha": "9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
-   "subject": "منشأٌ جديد: غوادلوب — خمسةُ تقديراتٍ لا يجمعها مسح",
+   "sha": "81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "subject": "منشأٌ جديد: المارتينيك — شُعبةٌ غائبة ورقمٌ حاضر",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/81947cac619ef499884549ddcc1145e1f49b5fa9",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-24",
-   "sha": "9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
-   "subject": "منشأٌ جديد: غوادلوب — خمسةُ تقديراتٍ لا يجمعها مسح",
+   "sha": "81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "subject": "منشأٌ جديد: المارتينيك — شُعبةٌ غائبة ورقمٌ حاضر",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/81947cac619ef499884549ddcc1145e1f49b5fa9",
    "approximate": false
   },
   "origins/angola/": {
@@ -490,10 +490,10 @@
   },
   "origins/": {
    "date": "2026-12-24",
-   "sha": "9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
-   "subject": "منشأٌ جديد: غوادلوب — خمسةُ تقديراتٍ لا يجمعها مسح",
+   "sha": "81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "subject": "منشأٌ جديد: المارتينيك — شُعبةٌ غائبة ورقمٌ حاضر",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9ed90105cbb09cf8cc5fcfe0511e40562e1ca61b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/81947cac619ef499884549ddcc1145e1f49b5fa9",
    "approximate": false
   },
   "origins/india/": {
@@ -569,10 +569,12 @@
    "approximate": false
   },
   "origins/martinique/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-24",
+   "sha": "81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "subject": "منشأٌ جديد: المارتينيك — شُعبةٌ غائبة ورقمٌ حاضر",
+   "url": "origins/martinique/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "approximate": false
   },
   "origins/mexico/": {
    "date": "2026-11-06",
@@ -1531,6 +1533,19 @@
     "methodology/",
     "origins/",
     "origins/cambodia/"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "sha": "81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "subject": "منشأٌ جديد: المارتينيك — شُعبةٌ غائبة ورقمٌ حاضر",
+   "commit": "https://github.com/msms11111-web/qatra/commit/81947cac619ef499884549ddcc1145e1f49b5fa9",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/martinique/"
    ]
   },
   {
