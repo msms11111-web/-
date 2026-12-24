@@ -680,6 +680,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/f5e178432c3582c37d2fb9c516137931297b1dc2",
    "approximate": false
   },
+  "origins/south-sudan/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/sri-lanka/": {
    "date": "2026-12-24",
    "sha": "e2b3a445395e0c1b07850b7b003307ded88e4789",
