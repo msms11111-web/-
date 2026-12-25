@@ -81,11 +81,11 @@
    "approximate": false
   },
   "encyclopedia/": {
-   "date": "2026-12-24",
-   "sha": "9911aea395ebf75a4dad4fc19c32ea682d152cb6",
-   "subject": "منشأٌ جديد: دومينيكا — 50 فدّانًا أم 419 هكتارًا",
+   "date": "2026-12-25",
+   "sha": "7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "subject": "منشأٌ جديد: سانت فنسنت — «أولُ منشأٍ جديد» وله بُنٌّ من 1824",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "commit": "https://github.com/msms11111-web/qatra/commit/7b98927eabba4bdc3d653b0273216f4c064cc24a",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -145,11 +145,11 @@
    "approximate": false
   },
   "": {
-   "date": "2026-12-24",
-   "sha": "9911aea395ebf75a4dad4fc19c32ea682d152cb6",
-   "subject": "منشأٌ جديد: دومينيكا — 50 فدّانًا أم 419 هكتارًا",
+   "date": "2026-12-25",
+   "sha": "7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "subject": "منشأٌ جديد: سانت فنسنت — «أولُ منشأٍ جديد» وله بُنٌّ من 1824",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "commit": "https://github.com/msms11111-web/qatra/commit/7b98927eabba4bdc3d653b0273216f4c064cc24a",
    "approximate": false
   },
   "market/certifications/": {
@@ -249,11 +249,11 @@
    "approximate": false
   },
   "methodology/": {
-   "date": "2026-12-24",
-   "sha": "9911aea395ebf75a4dad4fc19c32ea682d152cb6",
-   "subject": "منشأٌ جديد: دومينيكا — 50 فدّانًا أم 419 هكتارًا",
+   "date": "2026-12-25",
+   "sha": "7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "subject": "منشأٌ جديد: سانت فنسنت — «أولُ منشأٍ جديد» وله بُنٌّ من 1824",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "commit": "https://github.com/msms11111-web/qatra/commit/7b98927eabba4bdc3d653b0273216f4c064cc24a",
    "approximate": false
   },
   "origins/angola/": {
@@ -513,11 +513,11 @@
    "approximate": false
   },
   "origins/": {
-   "date": "2026-12-24",
-   "sha": "9911aea395ebf75a4dad4fc19c32ea682d152cb6",
-   "subject": "منشأٌ جديد: دومينيكا — 50 فدّانًا أم 419 هكتارًا",
+   "date": "2026-12-25",
+   "sha": "7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "subject": "منشأٌ جديد: سانت فنسنت — «أولُ منشأٍ جديد» وله بُنٌّ من 1824",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9911aea395ebf75a4dad4fc19c32ea682d152cb6",
+   "commit": "https://github.com/msms11111-web/qatra/commit/7b98927eabba4bdc3d653b0273216f4c064cc24a",
    "approximate": false
   },
   "origins/india/": {
@@ -745,10 +745,12 @@
    "approximate": false
   },
   "origins/saint-vincent/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-25",
+   "sha": "7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "subject": "منشأٌ جديد: سانت فنسنت — «أولُ منشأٍ جديد» وله بُنٌّ من 1824",
+   "url": "origins/saint-vincent/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "approximate": false
   },
   "origins/samoa/": {
    "date": "2026-12-24",
@@ -1399,6 +1401,19 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/8dfcc6fe62eb95d057296e9e17484ad15d58241a",
    "pages": [
     "origins/belize/"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "sha": "7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "subject": "منشأٌ جديد: سانت فنسنت — «أولُ منشأٍ جديد» وله بُنٌّ من 1824",
+   "commit": "https://github.com/msms11111-web/qatra/commit/7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/saint-vincent/"
    ]
   },
   {
