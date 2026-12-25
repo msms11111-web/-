@@ -1045,7 +1045,7 @@ RELATIONS: dict[str, list[tuple[str, str]]] = {
     "origins/laos/": [
         ("origins/thailand/", "جارٌ في الإقليم"),
         ("origins/vietnam/", "جارٌ، وأكبرُ منتجٍ للروبوستا"),
-        ("species/canephora/", "النوعُ الذي كان سطرُها فيه"),
+        ("species/canephora/", "النوعُ الذي سُمّيت في جدوله"),
         ("origins/", "جدولُ الإنتاج الذي جاءت منه البطاقة"),
         ("origins/cambodia/", "كمبوديا: جارٌ في الجنوب، ومساحتان رسميتان لسنةٍ واحدة"),
     ],
