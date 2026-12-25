@@ -104,6 +104,7 @@ PAGES = [
     ("origins/saint-vincent/", "سانت فنسنت"),
     ("origins/comoros/", "جزر القمر"),
     ("origins/french-polynesia/", "بولينيزيا الفرنسية"),
+    ("origins/benin/", "بنين"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
