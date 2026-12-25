@@ -738,6 +738,7 @@ RELATIONS: dict[str, list[tuple[str, str]]] = {
         ("species/liberica/", "الليبيريكا: في تعريف القانون نفسِه"),
         ("origins/", "أربعةُ قيودٍ قبل أن يُقارَن رقمان، أوّلُها الوحدة"),
         ("methodology/", "المقامُ قبل المقارنة: فصلٌ يُقارَن بسنةٍ كاملة"),
+        ("origins/saint-vincent/", "سانت فنسنت: إلى الشمال، ولقهوتها صفحتُها"),
     ],
     "origins/equatorial-guinea/": [
         ("origins/gabon/", "جارٌ عبرت إليه قهوةُ ريو موني بأسعارٍ ضعفين إلى ثلاثة"),
@@ -792,6 +793,7 @@ RELATIONS: dict[str, list[tuple[str, str]]] = {
         ("origins/", "أربعةُ قيودٍ قبل أن يُقارَن رقمان، أوّلُها الوحدة"),
         ("methodology/", "يُنشر الخلاف: لا شُعبة، و26 طنًّا لسنة 2018"),
         ("origins/dominica/", "دومينيكا: الجزيرةُ المجاورة في الشمال"),
+        ("origins/saint-vincent/", "سانت فنسنت: جزيرةٌ في القوس نفسِه جنوبًا"),
     ],
     "origins/mauritius/": [
         ("origins/reunion/", "الجارةُ في المحيط الهنديّ، ومنها سُمّي البوربون"),
@@ -825,6 +827,13 @@ RELATIONS: dict[str, list[tuple[str, str]]] = {
         ("origins/guadeloupe/", "الجزيرةُ المجاورة في الشمال"),
         ("varieties/typica-bourbon/", "تيبيكا: من ثلاث سلالاتٍ اختارها المشروع"),
         ("methodology/", "يُنشر الخلاف: 50 فدّانًا و419 هكتارًا"),
+        ("origins/saint-vincent/", "سانت فنسنت: شريكتُها في مشروع دعم القهوة"),
+    ],
+    "origins/saint-vincent/": [
+        ("origins/dominica/", "شريكتُها في مشروعٍ واحدٍ لدعم القهوة، والخلافُ فيها مثلُه"),
+        ("origins/martinique/", "جزيرةٌ في القوس نفسِه، ولها تاريخُها مع القهوة"),
+        ("origins/trinidad-and-tobago/", "جزيرتان جنوبًا، ولقهوتهما صفحتُها"),
+        ("methodology/", "النتيجةُ السالبةُ تُنشَر: شرطان لم يُستوفَ أيٌّ منهما"),
     ],
     "origins/angola/": [
         ("origins/cameroon/", "منشأُ روبوستا آخر في وسط أفريقيا، ورقمُه الوطنيُّ لما سُوِّق"),

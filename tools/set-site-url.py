@@ -101,6 +101,7 @@ PAGES = [
     ("origins/suriname/", "سورينام"),
     ("origins/belize/", "بليز"),
     ("origins/dominica/", "دومينيكا"),
+    ("origins/saint-vincent/", "سانت فنسنت"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),
