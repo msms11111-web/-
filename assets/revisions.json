@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-25",
-   "sha": "7b98927eabba4bdc3d653b0273216f4c064cc24a",
-   "subject": "منشأٌ جديد: سانت فنسنت — «أولُ منشأٍ جديد» وله بُنٌّ من 1824",
+   "sha": "69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "subject": "منشأٌ جديد: جزر القمر — 94 طنًّا في التعداد، وقهوةٌ بلا كافيين من أصلها",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/69d74e56698b2eab17f1f5e06b19928de18768b0",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-25",
-   "sha": "7b98927eabba4bdc3d653b0273216f4c064cc24a",
-   "subject": "منشأٌ جديد: سانت فنسنت — «أولُ منشأٍ جديد» وله بُنٌّ من 1824",
+   "sha": "69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "subject": "منشأٌ جديد: جزر القمر — 94 طنًّا في التعداد، وقهوةٌ بلا كافيين من أصلها",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/69d74e56698b2eab17f1f5e06b19928de18768b0",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-25",
-   "sha": "7b98927eabba4bdc3d653b0273216f4c064cc24a",
-   "subject": "منشأٌ جديد: سانت فنسنت — «أولُ منشأٍ جديد» وله بُنٌّ من 1824",
+   "sha": "69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "subject": "منشأٌ جديد: جزر القمر — 94 طنًّا في التعداد، وقهوةٌ بلا كافيين من أصلها",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/69d74e56698b2eab17f1f5e06b19928de18768b0",
    "approximate": false
   },
   "origins/angola/": {
@@ -353,10 +353,12 @@
    "approximate": false
   },
   "origins/comoros/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-25",
+   "sha": "69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "subject": "منشأٌ جديد: جزر القمر — 94 طنًّا في التعداد، وقهوةٌ بلا كافيين من أصلها",
+   "url": "origins/comoros/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "approximate": false
   },
   "origins/costa-rica/": {
    "date": "2026-11-06",
@@ -520,10 +522,10 @@
   },
   "origins/": {
    "date": "2026-12-25",
-   "sha": "7b98927eabba4bdc3d653b0273216f4c064cc24a",
-   "subject": "منشأٌ جديد: سانت فنسنت — «أولُ منشأٍ جديد» وله بُنٌّ من 1824",
+   "sha": "69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "subject": "منشأٌ جديد: جزر القمر — 94 طنًّا في التعداد، وقهوةٌ بلا كافيين من أصلها",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/7b98927eabba4bdc3d653b0273216f4c064cc24a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/69d74e56698b2eab17f1f5e06b19928de18768b0",
    "approximate": false
   },
   "origins/india/": {
@@ -1420,6 +1422,19 @@
     "methodology/",
     "origins/",
     "origins/saint-vincent/"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "sha": "69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "subject": "منشأٌ جديد: جزر القمر — 94 طنًّا في التعداد، وقهوةٌ بلا كافيين من أصلها",
+   "commit": "https://github.com/msms11111-web/qatra/commit/69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/comoros/"
    ]
   },
   {
