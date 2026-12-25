@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-25",
-   "sha": "69d74e56698b2eab17f1f5e06b19928de18768b0",
-   "subject": "منشأٌ جديد: جزر القمر — 94 طنًّا في التعداد، وقهوةٌ بلا كافيين من أصلها",
+   "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "subject": "منشأٌ جديد: بولينيزيا الفرنسية — 24 هكتارًا في التعداد و97 عند المنظمة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-25",
-   "sha": "69d74e56698b2eab17f1f5e06b19928de18768b0",
-   "subject": "منشأٌ جديد: جزر القمر — 94 طنًّا في التعداد، وقهوةٌ بلا كافيين من أصلها",
+   "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "subject": "منشأٌ جديد: بولينيزيا الفرنسية — 24 هكتارًا في التعداد و97 عند المنظمة",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-25",
-   "sha": "69d74e56698b2eab17f1f5e06b19928de18768b0",
-   "subject": "منشأٌ جديد: جزر القمر — 94 طنًّا في التعداد، وقهوةٌ بلا كافيين من أصلها",
+   "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "subject": "منشأٌ جديد: بولينيزيا الفرنسية — 24 هكتارًا في التعداد و97 عند المنظمة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
    "approximate": false
   },
   "origins/angola/": {
@@ -449,10 +449,12 @@
    "approximate": false
   },
   "origins/french-polynesia/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-25",
+   "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "subject": "منشأٌ جديد: بولينيزيا الفرنسية — 24 هكتارًا في التعداد و97 عند المنظمة",
+   "url": "origins/french-polynesia/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "approximate": false
   },
   "origins/gabon/": {
    "date": "2026-12-24",
@@ -528,10 +530,10 @@
   },
   "origins/": {
    "date": "2026-12-25",
-   "sha": "69d74e56698b2eab17f1f5e06b19928de18768b0",
-   "subject": "منشأٌ جديد: جزر القمر — 94 طنًّا في التعداد، وقهوةٌ بلا كافيين من أصلها",
+   "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "subject": "منشأٌ جديد: بولينيزيا الفرنسية — 24 هكتارًا في التعداد و97 عند المنظمة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/69d74e56698b2eab17f1f5e06b19928de18768b0",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
    "approximate": false
   },
   "origins/india/": {
@@ -1408,6 +1410,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-25",
+   "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "subject": "منشأٌ جديد: بولينيزيا الفرنسية — 24 هكتارًا في التعداد و97 عند المنظمة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/french-polynesia/"
+   ]
+  },
   {
    "date": "2026-12-25",
    "sha": "8dfcc6fe62eb95d057296e9e17484ad15d58241a",
