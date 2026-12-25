@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-25",
-   "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
-   "subject": "منشأٌ جديد: بولينيزيا الفرنسية — 24 هكتارًا في التعداد و97 عند المنظمة",
+   "sha": "dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
+   "subject": "منشأٌ جديد: بنين — 55 طنًّا ساكنة، وأصفار، ولا رقمَ وطنيًّا قرأناه",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "commit": "https://github.com/msms11111-web/qatra/commit/dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -146,10 +146,10 @@
   },
   "": {
    "date": "2026-12-25",
-   "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
-   "subject": "منشأٌ جديد: بولينيزيا الفرنسية — 24 هكتارًا في التعداد و97 عند المنظمة",
+   "sha": "dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
+   "subject": "منشأٌ جديد: بنين — 55 طنًّا ساكنة، وأصفار، ولا رقمَ وطنيًّا قرأناه",
    "url": "",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "commit": "https://github.com/msms11111-web/qatra/commit/dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
    "approximate": false
   },
   "market/certifications/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-25",
-   "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
-   "subject": "منشأٌ جديد: بولينيزيا الفرنسية — 24 هكتارًا في التعداد و97 عند المنظمة",
+   "sha": "dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
+   "subject": "منشأٌ جديد: بنين — 55 طنًّا ساكنة، وأصفار، ولا رقمَ وطنيًّا قرأناه",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "commit": "https://github.com/msms11111-web/qatra/commit/dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
    "approximate": false
   },
   "origins/angola/": {
@@ -281,10 +281,12 @@
    "approximate": false
   },
   "origins/benin/": {
-   "date": "",
-   "sha": "",
-   "subject": "",
-   "approximate": true
+   "date": "2026-12-25",
+   "sha": "dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
+   "subject": "منشأٌ جديد: بنين — 55 طنًّا ساكنة، وأصفار، ولا رقمَ وطنيًّا قرأناه",
+   "url": "origins/benin/",
+   "commit": "https://github.com/msms11111-web/qatra/commit/dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
+   "approximate": false
   },
   "origins/bolivia/": {
    "date": "2026-12-23",
@@ -536,10 +538,10 @@
   },
   "origins/": {
    "date": "2026-12-25",
-   "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
-   "subject": "منشأٌ جديد: بولينيزيا الفرنسية — 24 هكتارًا في التعداد و97 عند المنظمة",
+   "sha": "dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
+   "subject": "منشأٌ جديد: بنين — 55 طنًّا ساكنة، وأصفار، ولا رقمَ وطنيًّا قرأناه",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
+   "commit": "https://github.com/msms11111-web/qatra/commit/dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
    "approximate": false
   },
   "origins/india/": {
@@ -1416,6 +1418,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-25",
+   "sha": "dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
+   "subject": "منشأٌ جديد: بنين — 55 طنًّا ساكنة، وأصفار، ولا رقمَ وطنيًّا قرأناه",
+   "commit": "https://github.com/msms11111-web/qatra/commit/dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
+   "pages": [
+    "",
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/benin/"
+   ]
+  },
   {
    "date": "2026-12-25",
    "sha": "8f1c4091ba549f905e678c0e19f6eef8dd1c4392",
