@@ -273,11 +273,11 @@
    "approximate": false
   },
   "origins/belize/": {
-   "date": "2026-12-24",
-   "sha": "87083877e1d95d607ae6bc2899cdbb086af5b88a",
-   "subject": "منشأٌ جديد: بليز — مصدران يلتقيان ثم رقمٌ لا يتحرّك",
+   "date": "2026-12-25",
+   "sha": "8dfcc6fe62eb95d057296e9e17484ad15d58241a",
+   "subject": "بليز: رابطُ غالون جَغ إلى الموقع لا إلى صفحة القهوة",
    "url": "origins/belize/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/87083877e1d95d607ae6bc2899cdbb086af5b88a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8dfcc6fe62eb95d057296e9e17484ad15d58241a",
    "approximate": false
   },
   "origins/bolivia/": {
@@ -1386,6 +1386,15 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-25",
+   "sha": "8dfcc6fe62eb95d057296e9e17484ad15d58241a",
+   "subject": "بليز: رابطُ غالون جَغ إلى الموقع لا إلى صفحة القهوة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8dfcc6fe62eb95d057296e9e17484ad15d58241a",
+   "pages": [
+    "origins/belize/"
+   ]
+  },
   {
    "date": "2026-12-24",
    "sha": "ffda9d05d04a7a85e8404c33c41795f57f56ab81",
