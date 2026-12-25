@@ -282,10 +282,10 @@
   },
   "origins/benin/": {
    "date": "2026-12-25",
-   "sha": "dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
-   "subject": "منشأٌ جديد: بنين — 55 طنًّا ساكنة، وأصفار، ولا رقمَ وطنيًّا قرأناه",
+   "sha": "0e0a9c0542843914f0cd9584ea314fedac14e530",
+   "subject": "بنين: متوسّطاتُ منظمة القهوة الدولية بدل ملحقٍ مات رابطُه",
    "url": "origins/benin/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
+   "commit": "https://github.com/msms11111-web/qatra/commit/0e0a9c0542843914f0cd9584ea314fedac14e530",
    "approximate": false
   },
   "origins/bolivia/": {
@@ -1477,6 +1477,15 @@
     "methodology/",
     "origins/",
     "origins/comoros/"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "sha": "0e0a9c0542843914f0cd9584ea314fedac14e530",
+   "subject": "بنين: متوسّطاتُ منظمة القهوة الدولية بدل ملحقٍ مات رابطُه",
+   "commit": "https://github.com/msms11111-web/qatra/commit/0e0a9c0542843914f0cd9584ea314fedac14e530",
+   "pages": [
+    "origins/benin/"
    ]
   },
   {
