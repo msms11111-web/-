@@ -448,6 +448,12 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
    "approximate": false
   },
+  "origins/french-polynesia/": {
+   "date": "",
+   "sha": "",
+   "subject": "",
+   "approximate": true
+  },
   "origins/gabon/": {
    "date": "2026-12-24",
    "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",

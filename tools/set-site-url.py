@@ -103,6 +103,7 @@ PAGES = [
     ("origins/dominica/", "دومينيكا"),
     ("origins/saint-vincent/", "سانت فنسنت"),
     ("origins/comoros/", "جزر القمر"),
+    ("origins/french-polynesia/", "بولينيزيا الفرنسية"),
     ("origins/angola/", "أنغولا"),
     ("origins/madagascar/", "مدغشقر"),
     ("origins/reunion/", "ريونيون"),

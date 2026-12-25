@@ -756,6 +756,7 @@ RELATIONS: dict[str, list[tuple[str, str]]] = {
         ("varieties/typica-bourbon/", "البوربون: أصلُ طفرة البوربون بوانتو"),
         ("origins/", "أربعةُ قيودٍ قبل أن يُقارَن رقمان، أوّلُها الوحدة"),
         ("methodology/", "يُنشر الخلاف: 275 طنًّا و78 لسنةٍ واحدة"),
+        ("origins/french-polynesia/", "بولينيزيا الفرنسية: إقليمٌ فرنسيٌّ آخر في المحيط"),
     ],
     "origins/samoa/": [
         ("origins/fiji/", "جارةٌ في الهادئ بقهوةٍ صغيرةٍ وأرقامٍ متباعدة"),
@@ -771,6 +772,7 @@ RELATIONS: dict[str, list[tuple[str, str]]] = {
         ("origins/fiji/", "جارةٌ في الهادئ بقهوةٍ صغيرة"),
         ("origins/", "أربعةُ قيودٍ قبل أن يُقارَن رقمان، أوّلُها الوحدة"),
         ("methodology/", "التوقّعُ ليس نتيجة: 40,000 كيلوغرام «في 2005»"),
+        ("origins/french-polynesia/", "بولينيزيا الفرنسية: إلى الشرق منها في المحيط"),
     ],
     "origins/cape-verde/": [
         ("origins/saint-helena/", "جزيرةٌ أطلسيةٌ أخرى بقهوةٍ صغيرة"),
@@ -842,6 +844,13 @@ RELATIONS: dict[str, list[tuple[str, str]]] = {
         ("species/liberica/", "الإكسلسا: من النوعين المزروعَين في مكازي"),
         ("science/decaffeination/", "نزعُ الكافيين بالمعالجة، وهنا نوعٌ خلا منه أصلًا"),
         ("methodology/", "الوحدةُ قبل الرقم: 94 طنًّا بلا شكلِ حبّ"),
+    ],
+    "origins/french-polynesia/": [
+        ("origins/new-caledonia/", "إقليمٌ فرنسيٌّ آخر في المحيط الهادئ"),
+        ("origins/tonga/", "جارةٌ في المحيط الهادئ، ومساحتُها صغيرةٌ مثلُها"),
+        ("varieties/timor-catimor/", "كاتيمور: دخلت في الثمانينيات"),
+        ("varieties/typica-bourbon/", "تيبيكا: أولُ ما دخل، في 1817"),
+        ("methodology/", "يُنشر الخلاف: 24 هكتارًا و97"),
     ],
     "origins/angola/": [
         ("origins/cameroon/", "منشأُ روبوستا آخر في وسط أفريقيا، ورقمُه الوطنيُّ لما سُوِّق"),
