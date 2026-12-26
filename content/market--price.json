@@ -24,7 +24,7 @@
       "id": "c",
       "heading": "«السعر سي»: المرجع",
       "nav": "السعر المرجعي",
-      "body": "<p>لا يُسعَّر البنّ الأخضر في العالم بالتفاوض المباشر وحده، بل يُنسب إلى <strong>عقد آجل</strong> يُتداول في بورصة:</p><div class=\"scroll-x\"><table><thead><tr><th scope=\"col\">النوع</th><th scope=\"col\">البورصة</th><th scope=\"col\">وحدة التسعير</th></tr></thead><tbody><tr><th scope=\"row\"><a href=\"../../species/arabica/\">الأرابيكا</a></th><td><span dir=\"ltr\" lang=\"en\">ICE</span> — نيويورك</td><td>سنتات أمريكية للرطل</td></tr><tr><th scope=\"row\"><a href=\"../../species/canephora/\">الروبوستا</a></th><td><span dir=\"ltr\" lang=\"en\">ICE</span> — لندن</td><td>سنتات أمريكية للرطل</td></tr></tbody></table></div><p>وعقد الأرابيكا في نيويورك هو ما يُسمّى في التجارة <strong>«السعر سي»</strong>. وهو نقطة البداية التي تُسعَّر عليها شحنات البنّ الفعلية.</p>"
+      "body": "<p>لا يُسعَّر البنّ الأخضر في العالم بالتفاوض المباشر وحده، بل يُنسب إلى <strong>عقد آجل</strong> يُتداول في بورصة:</p><div class=\"scroll-x\"><table><thead><tr><th scope=\"col\">النوع</th><th scope=\"col\">البورصة</th><th scope=\"col\">وحدة التسعير</th></tr></thead><tbody><tr><th scope=\"row\"><a href=\"../../species/arabica/\">الأرابيكا</a></th><td><span dir=\"ltr\" lang=\"en\">ICE</span> — نيويورك</td><td>سنتات أمريكية للرطل</td></tr><tr><th scope=\"row\"><a href=\"../../species/canephora/\">الروبوستا</a></th><td><span dir=\"ltr\" lang=\"en\">ICE</span> — لندن</td><td>دولاراتٌ أمريكية <strong>للطنّ المتري</strong></td></tr></tbody></table></div><p>فالرقمان لا يُقابَلان حتى تُوحَّد الوحدة: الدولارُ للطنّ يُقسم على 22.046 فيصير سنتًا للرطل (حسابُنا: في الطنّ 2,204.6 رطل، وفي الدولار 100 سنت). فروبوستا بـ3,000 دولارٍ للطنّ — مثالٌ لا سعر — تساوي 136.1 سنتًا للرطل. ومواصفاتُ العقدين في <a href=\"../ice-contract/\">عقد الأرابيكا</a> و<a href=\"../robusta-contract/\">عقد الروبوستا</a>.</p><p>وعقد الأرابيكا في نيويورك هو ما يُسمّى في التجارة <strong>«السعر سي»</strong>. وهو نقطة البداية التي تُسعَّر عليها شحنات البنّ الفعلية.</p>"
     },
     {
       "id": "diff",
@@ -39,6 +39,12 @@
       "body": "<p>وتنشر منظمة القهوة الدولية مؤشرًا مركَّبًا يجمع مجموعات القهوة الأربع في رقم واحد، يُستعمل مرجعًا عامًّا لحركة السوق لا سعرًا لشحنة.</p><p>وتتبع المنظمة كذلك <strong>الفارق بين بورصتَي نيويورك ولندن</strong>. واتساع هذا الفارق أو ضيقه يُقرأ إشارةً إلى مدى قابلية استبدال أحد النوعين بالآخر في الخلطات التجارية.</p><div class=\"notice\">ولا تنشر قطرة رقمًا بعينه هنا. أسعار البورصة تتغيّر يوميًّا، ورقمٌ بلا تاريخ في صفحة موسوعة يصير مضلّلًا بعد أسبوع. والمرجع الحيّ تقرير السوق الشهري في المصادر أدناه، ويُقرأ بتاريخه.</div>"
     },
     {
+      "id": "corrected",
+      "heading": "وما صُحِّح في هذه الصفحة",
+      "nav": "ما صُحِّح",
+      "body": "<p>كان جدولُ هذه الصفحة يكتب أن روبوستا لندن تُسعَّر <strong>بالسنت للرطل</strong>. والبورصةُ تكتب في مواصفات العقد <strong>الدولارَ للطنّ المتري</strong>، وصفحةُ <a href=\"../robusta-contract/\">عقد الروبوستا</a> تنقل ذلك عنها. والسنتُ للرطل وحدةُ <strong>أسعار منظمة القهوة الدولية الاسترشادية</strong> للنوعين معًا، لا وحدةُ عقد لندن — فخُلطت وحدةُ المؤشّر بوحدة البورصة.</p>"
+    },
+    {
       "id": "limits",
       "heading": "حدود ما تنشره قطرة",
       "nav": "حدود الاستنتاج",
@@ -48,7 +54,7 @@
       "id": "sources",
       "heading": "المصادر الأساسية",
       "nav": "المصادر",
-      "body": "<ul class=\"refs\"><li><a href=\"https://icocoffee.org/wp-content/uploads/2023/01/icc-105-17-r1e-rules-indicator-prices.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">منظمة القهوة الدولية — قواعد الأسعار الاسترشادية<span aria-hidden=\"true\"> ↗</span></a><small>وثيقة قواعد رسمية للمنظمة الحكومية الدولية. مرجع أن الأسعار تُعلَن بالسنت للرطل على أساس فرق عن بورصتَي نيويورك ولندن.</small></li><li><a href=\"https://www.ico.org/documents/cy2025-26/cmr-1025-e.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">منظمة القهوة الدولية — تقرير سوق القهوة<span aria-hidden=\"true\"> ↗</span></a><small>التقرير الشهري للمنظمة نفسها. مرجع المؤشر المركَّب ومتابعة الفارق بين البورصتين. وهو المصدر الحيّ للأرقام الجارية، وتُقرأ بتاريخ كل تقرير.</small></li></ul>"
+      "body": "<ul class=\"refs\"><li><a href=\"https://www.ice.com/products/37089079/Robusta-Coffee-Futures/specs\" target=\"_blank\" rel=\"noopener noreferrer\">البورصة — مواصفاتُ عقد الروبوستا<span aria-hidden=\"true\"> ↗</span></a><small>مرجعُ أن عقد لندن يُسعَّر بالدولار للطنّ المتري.</small></li><li><a href=\"https://icocoffee.org/wp-content/uploads/2023/01/icc-105-17-r1e-rules-indicator-prices.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">منظمة القهوة الدولية — قواعد الأسعار الاسترشادية<span aria-hidden=\"true\"> ↗</span></a><small>وثيقة قواعد رسمية للمنظمة الحكومية الدولية. مرجع أن الأسعار تُعلَن بالسنت للرطل على أساس فرق عن بورصتَي نيويورك ولندن.</small></li><li><a href=\"https://www.ico.org/documents/cy2025-26/cmr-1025-e.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">منظمة القهوة الدولية — تقرير سوق القهوة<span aria-hidden=\"true\"> ↗</span></a><small>التقرير الشهري للمنظمة نفسها. مرجع المؤشر المركَّب ومتابعة الفارق بين البورصتين. وهو المصدر الحيّ للأرقام الجارية، وتُقرأ بتاريخ كل تقرير.</small></li></ul>"
     }
   ],
   "lede_before_sections": ""
