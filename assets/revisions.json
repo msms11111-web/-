@@ -81,11 +81,11 @@
    "approximate": false
   },
   "encyclopedia/": {
-   "date": "2026-12-25",
-   "sha": "22c41e22265bc6bb799c4b5f99ceabd11654f434",
-   "subject": "أرقام الموقع على نسخة ديسمبر 2026 من تقدير الوزارة الأمريكية",
+   "date": "2026-12-26",
+   "sha": "07ea84770a32f0f09657fee57cc0725904f8214a",
+   "subject": "لائحة إزالة الغابات الأوروبية: المواعيد والتفتيش والعقوبات من النصّ",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/22c41e22265bc6bb799c4b5f99ceabd11654f434",
+   "commit": "https://github.com/msms11111-web/qatra/commit/07ea84770a32f0f09657fee57cc0725904f8214a",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -161,11 +161,11 @@
    "approximate": false
   },
   "market/eudr/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-26",
+   "sha": "07ea84770a32f0f09657fee57cc0725904f8214a",
+   "subject": "لائحة إزالة الغابات الأوروبية: المواعيد والتفتيش والعقوبات من النصّ",
    "url": "market/eudr/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/07ea84770a32f0f09657fee57cc0725904f8214a",
    "approximate": false
   },
   "market/ice-contract/": {
@@ -185,27 +185,27 @@
    "approximate": false
   },
   "market/": {
-   "date": "2026-12-14",
-   "sha": "05451c8a1c2837c1b7ddf8f9857c25e28b31e5df",
-   "subject": "جامايكا: منشأٌ جديدٌ يُعَدّ بصندوقٍ لا يتّفق مصدران رسميّان على وزنه، وحدُّ «بلو ماونتن» خطٌّ في القانون لا ارتفاع",
+   "date": "2026-12-26",
+   "sha": "07ea84770a32f0f09657fee57cc0725904f8214a",
+   "subject": "لائحة إزالة الغابات الأوروبية: المواعيد والتفتيش والعقوبات من النصّ",
    "url": "market/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/05451c8a1c2837c1b7ddf8f9857c25e28b31e5df",
+   "commit": "https://github.com/msms11111-web/qatra/commit/07ea84770a32f0f09657fee57cc0725904f8214a",
    "approximate": false
   },
   "market/instant-coffee/": {
-   "date": "2026-12-25",
-   "sha": "22c41e22265bc6bb799c4b5f99ceabd11654f434",
-   "subject": "أرقام الموقع على نسخة ديسمبر 2026 من تقدير الوزارة الأمريكية",
+   "date": "2026-12-26",
+   "sha": "07ea84770a32f0f09657fee57cc0725904f8214a",
+   "subject": "لائحة إزالة الغابات الأوروبية: المواعيد والتفتيش والعقوبات من النصّ",
    "url": "market/instant-coffee/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/22c41e22265bc6bb799c4b5f99ceabd11654f434",
+   "commit": "https://github.com/msms11111-web/qatra/commit/07ea84770a32f0f09657fee57cc0725904f8214a",
    "approximate": false
   },
   "market/price/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-26",
+   "sha": "07ea84770a32f0f09657fee57cc0725904f8214a",
+   "subject": "لائحة إزالة الغابات الأوروبية: المواعيد والتفتيش والعقوبات من النصّ",
    "url": "market/price/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/07ea84770a32f0f09657fee57cc0725904f8214a",
    "approximate": false
   },
   "market/rainforest-alliance/": {
@@ -249,11 +249,11 @@
    "approximate": false
   },
   "methodology/": {
-   "date": "2026-12-25",
-   "sha": "22c41e22265bc6bb799c4b5f99ceabd11654f434",
-   "subject": "أرقام الموقع على نسخة ديسمبر 2026 من تقدير الوزارة الأمريكية",
+   "date": "2026-12-26",
+   "sha": "07ea84770a32f0f09657fee57cc0725904f8214a",
+   "subject": "لائحة إزالة الغابات الأوروبية: المواعيد والتفتيش والعقوبات من النصّ",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/22c41e22265bc6bb799c4b5f99ceabd11654f434",
+   "commit": "https://github.com/msms11111-web/qatra/commit/07ea84770a32f0f09657fee57cc0725904f8214a",
    "approximate": false
   },
   "origins/angola/": {
@@ -1418,6 +1418,20 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-26",
+   "sha": "07ea84770a32f0f09657fee57cc0725904f8214a",
+   "subject": "لائحة إزالة الغابات الأوروبية: المواعيد والتفتيش والعقوبات من النصّ",
+   "commit": "https://github.com/msms11111-web/qatra/commit/07ea84770a32f0f09657fee57cc0725904f8214a",
+   "pages": [
+    "encyclopedia/",
+    "market/",
+    "market/eudr/",
+    "market/instant-coffee/",
+    "market/price/",
+    "methodology/"
+   ]
+  },
   {
    "date": "2026-12-25",
    "sha": "dab76ffaf43d2bdb68e03ac2a8c5542afc1f2e86",
