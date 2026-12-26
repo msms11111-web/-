@@ -569,11 +569,11 @@
    "approximate": false
   },
   "origins/kenya/": {
-   "date": "2026-12-25",
-   "sha": "22c41e22265bc6bb799c4b5f99ceabd11654f434",
-   "subject": "أرقام الموقع على نسخة ديسمبر 2026 من تقدير الوزارة الأمريكية",
+   "date": "2026-12-26",
+   "sha": "b1c80c7b85e3fd569fb187b4045f6e32473fa5d7",
+   "subject": "حصص السلالات، الجولة الخامسة: ميانمار وتنزانيا وكينيا وأوغندا",
    "url": "origins/kenya/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/22c41e22265bc6bb799c4b5f99ceabd11654f434",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b1c80c7b85e3fd569fb187b4045f6e32473fa5d7",
    "approximate": false
   },
   "origins/laos/": {
@@ -649,11 +649,11 @@
    "approximate": false
   },
   "origins/myanmar/": {
-   "date": "2026-12-23",
-   "sha": "9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
-   "subject": "منشأٌ جديد: ميانمار — هكتارٌ مزروعٌ ونصفُه محصود، وطنٌّ بلا شكل، وإيكرٌ يُكتب هكتارًا",
+   "date": "2026-12-26",
+   "sha": "b1c80c7b85e3fd569fb187b4045f6e32473fa5d7",
+   "subject": "حصص السلالات، الجولة الخامسة: ميانمار وتنزانيا وكينيا وأوغندا",
    "url": "origins/myanmar/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9e9ba7b3c4ef2dec7ea8b45601f7e979357e3e18",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b1c80c7b85e3fd569fb187b4045f6e32473fa5d7",
    "approximate": false
   },
   "origins/nepal/": {
@@ -833,11 +833,11 @@
    "approximate": false
   },
   "origins/tanzania/": {
-   "date": "2026-12-25",
-   "sha": "22c41e22265bc6bb799c4b5f99ceabd11654f434",
-   "subject": "أرقام الموقع على نسخة ديسمبر 2026 من تقدير الوزارة الأمريكية",
+   "date": "2026-12-26",
+   "sha": "b1c80c7b85e3fd569fb187b4045f6e32473fa5d7",
+   "subject": "حصص السلالات، الجولة الخامسة: ميانمار وتنزانيا وكينيا وأوغندا",
    "url": "origins/tanzania/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/22c41e22265bc6bb799c4b5f99ceabd11654f434",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b1c80c7b85e3fd569fb187b4045f6e32473fa5d7",
    "approximate": false
   },
   "origins/thailand/": {
@@ -881,11 +881,11 @@
    "approximate": false
   },
   "origins/uganda/": {
-   "date": "2026-12-25",
-   "sha": "22c41e22265bc6bb799c4b5f99ceabd11654f434",
-   "subject": "أرقام الموقع على نسخة ديسمبر 2026 من تقدير الوزارة الأمريكية",
+   "date": "2026-12-26",
+   "sha": "b1c80c7b85e3fd569fb187b4045f6e32473fa5d7",
+   "subject": "حصص السلالات، الجولة الخامسة: ميانمار وتنزانيا وكينيا وأوغندا",
    "url": "origins/uganda/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/22c41e22265bc6bb799c4b5f99ceabd11654f434",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b1c80c7b85e3fd569fb187b4045f6e32473fa5d7",
    "approximate": false
   },
   "origins/vanuatu/": {
@@ -1431,6 +1431,18 @@
     "origins/cameroon/",
     "origins/dominican-republic/",
     "origins/philippines/"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "sha": "b1c80c7b85e3fd569fb187b4045f6e32473fa5d7",
+   "subject": "حصص السلالات، الجولة الخامسة: ميانمار وتنزانيا وكينيا وأوغندا",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b1c80c7b85e3fd569fb187b4045f6e32473fa5d7",
+   "pages": [
+    "origins/kenya/",
+    "origins/myanmar/",
+    "origins/tanzania/",
+    "origins/uganda/"
    ]
   },
   {
