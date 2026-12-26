@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-26",
-   "sha": "4580822767429646eba02248523b32c6e9ad5914",
-   "subject": "حصصُ السلالات: الإكوادور تُرفع إلى «موثق»، وثلاثةُ مناشئ تُستكمل",
+   "sha": "8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
+   "subject": "بنما: السلالاتُ بالأشجار من معهد الإحصاء، ومعها ملاوي وهايتي",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/4580822767429646eba02248523b32c6e9ad5914",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -514,10 +514,10 @@
   },
   "origins/haiti/": {
    "date": "2026-12-26",
-   "sha": "8012bb3a317d89d7be19c496bd38015bb050c958",
-   "subject": "جدولا الأرابيكا والروبوستا الأمريكيان: تأريخٌ في 19 صفحة، وصفوفٌ لعشرين منشأً",
+   "sha": "8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
+   "subject": "بنما: السلالاتُ بالأشجار من معهد الإحصاء، ومعها ملاوي وهايتي",
    "url": "origins/haiti/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8012bb3a317d89d7be19c496bd38015bb050c958",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
    "approximate": false
   },
   "origins/hawaii/": {
@@ -602,10 +602,10 @@
   },
   "origins/malawi/": {
    "date": "2026-12-26",
-   "sha": "8012bb3a317d89d7be19c496bd38015bb050c958",
-   "subject": "جدولا الأرابيكا والروبوستا الأمريكيان: تأريخٌ في 19 صفحة، وصفوفٌ لعشرين منشأً",
+   "sha": "8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
+   "subject": "بنما: السلالاتُ بالأشجار من معهد الإحصاء، ومعها ملاوي وهايتي",
    "url": "origins/malawi/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8012bb3a317d89d7be19c496bd38015bb050c958",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
    "approximate": false
   },
   "origins/malaysia/": {
@@ -690,10 +690,10 @@
   },
   "origins/panama/": {
    "date": "2026-12-26",
-   "sha": "8012bb3a317d89d7be19c496bd38015bb050c958",
-   "subject": "جدولا الأرابيكا والروبوستا الأمريكيان: تأريخٌ في 19 صفحة، وصفوفٌ لعشرين منشأً",
+   "sha": "8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
+   "subject": "بنما: السلالاتُ بالأشجار من معهد الإحصاء، ومعها ملاوي وهايتي",
    "url": "origins/panama/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8012bb3a317d89d7be19c496bd38015bb050c958",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
    "approximate": false
   },
   "origins/papua-new-guinea/": {
@@ -1431,6 +1431,18 @@
     "origins/cameroon/",
     "origins/dominican-republic/",
     "origins/philippines/"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "sha": "8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
+   "subject": "بنما: السلالاتُ بالأشجار من معهد الإحصاء، ومعها ملاوي وهايتي",
+   "commit": "https://github.com/msms11111-web/qatra/commit/8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
+   "pages": [
+    "encyclopedia/",
+    "origins/haiti/",
+    "origins/malawi/",
+    "origins/panama/"
    ]
   },
   {
