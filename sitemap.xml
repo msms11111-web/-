@@ -8,13 +8,13 @@
   <url><loc>https:///science/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https:///market/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/ethiopia/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https:///origins/yemen/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https:///origins/yemen/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/brazil/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https:///origins/colombia/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https:///origins/kenya/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https:///origins/indonesia/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https:///origins/vietnam/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https:///origins/panama/</loc><lastmod>2026-11-06</lastmod></url>
+  <url><loc>https:///origins/panama/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///regions/guji/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https:///regions/cerrado-mineiro/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https:///market/price/</loc><lastmod>2026-12-26</lastmod></url>
@@ -51,15 +51,15 @@
   <url><loc>https:///science/potato-defect/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https:///brewing/grinding/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https:///processes/monsooned/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https:///origins/rwanda/</loc><lastmod>2026-11-06</lastmod></url>
-  <url><loc>https:///origins/burundi/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https:///origins/hawaii/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https:///origins/rwanda/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/burundi/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/hawaii/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/puerto-rico/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/jamaica/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https:///origins/dominican-republic/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https:///origins/bolivia/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https:///origins/paraguay/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/cameroon/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https:///origins/jamaica/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/dominican-republic/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/bolivia/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/paraguay/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/cameroon/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/central-african-republic/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https:///origins/gabon/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https:///origins/mozambique/</loc><lastmod>2026-12-24</lastmod></url>
@@ -69,41 +69,41 @@
   <url><loc>https:///origins/vanuatu/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https:///origins/south-sudan/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https:///origins/fiji/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/trinidad-and-tobago/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/equatorial-guinea/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/new-caledonia/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/samoa/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/tonga/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/cape-verde/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/guadeloupe/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/martinique/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/mauritius/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/guyana/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/suriname/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/belize/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https:///origins/dominica/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/saint-vincent/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https:///origins/comoros/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https:///origins/french-polynesia/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https:///origins/benin/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https:///origins/angola/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https:///origins/madagascar/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https:///origins/trinidad-and-tobago/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/equatorial-guinea/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/new-caledonia/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/samoa/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/tonga/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/cape-verde/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/guadeloupe/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/martinique/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/mauritius/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/guyana/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/suriname/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/belize/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/dominica/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/saint-vincent/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/comoros/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/french-polynesia/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/benin/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/angola/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/madagascar/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/reunion/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/cuba/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https:///origins/haiti/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https:///origins/dr-congo/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https:///origins/guinea/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https:///origins/malawi/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https:///origins/zimbabwe/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https:///origins/zambia/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https:///origins/cuba/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/haiti/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/dr-congo/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/guinea/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/malawi/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/zimbabwe/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/zambia/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/nepal/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https:///origins/myanmar/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https:///origins/sierra-leone/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https:///origins/sierra-leone/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/liberia/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/togo/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https:///origins/togo/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/ghana/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/nigeria/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/timor-leste/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https:///origins/nigeria/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///origins/timor-leste/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///saudi-coffee/naming/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https:///saudi-coffee/agriculture/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https:///evaluation/cva/</loc><lastmod>2026-10-31</lastmod></url>
