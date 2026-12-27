@@ -289,11 +289,11 @@
    "approximate": false
   },
   "origins/bolivia/": {
-   "date": "2026-12-26",
-   "sha": "4580822767429646eba02248523b32c6e9ad5914",
-   "subject": "حصصُ السلالات: الإكوادور تُرفع إلى «موثق»، وثلاثةُ مناشئ تُستكمل",
+   "date": "2026-12-27",
+   "sha": "968c50a40bed0bf2c2c550e8257a02a56e040302",
+   "subject": "حصصُ السلالات في لاوس بثلاث روايات، وتسميةُ «البنّ الأخضر» في بوليفيا لا تكفي وحدَها",
    "url": "origins/bolivia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/4580822767429646eba02248523b32c6e9ad5914",
+   "commit": "https://github.com/msms11111-web/qatra/commit/968c50a40bed0bf2c2c550e8257a02a56e040302",
    "approximate": false
   },
   "origins/brazil/": {
@@ -578,10 +578,10 @@
   },
   "origins/laos/": {
    "date": "2026-12-27",
-   "sha": "730525620c7e97e93d4344b7dff4543906220842",
-   "subject": "أرقام الإنتاج الوطنية: ساحل العاج وتايلاند تستوفيان شرطا، ولاوس بخمس سنوات",
+   "sha": "968c50a40bed0bf2c2c550e8257a02a56e040302",
+   "subject": "حصصُ السلالات في لاوس بثلاث روايات، وتسميةُ «البنّ الأخضر» في بوليفيا لا تكفي وحدَها",
    "url": "origins/laos/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/730525620c7e97e93d4344b7dff4543906220842",
+   "commit": "https://github.com/msms11111-web/qatra/commit/968c50a40bed0bf2c2c550e8257a02a56e040302",
    "approximate": false
   },
   "origins/liberia/": {
@@ -1441,6 +1441,16 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/e949ece9b37cad82ba14dc6f7bdceb6f14b80064",
    "pages": [
     "origins/venezuela/"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "sha": "968c50a40bed0bf2c2c550e8257a02a56e040302",
+   "subject": "حصصُ السلالات في لاوس بثلاث روايات، وتسميةُ «البنّ الأخضر» في بوليفيا لا تكفي وحدَها",
+   "commit": "https://github.com/msms11111-web/qatra/commit/968c50a40bed0bf2c2c550e8257a02a56e040302",
+   "pages": [
+    "origins/bolivia/",
+    "origins/laos/"
    ]
   },
   {
