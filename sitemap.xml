@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https:///</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https:///encyclopedia/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https:///origins/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///encyclopedia/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https:///origins/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https:///species/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https:///brewing/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https:///science/</loc><lastmod>2026-10-31</lastmod></url>
@@ -35,7 +35,7 @@
   <url><loc>https:///origins/uganda/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/tanzania/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/cote-divoire/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https:///origins/china/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https:///origins/china/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https:///origins/taiwan/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https:///origins/malaysia/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/thailand/</loc><lastmod>2026-12-26</lastmod></url>
@@ -44,8 +44,8 @@
   <url><loc>https:///origins/philippines/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/papua-new-guinea/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https:///origins/australia/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https:///origins/nicaragua/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https:///origins/el-salvador/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https:///origins/nicaragua/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https:///origins/el-salvador/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https:///origins/venezuela/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///origins/ecuador/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https:///science/potato-defect/</loc><lastmod>2026-12-14</lastmod></url>
@@ -164,7 +164,7 @@
   <url><loc>https:///brewing/v60/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https:///brewing/espresso/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https:///brewing/turkish/</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https:///methodology/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https:///methodology/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https:///regions/huila/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https:///regions/yirgacheffe-sidama/</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https:///regions/narino-tolima/</loc><lastmod>2026-11-05</lastmod></url>
