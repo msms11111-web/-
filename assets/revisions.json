@@ -898,10 +898,10 @@
   },
   "origins/venezuela/": {
    "date": "2026-12-27",
-   "sha": "eddd75296e7c2bc7975eaef524dbc620b1203883",
-   "subject": "أرقامٌ وطنيةٌ بشكل الحبّ لماليزيا وغينيا، ومقابلاتٌ لفنزويلا وجامايكا والكونغو الديمقراطية",
+   "sha": "e949ece9b37cad82ba14dc6f7bdceb6f14b80064",
+   "subject": "إصلاحُ رابطين ميتين في صفحة فنزويلا بنسختَي الأرشيف",
    "url": "origins/venezuela/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/eddd75296e7c2bc7975eaef524dbc620b1203883",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e949ece9b37cad82ba14dc6f7bdceb6f14b80064",
    "approximate": false
   },
   "origins/vietnam/": {
@@ -1431,6 +1431,15 @@
     "origins/guinea/",
     "origins/jamaica/",
     "origins/malaysia/",
+    "origins/venezuela/"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "sha": "e949ece9b37cad82ba14dc6f7bdceb6f14b80064",
+   "subject": "إصلاحُ رابطين ميتين في صفحة فنزويلا بنسختَي الأرشيف",
+   "commit": "https://github.com/msms11111-web/qatra/commit/e949ece9b37cad82ba14dc6f7bdceb6f14b80064",
+   "pages": [
     "origins/venezuela/"
    ]
   },
