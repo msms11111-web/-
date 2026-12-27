@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2026-12-27",
-   "sha": "eddd75296e7c2bc7975eaef524dbc620b1203883",
-   "subject": "أرقامٌ وطنيةٌ بشكل الحبّ لماليزيا وغينيا، ومقابلاتٌ لفنزويلا وجامايكا والكونغو الديمقراطية",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/eddd75296e7c2bc7975eaef524dbc620b1203883",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-27",
-   "sha": "eddd75296e7c2bc7975eaef524dbc620b1203883",
-   "subject": "أرقامٌ وطنيةٌ بشكل الحبّ لماليزيا وغينيا، ومقابلاتٌ لفنزويلا وجامايكا والكونغو الديمقراطية",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/eddd75296e7c2bc7975eaef524dbc620b1203883",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/angola/": {
@@ -265,11 +265,11 @@
    "approximate": false
   },
   "origins/australia/": {
-   "date": "2026-12-24",
-   "sha": "e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
-   "subject": "منشأٌ جديد: أستراليا — خمسةُ أرقامٍ للإنتاج بين 300 طنّ و800، ودليلٌ بثلاث نسبٍ للكرز إلى الأخضر",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/australia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/e13db5217e5150cb748ed4b8a30ef5338fa3f83b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/belize/": {
@@ -313,11 +313,11 @@
    "approximate": false
   },
   "origins/cambodia/": {
-   "date": "2026-12-24",
-   "sha": "82f5b04696100acacd7c76f68b5beb7e0fd6151a",
-   "subject": "منشأٌ جديد: كمبوديا — مساحتان رسميتان لسنةٍ واحدة: 705 هكتارات و223",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/cambodia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/82f5b04696100acacd7c76f68b5beb7e0fd6151a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/cameroon/": {
@@ -337,11 +337,11 @@
    "approximate": false
   },
   "origins/central-african-republic/": {
-   "date": "2026-12-24",
-   "sha": "d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
-   "subject": "منشأٌ جديد: جمهورية إفريقيا الوسطى — أرقامٌ بين ألف طنّ و289,283",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/central-african-republic/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d8f7b839d6fd6a26ad1e4329daa69e5050e1e9ca",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/china/": {
@@ -449,11 +449,11 @@
    "approximate": false
   },
   "origins/fiji/": {
-   "date": "2026-12-24",
-   "sha": "60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
-   "subject": "منشأٌ جديد: فيجي — قهوةٌ برّية، وشركةٌ أكبرُ من تقدير البلد",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/fiji/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/60e40ed4d84d44f1e889dc9fd28bbe9be9f41f43",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/french-polynesia/": {
@@ -465,19 +465,19 @@
    "approximate": false
   },
   "origins/gabon/": {
-   "date": "2026-12-24",
-   "sha": "37a02099e09a7f8270e45c0d826406f8cba6ae0b",
-   "subject": "منشأٌ جديد: الكونغو برازافيل — 180 طنًّا عند منظمةٍ وأكثرُ من 3,000 عند أخرى",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/gabon/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37a02099e09a7f8270e45c0d826406f8cba6ae0b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/ghana/": {
-   "date": "2026-12-24",
-   "sha": "98d4574506b79ce0a714e3cc11cc75465369a0bc",
-   "subject": "منشأٌ جديد: غانا — روبوستا في أرض الكاكاو، وثلاثُ رواياتٍ لإنتاج 2015 في وثيقةٍ واحدة",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/ghana/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/98d4574506b79ce0a714e3cc11cc75465369a0bc",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/guadeloupe/": {
@@ -538,10 +538,10 @@
   },
   "origins/": {
    "date": "2026-12-27",
-   "sha": "eddd75296e7c2bc7975eaef524dbc620b1203883",
-   "subject": "أرقامٌ وطنيةٌ بشكل الحبّ لماليزيا وغينيا، ومقابلاتٌ لفنزويلا وجامايكا والكونغو الديمقراطية",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/eddd75296e7c2bc7975eaef524dbc620b1203883",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/india/": {
@@ -585,11 +585,11 @@
    "approximate": false
   },
   "origins/liberia/": {
-   "date": "2026-12-24",
-   "sha": "2a18cd8166974000883eb1854799da5caf8c2d55",
-   "subject": "منشأٌ جديد: الغابون — 289 ألف هكتار و600 في وثيقةٍ واحدة",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/liberia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2a18cd8166974000883eb1854799da5caf8c2d55",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/madagascar/": {
@@ -641,11 +641,11 @@
    "approximate": false
   },
   "origins/mozambique/": {
-   "date": "2026-12-24",
-   "sha": "ac8816ef4fa7adc2ee54ee935741715dc6a78188",
-   "subject": "منشأٌ جديد: موزمبيق — محافظةٌ برقمٍ 25 ضعفًا لرقم البلد",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/mozambique/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ac8816ef4fa7adc2ee54ee935741715dc6a78188",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/myanmar/": {
@@ -697,11 +697,11 @@
    "approximate": false
   },
   "origins/papua-new-guinea/": {
-   "date": "2026-12-25",
-   "sha": "22c41e22265bc6bb799c4b5f99ceabd11654f434",
-   "subject": "أرقام الموقع على نسخة ديسمبر 2026 من تقدير الوزارة الأمريكية",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/papua-new-guinea/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/22c41e22265bc6bb799c4b5f99ceabd11654f434",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/paraguay/": {
@@ -729,27 +729,27 @@
    "approximate": false
   },
   "origins/puerto-rico/": {
-   "date": "2026-12-24",
-   "sha": "756cde08fe7022651ecf25fa78edf601255858e1",
-   "subject": "منشأٌ جديد: نيجيريا — مساحةٌ بين 1,379 هكتارًا و«أكثر من 500,000»",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/puerto-rico/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/756cde08fe7022651ecf25fa78edf601255858e1",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/republic-of-congo/": {
-   "date": "2026-12-24",
-   "sha": "ebd6857f07a16b0da4b65ac596101d2d53743d68",
-   "subject": "رابطٌ ميت: خبرُ وزارة الزراعة في الكونغو برازافيل إلى نسخة الأرشيف",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/republic-of-congo/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ebd6857f07a16b0da4b65ac596101d2d53743d68",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/reunion/": {
-   "date": "2026-12-24",
-   "sha": "347e335a57e341c489fd29a529564753a93c39a7",
-   "subject": "منشأٌ جديد: ريونيون — «نحو طنٍّ من البنّ الأخضر في السنة»، وطفرةٌ بسنتين",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/reunion/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/347e335a57e341c489fd29a529564753a93c39a7",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/rwanda/": {
@@ -761,11 +761,11 @@
    "approximate": false
   },
   "origins/saint-helena/": {
-   "date": "2026-12-24",
-   "sha": "f263898a97e4551cbc372f200bf388d8907e5f0c",
-   "subject": "منشأٌ جديد: سانت هيلينا — بنٌّ من المخا، وصادراتٌ بالجنيه لا بالطنّ",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/saint-helena/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/f263898a97e4551cbc372f200bf388d8907e5f0c",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/saint-vincent/": {
@@ -785,11 +785,11 @@
    "approximate": false
   },
   "origins/sao-tome-and-principe/": {
-   "date": "2026-12-24",
-   "sha": "d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
-   "subject": "منشأٌ جديد: ساو تومي وبرينسيب — صادراتٌ فوق الإنتاج، وغلّةٌ بـ98 طنًّا للهكتار",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/sao-tome-and-principe/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/d96336bb8681fd3ce3a3e05d786fb3fea1c62f4f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/sierra-leone/": {
@@ -801,19 +801,19 @@
    "approximate": false
   },
   "origins/south-sudan/": {
-   "date": "2026-12-24",
-   "sha": "0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
-   "subject": "منشأٌ جديد: جنوب السودان — أرابيكا برّية في بوما، وإكسيلسا بأرقامِ شركة",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/south-sudan/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/0d7937d97d33ba8f145b8b11f27a0c4e4c46d8b3",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/sri-lanka/": {
-   "date": "2026-12-24",
-   "sha": "e2b3a445395e0c1b07850b7b003307ded88e4789",
-   "subject": "إصلاحُ ثلاثة روابط أعادت 404 في فحص CI: نُقلت ملفّاتها",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/sri-lanka/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/e2b3a445395e0c1b07850b7b003307ded88e4789",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/suriname/": {
@@ -825,11 +825,11 @@
    "approximate": false
   },
   "origins/taiwan/": {
-   "date": "2026-12-24",
-   "sha": "794b82cd11ca4aaac87ea8bcddd6d9971a04517f",
-   "subject": "منشأٌ جديد: تايوان — نحو ألف طنّ في جدولٍ رسميّ، ووزارةٌ تُسمّي شكلَه تسميتين",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/taiwan/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/794b82cd11ca4aaac87ea8bcddd6d9971a04517f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/tanzania/": {
@@ -857,11 +857,11 @@
    "approximate": false
   },
   "origins/togo/": {
-   "date": "2026-12-26",
-   "sha": "56d52091f1403ffe3f50bc82296159be2f81ec1b",
-   "subject": "مقابلةُ الأرقام الوطنية بتقدير الوزارة الأمريكية في عشرة مناشئ",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/togo/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/56d52091f1403ffe3f50bc82296159be2f81ec1b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/tonga/": {
@@ -889,11 +889,11 @@
    "approximate": false
   },
   "origins/vanuatu/": {
-   "date": "2026-12-24",
-   "sha": "37027942b2896ba6dc732df4cc1413666672125f",
-   "subject": "منشأٌ جديد: فانواتو — تعدادٌ يَعُدّ الشجر، و3,478 هكتارًا مقابل 22",
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
    "url": "origins/vanuatu/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/37027942b2896ba6dc732df4cc1413666672125f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
    "approximate": false
   },
   "origins/venezuela/": {
@@ -1432,6 +1432,36 @@
     "origins/jamaica/",
     "origins/malaysia/",
     "origins/venezuela/"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
+   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
+   "pages": [
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/australia/",
+    "origins/cambodia/",
+    "origins/central-african-republic/",
+    "origins/fiji/",
+    "origins/gabon/",
+    "origins/ghana/",
+    "origins/liberia/",
+    "origins/mozambique/",
+    "origins/papua-new-guinea/",
+    "origins/puerto-rico/",
+    "origins/republic-of-congo/",
+    "origins/reunion/",
+    "origins/saint-helena/",
+    "origins/sao-tome-and-principe/",
+    "origins/south-sudan/",
+    "origins/sri-lanka/",
+    "origins/taiwan/",
+    "origins/togo/",
+    "origins/vanuatu/"
    ]
   },
   {
