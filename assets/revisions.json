@@ -385,11 +385,11 @@
    "approximate": false
   },
   "origins/cuba/": {
-   "date": "2026-12-26",
-   "sha": "7b813ca435c9fc578831984304e15e6a22247b9e",
-   "subject": "حصص السلالات، الجولة السادسة: غينيا وماليزيا وتايلاند وغوادلوب وكوبا وهاواي",
+   "date": "2026-12-28",
+   "sha": "43ffc330e11705415a70e2e2eb9bf02182edfebd",
+   "subject": "كوبا: رقمٌ معلَنٌ لسنة 2018 ومقابلةُ ثلاث سنوات؛ وهاواي: مساحةُ القهوة بالمقاطعة",
    "url": "origins/cuba/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/7b813ca435c9fc578831984304e15e6a22247b9e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/43ffc330e11705415a70e2e2eb9bf02182edfebd",
    "approximate": false
   },
   "origins/dominica/": {
@@ -521,11 +521,11 @@
    "approximate": false
   },
   "origins/hawaii/": {
-   "date": "2026-12-26",
-   "sha": "7b813ca435c9fc578831984304e15e6a22247b9e",
-   "subject": "حصص السلالات، الجولة السادسة: غينيا وماليزيا وتايلاند وغوادلوب وكوبا وهاواي",
+   "date": "2026-12-28",
+   "sha": "43ffc330e11705415a70e2e2eb9bf02182edfebd",
+   "subject": "كوبا: رقمٌ معلَنٌ لسنة 2018 ومقابلةُ ثلاث سنوات؛ وهاواي: مساحةُ القهوة بالمقاطعة",
    "url": "origins/hawaii/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/7b813ca435c9fc578831984304e15e6a22247b9e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/43ffc330e11705415a70e2e2eb9bf02182edfebd",
    "approximate": false
   },
   "origins/honduras/": {
@@ -1418,6 +1418,16 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-28",
+   "sha": "43ffc330e11705415a70e2e2eb9bf02182edfebd",
+   "subject": "كوبا: رقمٌ معلَنٌ لسنة 2018 ومقابلةُ ثلاث سنوات؛ وهاواي: مساحةُ القهوة بالمقاطعة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/43ffc330e11705415a70e2e2eb9bf02182edfebd",
+   "pages": [
+    "origins/cuba/",
+    "origins/hawaii/"
+   ]
+  },
   {
    "date": "2026-12-27",
    "sha": "eddd75296e7c2bc7975eaef524dbc620b1203883",
