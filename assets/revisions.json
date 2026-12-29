@@ -593,11 +593,11 @@
    "approximate": false
   },
   "origins/madagascar/": {
-   "date": "2026-12-26",
-   "sha": "8012bb3a317d89d7be19c496bd38015bb050c958",
-   "subject": "جدولا الأرابيكا والروبوستا الأمريكيان: تأريخٌ في 19 صفحة، وصفوفٌ لعشرين منشأً",
+   "date": "2026-12-29",
+   "sha": "01ed819dec9e1e20f322ffce3e8de98f340e4290",
+   "subject": "مدغشقر وسيراليون: مدى الوزارة، وخانةُ «طازج أو جافّ» في استمارة المسح",
    "url": "origins/madagascar/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8012bb3a317d89d7be19c496bd38015bb050c958",
+   "commit": "https://github.com/msms11111-web/qatra/commit/01ed819dec9e1e20f322ffce3e8de98f340e4290",
    "approximate": false
   },
   "origins/malawi/": {
@@ -793,11 +793,11 @@
    "approximate": false
   },
   "origins/sierra-leone/": {
-   "date": "2026-12-26",
-   "sha": "56d52091f1403ffe3f50bc82296159be2f81ec1b",
-   "subject": "مقابلةُ الأرقام الوطنية بتقدير الوزارة الأمريكية في عشرة مناشئ",
+   "date": "2026-12-29",
+   "sha": "01ed819dec9e1e20f322ffce3e8de98f340e4290",
+   "subject": "مدغشقر وسيراليون: مدى الوزارة، وخانةُ «طازج أو جافّ» في استمارة المسح",
    "url": "origins/sierra-leone/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/56d52091f1403ffe3f50bc82296159be2f81ec1b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/01ed819dec9e1e20f322ffce3e8de98f340e4290",
    "approximate": false
   },
   "origins/south-sudan/": {
@@ -1418,6 +1418,16 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-29",
+   "sha": "01ed819dec9e1e20f322ffce3e8de98f340e4290",
+   "subject": "مدغشقر وسيراليون: مدى الوزارة، وخانةُ «طازج أو جافّ» في استمارة المسح",
+   "commit": "https://github.com/msms11111-web/qatra/commit/01ed819dec9e1e20f322ffce3e8de98f340e4290",
+   "pages": [
+    "origins/madagascar/",
+    "origins/sierra-leone/"
+   ]
+  },
   {
    "date": "2026-12-28",
    "sha": "43ffc330e11705415a70e2e2eb9bf02182edfebd",
