@@ -474,10 +474,10 @@
   },
   "origins/ghana/": {
    "date": "2026-12-30",
-   "sha": "25a9dbe39ef19cef7abfbaa12847bf8e3e6d08fc",
-   "subject": "رابطٌ معطوب: تقريرُ منظمة القهوة الدولية (أبريل 2023) إلى نسخته في أرشيف الإنترنت",
+   "sha": "32b4173fdae4cc8aef3621614d80a981f4165b00",
+   "subject": "رابطٌ معطوب في غانا: تقريرُ الأشجار المحصولية إلى نسخته في أرشيف الإنترنت",
    "url": "origins/ghana/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/25a9dbe39ef19cef7abfbaa12847bf8e3e6d08fc",
+   "commit": "https://github.com/msms11111-web/qatra/commit/32b4173fdae4cc8aef3621614d80a981f4165b00",
    "approximate": false
   },
   "origins/guadeloupe/": {
@@ -1447,6 +1447,15 @@
    "pages": [
     "origins/angola/",
     "origins/togo/"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "sha": "32b4173fdae4cc8aef3621614d80a981f4165b00",
+   "subject": "رابطٌ معطوب في غانا: تقريرُ الأشجار المحصولية إلى نسخته في أرشيف الإنترنت",
+   "commit": "https://github.com/msms11111-web/qatra/commit/32b4173fdae4cc8aef3621614d80a981f4165b00",
+   "pages": [
+    "origins/ghana/"
    ]
   },
   {
