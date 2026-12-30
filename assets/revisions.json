@@ -289,11 +289,11 @@
    "approximate": false
   },
   "origins/bolivia/": {
-   "date": "2026-12-27",
-   "sha": "968c50a40bed0bf2c2c550e8257a02a56e040302",
-   "subject": "حصصُ السلالات في لاوس بثلاث روايات، وتسميةُ «البنّ الأخضر» في بوليفيا لا تكفي وحدَها",
+   "date": "2026-12-30",
+   "sha": "4b853707ad5c820e5811eb781bd96301d0e73e0c",
+   "subject": "تيمور الشرقية وبوليفيا: سلاسلُ أحدث، وفرضُ «الثمار» في رقم بوليفيا الرسميّ",
    "url": "origins/bolivia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/968c50a40bed0bf2c2c550e8257a02a56e040302",
+   "commit": "https://github.com/msms11111-web/qatra/commit/4b853707ad5c820e5811eb781bd96301d0e73e0c",
    "approximate": false
   },
   "origins/brazil/": {
@@ -849,11 +849,11 @@
    "approximate": false
   },
   "origins/timor-leste/": {
-   "date": "2026-12-26",
-   "sha": "4580822767429646eba02248523b32c6e9ad5914",
-   "subject": "حصصُ السلالات: الإكوادور تُرفع إلى «موثق»، وثلاثةُ مناشئ تُستكمل",
+   "date": "2026-12-30",
+   "sha": "4b853707ad5c820e5811eb781bd96301d0e73e0c",
+   "subject": "تيمور الشرقية وبوليفيا: سلاسلُ أحدث، وفرضُ «الثمار» في رقم بوليفيا الرسميّ",
    "url": "origins/timor-leste/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/4580822767429646eba02248523b32c6e9ad5914",
+   "commit": "https://github.com/msms11111-web/qatra/commit/4b853707ad5c820e5811eb781bd96301d0e73e0c",
    "approximate": false
   },
   "origins/togo/": {
@@ -1447,6 +1447,16 @@
    "pages": [
     "origins/angola/",
     "origins/togo/"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "sha": "4b853707ad5c820e5811eb781bd96301d0e73e0c",
+   "subject": "تيمور الشرقية وبوليفيا: سلاسلُ أحدث، وفرضُ «الثمار» في رقم بوليفيا الرسميّ",
+   "commit": "https://github.com/msms11111-web/qatra/commit/4b853707ad5c820e5811eb781bd96301d0e73e0c",
+   "pages": [
+    "origins/bolivia/",
+    "origins/timor-leste/"
    ]
   },
   {
