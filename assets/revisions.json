@@ -257,11 +257,11 @@
    "approximate": false
   },
   "origins/angola/": {
-   "date": "2026-12-26",
-   "sha": "c3e19667c842a0fcfca0f33ce02dbb40640f0d70",
-   "subject": "حصصُ السلالات: الدومينيكان تُرفع إلى «موثق»، ونتيجةٌ سالبةٌ لثلاثة مناشئ",
+   "date": "2026-12-30",
+   "sha": "be3e76171d4c694779df775e4fb8f4fd4b43cda1",
+   "subject": "توغو وأنغولا: حصصُ السلالات والولايات، ومقابلةٌ بأرقام منظمة القهوة الدولية",
    "url": "origins/angola/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c3e19667c842a0fcfca0f33ce02dbb40640f0d70",
+   "commit": "https://github.com/msms11111-web/qatra/commit/be3e76171d4c694779df775e4fb8f4fd4b43cda1",
    "approximate": false
   },
   "origins/australia/": {
@@ -857,11 +857,11 @@
    "approximate": false
   },
   "origins/togo/": {
-   "date": "2026-12-27",
-   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
-   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
+   "date": "2026-12-30",
+   "sha": "be3e76171d4c694779df775e4fb8f4fd4b43cda1",
+   "subject": "توغو وأنغولا: حصصُ السلالات والولايات، ومقابلةٌ بأرقام منظمة القهوة الدولية",
    "url": "origins/togo/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
+   "commit": "https://github.com/msms11111-web/qatra/commit/be3e76171d4c694779df775e4fb8f4fd4b43cda1",
    "approximate": false
   },
   "origins/tonga/": {
@@ -1437,6 +1437,16 @@
    "pages": [
     "origins/malawi/",
     "origins/zambia/"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "sha": "be3e76171d4c694779df775e4fb8f4fd4b43cda1",
+   "subject": "توغو وأنغولا: حصصُ السلالات والولايات، ومقابلةٌ بأرقام منظمة القهوة الدولية",
+   "commit": "https://github.com/msms11111-web/qatra/commit/be3e76171d4c694779df775e4fb8f4fd4b43cda1",
+   "pages": [
+    "origins/angola/",
+    "origins/togo/"
    ]
   },
   {
