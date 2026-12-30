@@ -1233,11 +1233,11 @@
    "approximate": false
   },
   "science/health/": {
-   "date": "2026-11-06",
-   "sha": "e5df5e06d7ef2b23b880d7ab45150b7837422155",
-   "subject": "القهوة والصحة: تصحيحُ المراجعة المظلّية مقروءًا، وخلاصةُ المجلَّد 116 لكل موضع، والتوصيةُ بالأكواب ووحدتُها",
+   "date": "2026-12-30",
+   "sha": "1ceb5e9714689e6ef8499e992ddc3b2333d54aad",
+   "subject": "القهوة والصحة: رابطُ إدارة الغذاء والدواء إلى نسخته المؤرشفة",
    "url": "science/health/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/e5df5e06d7ef2b23b880d7ab45150b7837422155",
+   "commit": "https://github.com/msms11111-web/qatra/commit/1ceb5e9714689e6ef8499e992ddc3b2333d54aad",
    "approximate": false
   },
   "science/": {
@@ -1480,6 +1480,15 @@
     "origins/malawi/",
     "origins/togo/",
     "origins/zambia/"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "sha": "1ceb5e9714689e6ef8499e992ddc3b2333d54aad",
+   "subject": "القهوة والصحة: رابطُ إدارة الغذاء والدواء إلى نسخته المؤرشفة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/1ceb5e9714689e6ef8499e992ddc3b2333d54aad",
+   "pages": [
+    "science/health/"
    ]
   },
   {
