@@ -473,11 +473,11 @@
    "approximate": false
   },
   "origins/ghana/": {
-   "date": "2026-12-27",
-   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
-   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
+   "date": "2026-12-30",
+   "sha": "f5ceb4db4c29e227b352686a269d5eef66c2f1de",
+   "subject": "هايتي وغانا: مساحةُ التعداد الزراعيّ، وإنتاجٌ بمكافئ البنّ الأخضر، وأسماءُ مستنسَخات",
    "url": "origins/ghana/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f5ceb4db4c29e227b352686a269d5eef66c2f1de",
    "approximate": false
   },
   "origins/guadeloupe/": {
@@ -513,11 +513,11 @@
    "approximate": false
   },
   "origins/haiti/": {
-   "date": "2026-12-26",
-   "sha": "8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
-   "subject": "بنما: السلالاتُ بالأشجار من معهد الإحصاء، ومعها ملاوي وهايتي",
+   "date": "2026-12-30",
+   "sha": "f5ceb4db4c29e227b352686a269d5eef66c2f1de",
+   "subject": "هايتي وغانا: مساحةُ التعداد الزراعيّ، وإنتاجٌ بمكافئ البنّ الأخضر، وأسماءُ مستنسَخات",
    "url": "origins/haiti/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f5ceb4db4c29e227b352686a269d5eef66c2f1de",
    "approximate": false
   },
   "origins/hawaii/": {
@@ -602,10 +602,10 @@
   },
   "origins/malawi/": {
    "date": "2026-12-30",
-   "sha": "c5a1fea91367d7f9da7c1890ba2da45bed96cc89",
-   "subject": "ملاوي وزامبيا: إنتاجٌ بمكافئ البنّ الأخضر، وصادراتٌ جمركية حتى 2025",
+   "sha": "f5ceb4db4c29e227b352686a269d5eef66c2f1de",
+   "subject": "هايتي وغانا: مساحةُ التعداد الزراعيّ، وإنتاجٌ بمكافئ البنّ الأخضر، وأسماءُ مستنسَخات",
    "url": "origins/malawi/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c5a1fea91367d7f9da7c1890ba2da45bed96cc89",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f5ceb4db4c29e227b352686a269d5eef66c2f1de",
    "approximate": false
   },
   "origins/malaysia/": {
@@ -1418,6 +1418,17 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-30",
+   "sha": "f5ceb4db4c29e227b352686a269d5eef66c2f1de",
+   "subject": "هايتي وغانا: مساحةُ التعداد الزراعيّ، وإنتاجٌ بمكافئ البنّ الأخضر، وأسماءُ مستنسَخات",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f5ceb4db4c29e227b352686a269d5eef66c2f1de",
+   "pages": [
+    "origins/ghana/",
+    "origins/haiti/",
+    "origins/malawi/"
+   ]
+  },
   {
    "date": "2026-12-30",
    "sha": "c5a1fea91367d7f9da7c1890ba2da45bed96cc89",
