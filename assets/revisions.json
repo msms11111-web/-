@@ -1113,19 +1113,19 @@
    "approximate": false
   },
   "saudi-coffee/": {
-   "date": "2026-12-25",
-   "sha": "22c41e22265bc6bb799c4b5f99ceabd11654f434",
-   "subject": "أرقام الموقع على نسخة ديسمبر 2026 من تقدير الوزارة الأمريكية",
+   "date": "2026-12-30",
+   "sha": "9213deea5df88b22a2e222cd2300ee5a77c98dac",
+   "subject": "البنّ الخولاني: رابطُ اليونسكو إلى نسخته المؤرشفة",
    "url": "saudi-coffee/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/22c41e22265bc6bb799c4b5f99ceabd11654f434",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9213deea5df88b22a2e222cd2300ee5a77c98dac",
    "approximate": false
   },
   "saudi-coffee/khawlani/": {
-   "date": "2026-12-03",
-   "sha": "ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
-   "subject": "القهوة السعودية: خمسُ صورٍ من Wikimedia Commons بعزوها، وسجلُّ الصور وفحصُه",
+   "date": "2026-12-30",
+   "sha": "9213deea5df88b22a2e222cd2300ee5a77c98dac",
+   "subject": "البنّ الخولاني: رابطُ اليونسكو إلى نسخته المؤرشفة",
    "url": "saudi-coffee/khawlani/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9213deea5df88b22a2e222cd2300ee5a77c98dac",
    "approximate": false
   },
   "saudi-coffee/naming/": {
@@ -1447,6 +1447,16 @@
    "pages": [
     "origins/angola/",
     "origins/togo/"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "sha": "9213deea5df88b22a2e222cd2300ee5a77c98dac",
+   "subject": "البنّ الخولاني: رابطُ اليونسكو إلى نسخته المؤرشفة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/9213deea5df88b22a2e222cd2300ee5a77c98dac",
+   "pages": [
+    "saudi-coffee/",
+    "saudi-coffee/khawlani/"
    ]
   },
   {
