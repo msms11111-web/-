@@ -601,11 +601,11 @@
    "approximate": false
   },
   "origins/malawi/": {
-   "date": "2026-12-26",
-   "sha": "8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
-   "subject": "بنما: السلالاتُ بالأشجار من معهد الإحصاء، ومعها ملاوي وهايتي",
+   "date": "2026-12-30",
+   "sha": "c5a1fea91367d7f9da7c1890ba2da45bed96cc89",
+   "subject": "ملاوي وزامبيا: إنتاجٌ بمكافئ البنّ الأخضر، وصادراتٌ جمركية حتى 2025",
    "url": "origins/malawi/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c5a1fea91367d7f9da7c1890ba2da45bed96cc89",
    "approximate": false
   },
   "origins/malaysia/": {
@@ -921,11 +921,11 @@
    "approximate": false
   },
   "origins/zambia/": {
-   "date": "2026-12-26",
-   "sha": "8012bb3a317d89d7be19c496bd38015bb050c958",
-   "subject": "جدولا الأرابيكا والروبوستا الأمريكيان: تأريخٌ في 19 صفحة، وصفوفٌ لعشرين منشأً",
+   "date": "2026-12-30",
+   "sha": "c5a1fea91367d7f9da7c1890ba2da45bed96cc89",
+   "subject": "ملاوي وزامبيا: إنتاجٌ بمكافئ البنّ الأخضر، وصادراتٌ جمركية حتى 2025",
    "url": "origins/zambia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8012bb3a317d89d7be19c496bd38015bb050c958",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c5a1fea91367d7f9da7c1890ba2da45bed96cc89",
    "approximate": false
   },
   "origins/zimbabwe/": {
@@ -1418,6 +1418,16 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-30",
+   "sha": "c5a1fea91367d7f9da7c1890ba2da45bed96cc89",
+   "subject": "ملاوي وزامبيا: إنتاجٌ بمكافئ البنّ الأخضر، وصادراتٌ جمركية حتى 2025",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c5a1fea91367d7f9da7c1890ba2da45bed96cc89",
+   "pages": [
+    "origins/malawi/",
+    "origins/zambia/"
+   ]
+  },
   {
    "date": "2026-12-29",
    "sha": "01ed819dec9e1e20f322ffce3e8de98f340e4290",
