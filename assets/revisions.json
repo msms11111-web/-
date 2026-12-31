@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-31",
-   "sha": "faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
-   "subject": "إفريقيا الوسطى وجامايكا: الحصاد، والإنتاج إلى 2025، والمقابلة",
+   "sha": "46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
+   "subject": "زيمبابوي ونيبال: المقابلة الدولية، والحصاد، والسلالات",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
+   "commit": "https://github.com/msms11111-web/qatra/commit/46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
    "approximate": false
   },
   "origins/angola/": {
@@ -657,11 +657,11 @@
    "approximate": false
   },
   "origins/nepal/": {
-   "date": "2026-12-26",
-   "sha": "0924b7629f1705ded9083c4b1f9466a95608a77e",
-   "subject": "حصصُ السلالات: لاوس وفنزويلا ونيبال وهاواي",
+   "date": "2026-12-31",
+   "sha": "46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
+   "subject": "زيمبابوي ونيبال: المقابلة الدولية، والحصاد، والسلالات",
    "url": "origins/nepal/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/0924b7629f1705ded9083c4b1f9466a95608a77e",
+   "commit": "https://github.com/msms11111-web/qatra/commit/46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
    "approximate": false
   },
   "origins/new-caledonia/": {
@@ -929,11 +929,11 @@
    "approximate": false
   },
   "origins/zimbabwe/": {
-   "date": "2026-12-26",
-   "sha": "8012bb3a317d89d7be19c496bd38015bb050c958",
-   "subject": "جدولا الأرابيكا والروبوستا الأمريكيان: تأريخٌ في 19 صفحة، وصفوفٌ لعشرين منشأً",
+   "date": "2026-12-31",
+   "sha": "46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
+   "subject": "زيمبابوي ونيبال: المقابلة الدولية، والحصاد، والسلالات",
    "url": "origins/zimbabwe/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8012bb3a317d89d7be19c496bd38015bb050c958",
+   "commit": "https://github.com/msms11111-web/qatra/commit/46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
    "approximate": false
   },
   "processes/anaerobic/": {
@@ -1428,6 +1428,17 @@
     "origins/",
     "origins/central-african-republic/",
     "origins/jamaica/"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "sha": "46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
+   "subject": "زيمبابوي ونيبال: المقابلة الدولية، والحصاد، والسلالات",
+   "commit": "https://github.com/msms11111-web/qatra/commit/46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
+   "pages": [
+    "methodology/",
+    "origins/nepal/",
+    "origins/zimbabwe/"
    ]
   },
   {
