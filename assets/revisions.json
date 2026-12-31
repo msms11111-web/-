@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-31",
-   "sha": "381d6e53e5776ad8ab99ef2cf647a919886f2903",
-   "subject": "نيجيريا وسريلانكا: المسوح الرسمية والولايات والمقاطعات والحصاد",
+   "sha": "faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
+   "subject": "إفريقيا الوسطى وجامايكا: الحصاد، والإنتاج إلى 2025، والمقابلة",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/381d6e53e5776ad8ab99ef2cf647a919886f2903",
+   "commit": "https://github.com/msms11111-web/qatra/commit/faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
    "approximate": false
   },
   "origins/angola/": {
@@ -337,11 +337,11 @@
    "approximate": false
   },
   "origins/central-african-republic/": {
-   "date": "2026-12-27",
-   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
-   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
+   "date": "2026-12-31",
+   "sha": "faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
+   "subject": "إفريقيا الوسطى وجامايكا: الحصاد، والإنتاج إلى 2025، والمقابلة",
    "url": "origins/central-african-republic/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
+   "commit": "https://github.com/msms11111-web/qatra/commit/faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
    "approximate": false
   },
   "origins/china/": {
@@ -538,10 +538,10 @@
   },
   "origins/": {
    "date": "2026-12-31",
-   "sha": "381d6e53e5776ad8ab99ef2cf647a919886f2903",
-   "subject": "نيجيريا وسريلانكا: المسوح الرسمية والولايات والمقاطعات والحصاد",
+   "sha": "faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
+   "subject": "إفريقيا الوسطى وجامايكا: الحصاد، والإنتاج إلى 2025، والمقابلة",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/381d6e53e5776ad8ab99ef2cf647a919886f2903",
+   "commit": "https://github.com/msms11111-web/qatra/commit/faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
    "approximate": false
   },
   "origins/india/": {
@@ -561,11 +561,11 @@
    "approximate": false
   },
   "origins/jamaica/": {
-   "date": "2026-12-27",
-   "sha": "eddd75296e7c2bc7975eaef524dbc620b1203883",
-   "subject": "أرقامٌ وطنيةٌ بشكل الحبّ لماليزيا وغينيا، ومقابلاتٌ لفنزويلا وجامايكا والكونغو الديمقراطية",
+   "date": "2026-12-31",
+   "sha": "faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
+   "subject": "إفريقيا الوسطى وجامايكا: الحصاد، والإنتاج إلى 2025، والمقابلة",
    "url": "origins/jamaica/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/eddd75296e7c2bc7975eaef524dbc620b1203883",
+   "commit": "https://github.com/msms11111-web/qatra/commit/faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
    "approximate": false
   },
   "origins/kenya/": {
@@ -1418,6 +1418,18 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-31",
+   "sha": "faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
+   "subject": "إفريقيا الوسطى وجامايكا: الحصاد، والإنتاج إلى 2025، والمقابلة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
+   "pages": [
+    "methodology/",
+    "origins/",
+    "origins/central-african-republic/",
+    "origins/jamaica/"
+   ]
+  },
   {
    "date": "2026-12-31",
    "sha": "381d6e53e5776ad8ab99ef2cf647a919886f2903",
