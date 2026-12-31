@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2026-12-31",
-   "sha": "46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
-   "subject": "زيمبابوي ونيبال: المقابلة الدولية، والحصاد، والسلالات",
+   "sha": "6724d4c170462e456cf2fb288734cd91ee51cf0b",
+   "subject": "القهوة العربية في اليونسكو: خمسُ دولٍ منذ 2024 لا أربع",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/6724d4c170462e456cf2fb288734cd91ee51cf0b",
    "approximate": false
   },
   "origins/angola/": {
@@ -1113,11 +1113,11 @@
    "approximate": false
   },
   "saudi-coffee/": {
-   "date": "2026-12-30",
-   "sha": "9213deea5df88b22a2e222cd2300ee5a77c98dac",
-   "subject": "البنّ الخولاني: رابطُ اليونسكو إلى نسخته المؤرشفة",
+   "date": "2026-12-31",
+   "sha": "6724d4c170462e456cf2fb288734cd91ee51cf0b",
+   "subject": "القهوة العربية في اليونسكو: خمسُ دولٍ منذ 2024 لا أربع",
    "url": "saudi-coffee/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/9213deea5df88b22a2e222cd2300ee5a77c98dac",
+   "commit": "https://github.com/msms11111-web/qatra/commit/6724d4c170462e456cf2fb288734cd91ee51cf0b",
    "approximate": false
   },
   "saudi-coffee/khawlani/": {
@@ -1129,19 +1129,19 @@
    "approximate": false
   },
   "saudi-coffee/naming/": {
-   "date": "2026-10-31",
-   "sha": "6accff6145f0f3a40a6bc4be5b7e90325921147f",
-   "subject": "«من نحن»: مَن يكتب قطرة، وما لم يحدث بعد",
+   "date": "2026-12-31",
+   "sha": "6724d4c170462e456cf2fb288734cd91ee51cf0b",
+   "subject": "القهوة العربية في اليونسكو: خمسُ دولٍ منذ 2024 لا أربع",
    "url": "saudi-coffee/naming/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6accff6145f0f3a40a6bc4be5b7e90325921147f",
+   "commit": "https://github.com/msms11111-web/qatra/commit/6724d4c170462e456cf2fb288734cd91ee51cf0b",
    "approximate": false
   },
   "saudi-coffee/ritual/": {
-   "date": "2026-12-03",
-   "sha": "ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
-   "subject": "القهوة السعودية: خمسُ صورٍ من Wikimedia Commons بعزوها، وسجلُّ الصور وفحصُه",
+   "date": "2026-12-31",
+   "sha": "6724d4c170462e456cf2fb288734cd91ee51cf0b",
+   "subject": "القهوة العربية في اليونسكو: خمسُ دولٍ منذ 2024 لا أربع",
    "url": "saudi-coffee/ritual/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/ac6f9fd1bcd7b99f2953c52e838112bbcf3de581",
+   "commit": "https://github.com/msms11111-web/qatra/commit/6724d4c170462e456cf2fb288734cd91ee51cf0b",
    "approximate": false
   },
   "saudi-coffee/standards/": {
@@ -1437,6 +1437,18 @@
    "commit": "https://github.com/msms11111-web/qatra/commit/c0b19d58fa7d2a8fecda1832c3e806d3fb87d0f1",
    "pages": [
     "origins/zimbabwe/"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "sha": "6724d4c170462e456cf2fb288734cd91ee51cf0b",
+   "subject": "القهوة العربية في اليونسكو: خمسُ دولٍ منذ 2024 لا أربع",
+   "commit": "https://github.com/msms11111-web/qatra/commit/6724d4c170462e456cf2fb288734cd91ee51cf0b",
+   "pages": [
+    "methodology/",
+    "saudi-coffee/",
+    "saudi-coffee/naming/",
+    "saudi-coffee/ritual/"
    ]
   },
   {
