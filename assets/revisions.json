@@ -930,10 +930,10 @@
   },
   "origins/zimbabwe/": {
    "date": "2026-12-31",
-   "sha": "46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
-   "subject": "زيمبابوي ونيبال: المقابلة الدولية، والحصاد، والسلالات",
+   "sha": "c0b19d58fa7d2a8fecda1832c3e806d3fb87d0f1",
+   "subject": "زيمبابوي: رابطُ تقرير صدأ الأوراق إلى نسخته المؤرشفة",
    "url": "origins/zimbabwe/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/46505bb8b53b7fbf0cf8c8bd0963620aca06467b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c0b19d58fa7d2a8fecda1832c3e806d3fb87d0f1",
    "approximate": false
   },
   "processes/anaerobic/": {
@@ -1428,6 +1428,15 @@
     "origins/",
     "origins/central-african-republic/",
     "origins/jamaica/"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "sha": "c0b19d58fa7d2a8fecda1832c3e806d3fb87d0f1",
+   "subject": "زيمبابوي: رابطُ تقرير صدأ الأوراق إلى نسخته المؤرشفة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c0b19d58fa7d2a8fecda1832c3e806d3fb87d0f1",
+   "pages": [
+    "origins/zimbabwe/"
    ]
   },
   {
