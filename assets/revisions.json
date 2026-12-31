@@ -1130,18 +1130,18 @@
   },
   "saudi-coffee/naming/": {
    "date": "2026-12-31",
-   "sha": "6724d4c170462e456cf2fb288734cd91ee51cf0b",
-   "subject": "القهوة العربية في اليونسكو: خمسُ دولٍ منذ 2024 لا أربع",
+   "sha": "1cfe1afb5d684d33e20728a954289dbc0cd9c706",
+   "subject": "القهوة العربية في اليونسكو: الإحالةُ إلى قرارَي اللجنة مكانَ صفحة العنصر",
    "url": "saudi-coffee/naming/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6724d4c170462e456cf2fb288734cd91ee51cf0b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/1cfe1afb5d684d33e20728a954289dbc0cd9c706",
    "approximate": false
   },
   "saudi-coffee/ritual/": {
    "date": "2026-12-31",
-   "sha": "6724d4c170462e456cf2fb288734cd91ee51cf0b",
-   "subject": "القهوة العربية في اليونسكو: خمسُ دولٍ منذ 2024 لا أربع",
+   "sha": "1cfe1afb5d684d33e20728a954289dbc0cd9c706",
+   "subject": "القهوة العربية في اليونسكو: الإحالةُ إلى قرارَي اللجنة مكانَ صفحة العنصر",
    "url": "saudi-coffee/ritual/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6724d4c170462e456cf2fb288734cd91ee51cf0b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/1cfe1afb5d684d33e20728a954289dbc0cd9c706",
    "approximate": false
   },
   "saudi-coffee/standards/": {
@@ -1473,6 +1473,16 @@
     "origins/",
     "origins/nigeria/",
     "origins/sri-lanka/"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "sha": "1cfe1afb5d684d33e20728a954289dbc0cd9c706",
+   "subject": "القهوة العربية في اليونسكو: الإحالةُ إلى قرارَي اللجنة مكانَ صفحة العنصر",
+   "commit": "https://github.com/msms11111-web/qatra/commit/1cfe1afb5d684d33e20728a954289dbc0cd9c706",
+   "pages": [
+    "saudi-coffee/naming/",
+    "saudi-coffee/ritual/"
    ]
   },
   {
