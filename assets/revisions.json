@@ -81,11 +81,11 @@
    "approximate": false
   },
   "encyclopedia/": {
-   "date": "2026-12-27",
-   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
-   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
+   "date": "2026-12-31",
+   "sha": "381d6e53e5776ad8ab99ef2cf647a919886f2903",
+   "subject": "نيجيريا وسريلانكا: المسوح الرسمية والولايات والمقاطعات والحصاد",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
+   "commit": "https://github.com/msms11111-web/qatra/commit/381d6e53e5776ad8ab99ef2cf647a919886f2903",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -249,11 +249,11 @@
    "approximate": false
   },
   "methodology/": {
-   "date": "2026-12-27",
-   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
-   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
+   "date": "2026-12-31",
+   "sha": "381d6e53e5776ad8ab99ef2cf647a919886f2903",
+   "subject": "نيجيريا وسريلانكا: المسوح الرسمية والولايات والمقاطعات والحصاد",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
+   "commit": "https://github.com/msms11111-web/qatra/commit/381d6e53e5776ad8ab99ef2cf647a919886f2903",
    "approximate": false
   },
   "origins/angola/": {
@@ -537,11 +537,11 @@
    "approximate": false
   },
   "origins/": {
-   "date": "2026-12-27",
-   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
-   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
+   "date": "2026-12-31",
+   "sha": "381d6e53e5776ad8ab99ef2cf647a919886f2903",
+   "subject": "نيجيريا وسريلانكا: المسوح الرسمية والولايات والمقاطعات والحصاد",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
+   "commit": "https://github.com/msms11111-web/qatra/commit/381d6e53e5776ad8ab99ef2cf647a919886f2903",
    "approximate": false
   },
   "origins/india/": {
@@ -681,11 +681,11 @@
    "approximate": false
   },
   "origins/nigeria/": {
-   "date": "2026-12-26",
-   "sha": "8012bb3a317d89d7be19c496bd38015bb050c958",
-   "subject": "جدولا الأرابيكا والروبوستا الأمريكيان: تأريخٌ في 19 صفحة، وصفوفٌ لعشرين منشأً",
+   "date": "2026-12-31",
+   "sha": "381d6e53e5776ad8ab99ef2cf647a919886f2903",
+   "subject": "نيجيريا وسريلانكا: المسوح الرسمية والولايات والمقاطعات والحصاد",
    "url": "origins/nigeria/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8012bb3a317d89d7be19c496bd38015bb050c958",
+   "commit": "https://github.com/msms11111-web/qatra/commit/381d6e53e5776ad8ab99ef2cf647a919886f2903",
    "approximate": false
   },
   "origins/panama/": {
@@ -809,11 +809,11 @@
    "approximate": false
   },
   "origins/sri-lanka/": {
-   "date": "2026-12-27",
-   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
-   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
+   "date": "2026-12-31",
+   "sha": "381d6e53e5776ad8ab99ef2cf647a919886f2903",
+   "subject": "نيجيريا وسريلانكا: المسوح الرسمية والولايات والمقاطعات والحصاد",
    "url": "origins/sri-lanka/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
+   "commit": "https://github.com/msms11111-web/qatra/commit/381d6e53e5776ad8ab99ef2cf647a919886f2903",
    "approximate": false
   },
   "origins/suriname/": {
@@ -1418,6 +1418,19 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-31",
+   "sha": "381d6e53e5776ad8ab99ef2cf647a919886f2903",
+   "subject": "نيجيريا وسريلانكا: المسوح الرسمية والولايات والمقاطعات والحصاد",
+   "commit": "https://github.com/msms11111-web/qatra/commit/381d6e53e5776ad8ab99ef2cf647a919886f2903",
+   "pages": [
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/nigeria/",
+    "origins/sri-lanka/"
+   ]
+  },
   {
    "date": "2026-12-30",
    "sha": "f5ceb4db4c29e227b352686a269d5eef66c2f1de",
