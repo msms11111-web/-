@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2027-01-01",
-   "sha": "2a965f2c27c69747217a78aba0eb78c2b629acfd",
-   "subject": "فيجي والمارتينيك: كرزُ الشركة لا بنُّها، ومساحةُ القهوة من 1789 إلى 1942",
+   "sha": "c263605c773516b92e86d71a2c86762cc6cea46a",
+   "subject": "سانت هيلينا وسانت فنسنت: سلسلةُ الصادرات الرسمية وتعدادُ 2000",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2a965f2c27c69747217a78aba0eb78c2b629acfd",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c263605c773516b92e86d71a2c86762cc6cea46a",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2027-01-01",
-   "sha": "2a965f2c27c69747217a78aba0eb78c2b629acfd",
-   "subject": "فيجي والمارتينيك: كرزُ الشركة لا بنُّها، ومساحةُ القهوة من 1789 إلى 1942",
+   "sha": "c263605c773516b92e86d71a2c86762cc6cea46a",
+   "subject": "سانت هيلينا وسانت فنسنت: سلسلةُ الصادرات الرسمية وتعدادُ 2000",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2a965f2c27c69747217a78aba0eb78c2b629acfd",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c263605c773516b92e86d71a2c86762cc6cea46a",
    "approximate": false
   },
   "origins/angola/": {
@@ -538,10 +538,10 @@
   },
   "origins/": {
    "date": "2027-01-01",
-   "sha": "2a965f2c27c69747217a78aba0eb78c2b629acfd",
-   "subject": "فيجي والمارتينيك: كرزُ الشركة لا بنُّها، ومساحةُ القهوة من 1789 إلى 1942",
+   "sha": "c263605c773516b92e86d71a2c86762cc6cea46a",
+   "subject": "سانت هيلينا وسانت فنسنت: سلسلةُ الصادرات الرسمية وتعدادُ 2000",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/2a965f2c27c69747217a78aba0eb78c2b629acfd",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c263605c773516b92e86d71a2c86762cc6cea46a",
    "approximate": false
   },
   "origins/india/": {
@@ -761,19 +761,19 @@
    "approximate": false
   },
   "origins/saint-helena/": {
-   "date": "2026-12-27",
-   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
-   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
+   "date": "2027-01-01",
+   "sha": "c263605c773516b92e86d71a2c86762cc6cea46a",
+   "subject": "سانت هيلينا وسانت فنسنت: سلسلةُ الصادرات الرسمية وتعدادُ 2000",
    "url": "origins/saint-helena/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c263605c773516b92e86d71a2c86762cc6cea46a",
    "approximate": false
   },
   "origins/saint-vincent/": {
-   "date": "2026-12-26",
-   "sha": "8012bb3a317d89d7be19c496bd38015bb050c958",
-   "subject": "جدولا الأرابيكا والروبوستا الأمريكيان: تأريخٌ في 19 صفحة، وصفوفٌ لعشرين منشأً",
+   "date": "2027-01-01",
+   "sha": "c263605c773516b92e86d71a2c86762cc6cea46a",
+   "subject": "سانت هيلينا وسانت فنسنت: سلسلةُ الصادرات الرسمية وتعدادُ 2000",
    "url": "origins/saint-vincent/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8012bb3a317d89d7be19c496bd38015bb050c958",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c263605c773516b92e86d71a2c86762cc6cea46a",
    "approximate": false
   },
   "origins/samoa/": {
@@ -1426,6 +1426,19 @@
    "pages": [
     "origins/burundi/",
     "origins/panama/"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "sha": "c263605c773516b92e86d71a2c86762cc6cea46a",
+   "subject": "سانت هيلينا وسانت فنسنت: سلسلةُ الصادرات الرسمية وتعدادُ 2000",
+   "commit": "https://github.com/msms11111-web/qatra/commit/c263605c773516b92e86d71a2c86762cc6cea46a",
+   "pages": [
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/saint-helena/",
+    "origins/saint-vincent/"
    ]
   },
   {
