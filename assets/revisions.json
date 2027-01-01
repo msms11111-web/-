@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2027-01-01",
-   "sha": "294de6e6ef04ae4d73b9c960d904400d8c348a6d",
-   "subject": "اليمن وكوبا: الإنتاجُ بالمحافظات والأقاليم، وحصصُ الأسماء والأنواع",
+   "sha": "41c8d0c2b32f1c12beea021c0f9f41c586447cff",
+   "subject": "الدومينيكان والكاميرون: موسمٌ اكتمل مجموعُه، والمنتَجُ يُقاس إلى المبيع",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/294de6e6ef04ae4d73b9c960d904400d8c348a6d",
+   "commit": "https://github.com/msms11111-web/qatra/commit/41c8d0c2b32f1c12beea021c0f9f41c586447cff",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -250,10 +250,10 @@
   },
   "methodology/": {
    "date": "2027-01-01",
-   "sha": "200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
-   "subject": "ليبيريا وسيراليون: المقاطعات والحصاد والمعالجة بأرقامها",
+   "sha": "41c8d0c2b32f1c12beea021c0f9f41c586447cff",
+   "subject": "الدومينيكان والكاميرون: موسمٌ اكتمل مجموعُه، والمنتَجُ يُقاس إلى المبيع",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
+   "commit": "https://github.com/msms11111-web/qatra/commit/41c8d0c2b32f1c12beea021c0f9f41c586447cff",
    "approximate": false
   },
   "origins/angola/": {
@@ -321,11 +321,11 @@
    "approximate": false
   },
   "origins/cameroon/": {
-   "date": "2026-12-26",
-   "sha": "c3e19667c842a0fcfca0f33ce02dbb40640f0d70",
-   "subject": "حصصُ السلالات: الدومينيكان تُرفع إلى «موثق»، ونتيجةٌ سالبةٌ لثلاثة مناشئ",
+   "date": "2027-01-01",
+   "sha": "41c8d0c2b32f1c12beea021c0f9f41c586447cff",
+   "subject": "الدومينيكان والكاميرون: موسمٌ اكتمل مجموعُه، والمنتَجُ يُقاس إلى المبيع",
    "url": "origins/cameroon/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c3e19667c842a0fcfca0f33ce02dbb40640f0d70",
+   "commit": "https://github.com/msms11111-web/qatra/commit/41c8d0c2b32f1c12beea021c0f9f41c586447cff",
    "approximate": false
   },
   "origins/cape-verde/": {
@@ -401,11 +401,11 @@
    "approximate": false
   },
   "origins/dominican-republic/": {
-   "date": "2026-12-26",
-   "sha": "c3e19667c842a0fcfca0f33ce02dbb40640f0d70",
-   "subject": "حصصُ السلالات: الدومينيكان تُرفع إلى «موثق»، ونتيجةٌ سالبةٌ لثلاثة مناشئ",
+   "date": "2027-01-01",
+   "sha": "41c8d0c2b32f1c12beea021c0f9f41c586447cff",
+   "subject": "الدومينيكان والكاميرون: موسمٌ اكتمل مجموعُه، والمنتَجُ يُقاس إلى المبيع",
    "url": "origins/dominican-republic/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c3e19667c842a0fcfca0f33ce02dbb40640f0d70",
+   "commit": "https://github.com/msms11111-web/qatra/commit/41c8d0c2b32f1c12beea021c0f9f41c586447cff",
    "approximate": false
   },
   "origins/dr-congo/": {
@@ -537,11 +537,11 @@
    "approximate": false
   },
   "origins/": {
-   "date": "2026-12-31",
-   "sha": "faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
-   "subject": "إفريقيا الوسطى وجامايكا: الحصاد، والإنتاج إلى 2025، والمقابلة",
+   "date": "2027-01-01",
+   "sha": "41c8d0c2b32f1c12beea021c0f9f41c586447cff",
+   "subject": "الدومينيكان والكاميرون: موسمٌ اكتمل مجموعُه، والمنتَجُ يُقاس إلى المبيع",
    "url": "origins/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
+   "commit": "https://github.com/msms11111-web/qatra/commit/41c8d0c2b32f1c12beea021c0f9f41c586447cff",
    "approximate": false
   },
   "origins/india/": {
@@ -1426,6 +1426,19 @@
    "pages": [
     "origins/burundi/",
     "origins/panama/"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "sha": "41c8d0c2b32f1c12beea021c0f9f41c586447cff",
+   "subject": "الدومينيكان والكاميرون: موسمٌ اكتمل مجموعُه، والمنتَجُ يُقاس إلى المبيع",
+   "commit": "https://github.com/msms11111-web/qatra/commit/41c8d0c2b32f1c12beea021c0f9f41c586447cff",
+   "pages": [
+    "encyclopedia/",
+    "methodology/",
+    "origins/",
+    "origins/cameroon/",
+    "origins/dominican-republic/"
    ]
   },
   {
