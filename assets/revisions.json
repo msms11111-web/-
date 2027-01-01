@@ -305,11 +305,11 @@
    "approximate": false
   },
   "origins/burundi/": {
-   "date": "2026-12-26",
-   "sha": "c3e19667c842a0fcfca0f33ce02dbb40640f0d70",
-   "subject": "حصصُ السلالات: الدومينيكان تُرفع إلى «موثق»، ونتيجةٌ سالبةٌ لثلاثة مناشئ",
+   "date": "2027-01-01",
+   "sha": "f7562bdf589dadf10ba7fa7b63a217c340b1c167",
+   "subject": "بنما وبوروندي: خمسُ سنواتٍ من إغلاقات الوزارة، وأشجارُ البنّ بالمحافظة",
    "url": "origins/burundi/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c3e19667c842a0fcfca0f33ce02dbb40640f0d70",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f7562bdf589dadf10ba7fa7b63a217c340b1c167",
    "approximate": false
   },
   "origins/cambodia/": {
@@ -689,11 +689,11 @@
    "approximate": false
   },
   "origins/panama/": {
-   "date": "2026-12-26",
-   "sha": "8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
-   "subject": "بنما: السلالاتُ بالأشجار من معهد الإحصاء، ومعها ملاوي وهايتي",
+   "date": "2027-01-01",
+   "sha": "f7562bdf589dadf10ba7fa7b63a217c340b1c167",
+   "subject": "بنما وبوروندي: خمسُ سنواتٍ من إغلاقات الوزارة، وأشجارُ البنّ بالمحافظة",
    "url": "origins/panama/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8b63e850b9f7a458e885e7a4ebd5745747c2ce19",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f7562bdf589dadf10ba7fa7b63a217c340b1c167",
    "approximate": false
   },
   "origins/papua-new-guinea/": {
@@ -1418,6 +1418,16 @@
   }
  },
  "history": [
+  {
+   "date": "2027-01-01",
+   "sha": "f7562bdf589dadf10ba7fa7b63a217c340b1c167",
+   "subject": "بنما وبوروندي: خمسُ سنواتٍ من إغلاقات الوزارة، وأشجارُ البنّ بالمحافظة",
+   "commit": "https://github.com/msms11111-web/qatra/commit/f7562bdf589dadf10ba7fa7b63a217c340b1c167",
+   "pages": [
+    "origins/burundi/",
+    "origins/panama/"
+   ]
+  },
   {
    "date": "2027-01-01",
    "sha": "294de6e6ef04ae4d73b9c960d904400d8c348a6d",
