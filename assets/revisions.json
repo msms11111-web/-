@@ -762,10 +762,10 @@
   },
   "origins/saint-helena/": {
    "date": "2027-01-01",
-   "sha": "c263605c773516b92e86d71a2c86762cc6cea46a",
-   "subject": "سانت هيلينا وسانت فنسنت: سلسلةُ الصادرات الرسمية وتعدادُ 2000",
+   "sha": "b40a979749445a47ce288683cb73de3daf38d891",
+   "subject": "سانت هيلينا: رابطُ وثيقة الحكومة الاقتصادية إلى موضعه الجديد",
    "url": "origins/saint-helena/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/c263605c773516b92e86d71a2c86762cc6cea46a",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b40a979749445a47ce288683cb73de3daf38d891",
    "approximate": false
   },
   "origins/saint-vincent/": {
@@ -1439,6 +1439,15 @@
     "origins/",
     "origins/saint-helena/",
     "origins/saint-vincent/"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "sha": "b40a979749445a47ce288683cb73de3daf38d891",
+   "subject": "سانت هيلينا: رابطُ وثيقة الحكومة الاقتصادية إلى موضعه الجديد",
+   "commit": "https://github.com/msms11111-web/qatra/commit/b40a979749445a47ce288683cb73de3daf38d891",
+   "pages": [
+    "origins/saint-helena/"
    ]
   },
   {
