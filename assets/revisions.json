@@ -82,10 +82,10 @@
   },
   "encyclopedia/": {
    "date": "2027-01-01",
-   "sha": "200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
-   "subject": "ليبيريا وسيراليون: المقاطعات والحصاد والمعالجة بأرقامها",
+   "sha": "294de6e6ef04ae4d73b9c960d904400d8c348a6d",
+   "subject": "اليمن وكوبا: الإنتاجُ بالمحافظات والأقاليم، وحصصُ الأسماء والأنواع",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
+   "commit": "https://github.com/msms11111-web/qatra/commit/294de6e6ef04ae4d73b9c960d904400d8c348a6d",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -385,11 +385,11 @@
    "approximate": false
   },
   "origins/cuba/": {
-   "date": "2026-12-28",
-   "sha": "43ffc330e11705415a70e2e2eb9bf02182edfebd",
-   "subject": "كوبا: رقمٌ معلَنٌ لسنة 2018 ومقابلةُ ثلاث سنوات؛ وهاواي: مساحةُ القهوة بالمقاطعة",
+   "date": "2027-01-01",
+   "sha": "294de6e6ef04ae4d73b9c960d904400d8c348a6d",
+   "subject": "اليمن وكوبا: الإنتاجُ بالمحافظات والأقاليم، وحصصُ الأسماء والأنواع",
    "url": "origins/cuba/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/43ffc330e11705415a70e2e2eb9bf02182edfebd",
+   "commit": "https://github.com/msms11111-web/qatra/commit/294de6e6ef04ae4d73b9c960d904400d8c348a6d",
    "approximate": false
   },
   "origins/dominica/": {
@@ -913,11 +913,11 @@
    "approximate": false
   },
   "origins/yemen/": {
-   "date": "2026-12-26",
-   "sha": "8012bb3a317d89d7be19c496bd38015bb050c958",
-   "subject": "جدولا الأرابيكا والروبوستا الأمريكيان: تأريخٌ في 19 صفحة، وصفوفٌ لعشرين منشأً",
+   "date": "2027-01-01",
+   "sha": "294de6e6ef04ae4d73b9c960d904400d8c348a6d",
+   "subject": "اليمن وكوبا: الإنتاجُ بالمحافظات والأقاليم، وحصصُ الأسماء والأنواع",
    "url": "origins/yemen/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/8012bb3a317d89d7be19c496bd38015bb050c958",
+   "commit": "https://github.com/msms11111-web/qatra/commit/294de6e6ef04ae4d73b9c960d904400d8c348a6d",
    "approximate": false
   },
   "origins/zambia/": {
@@ -1418,6 +1418,17 @@
   }
  },
  "history": [
+  {
+   "date": "2027-01-01",
+   "sha": "294de6e6ef04ae4d73b9c960d904400d8c348a6d",
+   "subject": "اليمن وكوبا: الإنتاجُ بالمحافظات والأقاليم، وحصصُ الأسماء والأنواع",
+   "commit": "https://github.com/msms11111-web/qatra/commit/294de6e6ef04ae4d73b9c960d904400d8c348a6d",
+   "pages": [
+    "encyclopedia/",
+    "origins/cuba/",
+    "origins/yemen/"
+   ]
+  },
   {
    "date": "2027-01-01",
    "sha": "200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
