@@ -81,11 +81,11 @@
    "approximate": false
   },
   "encyclopedia/": {
-   "date": "2026-12-31",
-   "sha": "381d6e53e5776ad8ab99ef2cf647a919886f2903",
-   "subject": "نيجيريا وسريلانكا: المسوح الرسمية والولايات والمقاطعات والحصاد",
+   "date": "2027-01-01",
+   "sha": "200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
+   "subject": "ليبيريا وسيراليون: المقاطعات والحصاد والمعالجة بأرقامها",
    "url": "encyclopedia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/381d6e53e5776ad8ab99ef2cf647a919886f2903",
+   "commit": "https://github.com/msms11111-web/qatra/commit/200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
    "approximate": false
   },
   "evaluation/cva/": {
@@ -249,11 +249,11 @@
    "approximate": false
   },
   "methodology/": {
-   "date": "2026-12-31",
-   "sha": "6724d4c170462e456cf2fb288734cd91ee51cf0b",
-   "subject": "القهوة العربية في اليونسكو: خمسُ دولٍ منذ 2024 لا أربع",
+   "date": "2027-01-01",
+   "sha": "200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
+   "subject": "ليبيريا وسيراليون: المقاطعات والحصاد والمعالجة بأرقامها",
    "url": "methodology/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/6724d4c170462e456cf2fb288734cd91ee51cf0b",
+   "commit": "https://github.com/msms11111-web/qatra/commit/200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
    "approximate": false
   },
   "origins/angola/": {
@@ -585,11 +585,11 @@
    "approximate": false
   },
   "origins/liberia/": {
-   "date": "2026-12-27",
-   "sha": "92aad46796ac725334694eb50d132c9498d4df40",
-   "subject": "رقمٌ وطنيٌّ لبابوا غينيا الجديدة يوافق التقديرَ الأمريكي، وصفوفٌ قُرئت ولم تُكتب في سبع عشرة صفحة",
+   "date": "2027-01-01",
+   "sha": "200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
+   "subject": "ليبيريا وسيراليون: المقاطعات والحصاد والمعالجة بأرقامها",
    "url": "origins/liberia/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/92aad46796ac725334694eb50d132c9498d4df40",
+   "commit": "https://github.com/msms11111-web/qatra/commit/200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
    "approximate": false
   },
   "origins/madagascar/": {
@@ -793,11 +793,11 @@
    "approximate": false
   },
   "origins/sierra-leone/": {
-   "date": "2026-12-29",
-   "sha": "01ed819dec9e1e20f322ffce3e8de98f340e4290",
-   "subject": "مدغشقر وسيراليون: مدى الوزارة، وخانةُ «طازج أو جافّ» في استمارة المسح",
+   "date": "2027-01-01",
+   "sha": "200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
+   "subject": "ليبيريا وسيراليون: المقاطعات والحصاد والمعالجة بأرقامها",
    "url": "origins/sierra-leone/",
-   "commit": "https://github.com/msms11111-web/qatra/commit/01ed819dec9e1e20f322ffce3e8de98f340e4290",
+   "commit": "https://github.com/msms11111-web/qatra/commit/200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
    "approximate": false
   },
   "origins/south-sudan/": {
@@ -1418,6 +1418,18 @@
   }
  },
  "history": [
+  {
+   "date": "2027-01-01",
+   "sha": "200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
+   "subject": "ليبيريا وسيراليون: المقاطعات والحصاد والمعالجة بأرقامها",
+   "commit": "https://github.com/msms11111-web/qatra/commit/200bf2e04bd219aabc7187a79a4e74f97b2bdfbd",
+   "pages": [
+    "encyclopedia/",
+    "methodology/",
+    "origins/liberia/",
+    "origins/sierra-leone/"
+   ]
+  },
   {
    "date": "2026-12-31",
    "sha": "faf4b9b4f79179e0fcf1b8916cf757bf09e93f00",
